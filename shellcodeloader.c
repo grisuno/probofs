@@ -16,6 +16,19 @@
 	along with Black Basalt Beacon BOF LazyLoader.  If not, see <https://lazyown.ct.ws/>.
 
 	Copyright (c) LazyOwn RedTeam 2025. All rights reserved.
+	x86_64-w64-mingw32-gcc -c \
+	  -fno-stack-protector \
+	  -fno-asynchronous-unwind-tables \
+	  -s \
+	  -O2 \
+	  -masm=intel \
+	  -nostdlib \
+	  -fno-ident \
+	  -fno-exceptions \
+	  -fno-unwind-tables \
+	  shellcodeloader.c -o shellcodeloader.x64.o && cp shellcodeloader.x64.o /home/grisun0/LazyOwn/sessions
+
+
 */
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
