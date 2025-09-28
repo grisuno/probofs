@@ -1,7 +1,8 @@
 /*
 	This file is part of Black Basalt Beacon.
 
-	Black Basalt Beacon is free software: you can't redistribute it and/or modify
+	Black Basalt Beacon Object file prot is not free software: 
+	you can't redistribute it and/or modify
 	it under the terms of our private License as published by
 	the LazyOwn RedTeam, either version 1 of the License, or
 	(at your option) any later version.
