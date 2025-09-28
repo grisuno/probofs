@@ -1,3 +1,22 @@
+/*
+	This file is part of Black Basalt Beacon.
+
+	Black Basalt Beacon Object file prot is not free software: 
+	you can't redistribute it and/or modify
+	it under the terms of our private License as published by
+	the LazyOwn RedTeam, either version 1 of the License, or
+	(at your option) any later version.
+
+	Black Basalt Beacon BOF LazyLoader is distributed in the hope that it will be useful,
+	but WITHOUT ANY WARRANTY; without even the implied warranty of
+	MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+	License for more details.
+
+	You should have received a copy of the icense
+	along with Black Basalt Beacon BOF LazyLoader.  If not, see <https://lazyown.ct.ws/>.
+
+	Copyright (c) LazyOwn RedTeam 2025. All rights reserved.
+*/
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include "beacon.h"
