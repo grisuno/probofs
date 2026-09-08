@@ -1,0 +1,23 @@
+{
+  "tool": "readmenator",
+  "generated_at": "2026-09-08T17:55:04Z",
+  "project_root": "/tmp/push_probofs_20260908_131917",
+  "files": 8,
+  "symbols": 297,
+  "imports": 18,
+  "resolved_imports": 5,
+  "security_findings": 0,
+  "languages": {
+    "h": 1,
+    "sh": 1,
+    "c": 6
+  },
+  "entrypoints": [],
+  "start_here": "INDEX.md",
+  "workflow": [
+    "grep -n '<keyword>' INDEX.md",
+    "cat KB_<subsystem>.md",
+    "grep -n '<file>' ARCHITECTURE.md SYMBOLS.md"
+  ],
+  "regenerate": "readmenator . --rebuild"
+}
