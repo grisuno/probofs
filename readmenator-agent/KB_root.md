@@ -11,11 +11,10 @@
 - Imported by: `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
 
 ## build.sh
-- Layer: utility
+- Layer: presentation
 - Language: sh
 
 ## getsystem.c
-- Doc: dwSize: define TH32CS_SNAPPROCESS 0x00000002
 - Layer: utility
 - Language: c
 - Symbols:
@@ -31,7 +30,6 @@
 - Depends on: `beacon.h`
 
 ## loader.c
-- Doc: lpBaseOfDll: define NtCurrentProcess() ((HANDLE)(LONG_PTR)-1)
 - Layer: utility
 - Language: c
 - Symbols:
@@ -117,6 +115,7 @@
 
 ## loader_fluc.c
 - Layer: utility
+- Doc: ================================ TIPOS DE WINDOWS FALTANTES (BOF) ================================
 - Language: c
 - Symbols:
   - `_MODULEINFO` (struct, line 36)
@@ -201,7 +200,6 @@
 - Depends on: `beacon.h`
 
 ## shellcodeloader.c
-- Doc: UniqueProcess: ifndef NT_SUCCESS define NT_SUCCESS(Status) ((NTSTATUS)(Status) >= 0) endif
 - Layer: utility
 - Language: c
 - Symbols:
@@ -248,7 +246,6 @@
 - Depends on: `beacon.h`
 
 ## sudo.c
-- Doc: dwSize: define TH32CS_SNAPPROCESS 0x00000002
 - Layer: utility
 - Language: c
 - Symbols:

@@ -4,7 +4,7 @@
 
 These files have the most connections. Changes here have high blast radius.
 
-- `beacon.h` (score: 10.40, imported by 5 files)
+- `beacon.h` (score: 10.40)
 - `loader_fluc.c` (score: 9.80)
 - `loader.c` (score: 7.20)
 - `shellcodeloader.c` (score: 5.80)
@@ -12,12 +12,6 @@ These files have the most connections. Changes here have high blast radius.
 - `getsystem.c` (score: 2.90)
 - `loader2.c` (score: 1.70)
 - `build.sh` (score: 0.00)
-
-## Blast Radius (change impact)
-
-Editing these files can break the listed number of dependents. Run their tests after any change.
-
-- `beacon.h` -- 5 direct, 5 total dependents
 
 ## Hotspots (complexity + centrality)
 

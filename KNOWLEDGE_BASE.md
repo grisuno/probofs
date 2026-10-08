@@ -12,7 +12,7 @@
 **Total Files Parsed:** 8 | **Total Symbols Extracted:** 219 | **Total Imports:** 18
  | **Resolved Imports:** 5
 
-<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:1e0fd0b | date:2026-07-18 -->
+<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:05a4468 | date:2026-07-18 -->
 
 
 ## Table of Contents
@@ -27,13 +27,12 @@
 8. [Change Impact Analysis](#change-impact-analysis)
 9. [Suggested Linting Rules](#suggested-linting-rules)
 10. [Dataflow Analysis](#dataflow-analysis)
-11. [Concept Graph](#concept-graph)
-12. [Orphans](#orphans)
-13. [Query Recipes](#query-recipes)
-14. [Structural Knowledge Map](#structural-knowledge-map)
-15. [UML Class Diagram](#uml-class-diagram)
-16. [Code Property Graph](#code-property-graph)
-17. [Architecture Reference](#architecture-reference)
+11. [Orphans](#orphans)
+12. [Query Recipes](#query-recipes)
+13. [Structural Knowledge Map](#structural-knowledge-map)
+14. [UML Class Diagram](#uml-class-diagram)
+15. [Code Property Graph](#code-property-graph)
+16. [Architecture Reference](#architecture-reference)
     - [C (6 files)](#c-6-files)
     - [H (1 files)](#h-1-files)
     - [SH (1 files)](#sh-1-files)
@@ -80,18 +79,22 @@ Auto-detected from path patterns, naming conventions, and imported frameworks.
 
 | Layer | Files |
 |-------|-------|
-| utility | 8 |
+| utility | 7 |
+| presentation | 1 |
 
 ### utility
 
 - `beacon.h` (h, 4 symbols)
-- `build.sh` (sh, 0 symbols)
 - `getsystem.c` (c, 9 symbols)
 - `loader.c` (c, 52 symbols)
 - `loader2.c` (c, 17 symbols)
 - `loader_fluc.c` (c, 78 symbols)
 - `shellcodeloader.c` (c, 38 symbols)
 - `sudo.c` (c, 21 symbols)
+
+### presentation
+
+- `build.sh` (sh, 0 symbols)
 
 ---
 
@@ -184,95 +187,6 @@ Procedural intra-function dataflow findings (zero tokens, regex-based heuristics
 | File | Function | Line | Kind | Variable | Description |
 |------|----------|------|------|----------|-------------|
 | `loader2.c` | `EnhancedMemoryFluctuationWithAdvancedVEH` | 435 | `UNCHECKED_ALLOC` | `xor_key` | Result of allocator stored in `xor_key` is never checked against NULL. |
-
----
-
-## Concept Graph
-
-Semantic second-brain layer: nouns are concept nodes, verbs are edges. Each noun maps atomically to a file set (EXTRACTED); each verb aggregates structural imports, calls, and inherits into consumes, invokes, extends, depends_on, or bridges (INFERRED).
-
-**50 concepts, 98 relations.**
-
-| Concept | Files | Mentions |
-|---------|-------|----------|
-| `imp` | 5 | 33 |
-| `get` | 5 | 20 |
-| `handle` | 5 | 9 |
-| `address` | 5 | 7 |
-| `load` | 5 | 7 |
-| `proc` | 5 | 7 |
-| `lean` | 5 | 6 |
-| `library` | 5 | 6 |
-| `mean` | 5 | 6 |
-| `win32` | 5 | 6 |
-| `define` | 4 | 6 |
-| `stricmp` | 4 | 6 |
-| `bypass` | 4 | 4 |
-| `winhttp` | 3 | 21 |
-| `data` | 3 | 10 |
-| `proxy` | 3 | 9 |
-| `loader` | 3 | 8 |
-| `memory` | 3 | 8 |
-| `default` | 3 | 6 |
-| `process` | 3 | 6 |
-| `ntstatus` | 3 | 5 |
-| `success` | 3 | 5 |
-| `tipos` | 3 | 5 |
-| `args` | 3 | 4 |
-| `close` | 3 | 4 |
-| `hinternet` | 3 | 4 |
-| `accept` | 3 | 3 |
-| `access` | 3 | 3 |
-| `additional` | 3 | 3 |
-| `directos` | 3 | 3 |
-
-### Verb Edges
-
-| Source | Verb | Target | Strength | Evidence |
-|--------|------|--------|----------|----------|
-| `address` | `consumes` | `beacon` | 1.00 | 5 |
-| `address` | `depends_on` | `beacon` | 1.00 | 5 |
-| `get` | `consumes` | `beacon` | 1.00 | 5 |
-| `get` | `depends_on` | `beacon` | 1.00 | 5 |
-| `handle` | `consumes` | `beacon` | 1.00 | 5 |
-| `handle` | `depends_on` | `beacon` | 1.00 | 5 |
-| `imp` | `consumes` | `beacon` | 1.00 | 5 |
-| `imp` | `depends_on` | `beacon` | 1.00 | 5 |
-| `lean` | `consumes` | `beacon` | 1.00 | 5 |
-| `lean` | `depends_on` | `beacon` | 1.00 | 5 |
-| `library` | `consumes` | `beacon` | 1.00 | 5 |
-| `library` | `depends_on` | `beacon` | 1.00 | 5 |
-| `load` | `consumes` | `beacon` | 1.00 | 5 |
-| `load` | `depends_on` | `beacon` | 1.00 | 5 |
-| `mean` | `consumes` | `beacon` | 1.00 | 5 |
-| `mean` | `depends_on` | `beacon` | 1.00 | 5 |
-| `proc` | `consumes` | `beacon` | 1.00 | 5 |
-| `proc` | `depends_on` | `beacon` | 1.00 | 5 |
-| `win32` | `consumes` | `beacon` | 1.00 | 5 |
-| `win32` | `depends_on` | `beacon` | 1.00 | 5 |
-| `define` | `consumes` | `beacon` | 0.80 | 4 |
-| `define` | `depends_on` | `beacon` | 0.80 | 4 |
-| `stricmp` | `consumes` | `beacon` | 0.80 | 4 |
-| `stricmp` | `depends_on` | `beacon` | 0.80 | 4 |
-| `accept` | `consumes` | `beacon` | 0.60 | 3 |
-| `accept` | `depends_on` | `beacon` | 0.60 | 3 |
-| `access` | `consumes` | `beacon` | 0.60 | 3 |
-| `access` | `depends_on` | `beacon` | 0.60 | 3 |
-| `additional` | `consumes` | `beacon` | 0.60 | 3 |
-| `additional` | `depends_on` | `beacon` | 0.60 | 3 |
-
-### Dialectic Prompts
-
-- Thesis: `accept` centralizes 3 files; Antithesis: `access` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `additional` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `address` pulls 5 files with 3 shared (Jaccard 0.60); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `aes` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `args` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `bof` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `bypass` pulls 4 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `calg` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `current` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `data` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 
 ---
 

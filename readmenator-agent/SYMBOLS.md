@@ -22,7 +22,8 @@
 | `CRYPT_VERIFYCONTEXT` | macro | `loader.c:66` | `#define CRYPT_VERIFYCONTEXT` |
 | `DATA` | struct | `loader.c:35` | `` |
 | `DecryptAES` | function | `loader.c:701` | `void DecryptAES(char* shellcode, DWORD shellcodeLen, char* key, DWORD keyLen)` |
-| `GetData` | function | `loader.c:508` | `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource,              LPVOID (WINAPI *pVirtua...` |
+| `GetData` | function | `loader.c:508` | `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource,
+             LPVOID (WINAPI *pVirtua...` |
 | `GetNTHeaders` | function | `loader.c:304` | `char* GetNTHeaders(char* pe_buffer)` |
 | `GetPEDirectory` | function | `loader.c:316` | `IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)` |
 | `HCRYPTHASH` | type_alias | `loader.c:59` | `typedef ULONG_PTR HCRYPTHASH;` |
@@ -35,7 +36,8 @@
 | `NtCurrentProcess` | macro | `loader.c:50` | `#define NtCurrentProcess()` |
 | `PELoader` | function | `loader.c:410` | `void PELoader(char* data, DWORD datasize)` |
 | `PROV_RSA_AES` | macro | `loader.c:65` | `#define PROV_RSA_AES` |
-| `ParseArgs` | function | `loader.c:127` | `static void ParseArgs(const char* args, int alen,                       char* host, int* port, ch...` |
+| `ParseArgs` | function | `loader.c:127` | `static void ParseArgs(const char* args, int alen,
+                      char* host, int* port, ch...` |
 | `RepairIAT` | function | `loader.c:326` | `BOOL RepairIAT(PVOID modulePtr)` |
 | `RunPE` | function | `loader.c:404` | `DWORD WINAPI RunPE(LPVOID lpParameter)` |
 | `WIN32_LEAN_AND_MEAN` | macro | `loader.c:20` | `#define WIN32_LEAN_AND_MEAN` |
@@ -66,7 +68,9 @@
 | `my_memcpy` | function | `loader.c:105` | `static void* my_memcpy(void* dst, const void* src, size_t len)` |
 | `my_strcpy` | function | `loader.c:113` | `static void my_strcpy(char* dst, const char* src)` |
 | `my_stricmp` | function | `loader.c:92` | `static int my_stricmp(const char *s1, const char *s2)` |
-| `my_stricmp` | function | `loader.c:383` | `my_stricmp(func_name, "exit") == 0 \|\|                     my_stricmp(func_name, "_Exit") == 0 \|\| ...` |
+| `my_stricmp` | function | `loader.c:383` | `my_stricmp(func_name, "exit") == 0 \|\|
+                    my_stricmp(func_name, "_Exit") == 0 \|\|
+...` |
 | `APC_TARGET_DLL` | macro | `loader2.c:25` | `#define APC_TARGET_DLL` |
 | `CorrectedAPCBasedInjection` | function | `loader2.c:128` | `static BOOLEAN CorrectedAPCBasedInjection(DWORD target_pid, LPVOID shellcode, SIZE_T shellcode_size)` |
 | `EnhancedAMSIBypass` | function | `loader2.c:379` | `static BOOLEAN EnhancedAMSIBypass()` |
@@ -95,7 +99,8 @@
 | `DWORD_PTR` | type_alias | `loader_fluc.c:25` | `typedef unsigned long long DWORD_PTR;` |
 | `DecryptAES` | function | `loader_fluc.c:361` | `void DecryptAES(char* data, DWORD* dataLen, char* key, DWORD keyLen)` |
 | `FLUX_CTX` | struct | `loader_fluc.c:79` | `` |
-| `GetData` | function | `loader_fluc.c:405` | `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource,              LPVOID (WINAPI *pVirtua...` |
+| `GetData` | function | `loader_fluc.c:405` | `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource,
+             LPVOID (WINAPI *pVirtua...` |
 | `GetNTHeaders` | function | `loader_fluc.c:173` | `char* GetNTHeaders(char* pe_buffer)` |
 | `GetPEDirectory` | function | `loader_fluc.c:184` | `IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)` |
 | `HANDLE` | type_alias | `loader_fluc.c:22` | `typedef void* HANDLE;` |
@@ -163,7 +168,8 @@
 | `my_memcpy` | function | `loader_fluc.c:92` | `static void* my_memcpy(void* d, const void* s, SIZE_T n)` |
 | `my_stricmp` | function | `loader_fluc.c:93` | `static int my_stricmp(const char* a, const char* b)` |
 | `DATA` | struct | `shellcodeloader.c:255` | `` |
-| `GetData` | function | `shellcodeloader.c:269` | `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource,              LPVOID (WINAPI *pVirtua...` |
+| `GetData` | function | `shellcodeloader.c:269` | `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource,
+             LPVOID (WINAPI *pVirtua...` |
 | `HINTERNET` | type_alias | `shellcodeloader.c:259` | `typedef void* HINTERNET;` |
 | `HashStringFowlerNollVoVariant1aA` | function | `shellcodeloader.c:185` | `ULONG HashStringFowlerNollVoVariant1aA(LPCSTR String)` |
 | `HashStringFowlerNollVoVariant1aW` | function | `shellcodeloader.c:194` | `ULONG HashStringFowlerNollVoVariant1aW(LPCWSTR String)` |
@@ -173,7 +179,8 @@
 | `Length` | type_alias | `shellcodeloader.c:61` | `typedef struct _OBJECT_ATTRIBUTES { ULONG Length;` |
 | `NTSTATUS` | type_alias | `shellcodeloader.c:46` | `typedef LONG NTSTATUS;` |
 | `NT_SUCCESS` | macro | `shellcodeloader.c:48` | `#define NT_SUCCESS(Status)` |
-| `ParseArgs` | function | `shellcodeloader.c:145` | `static void ParseArgs(const char* args, int alen,                       DWORD* pid, char* dll, ch...` |
+| `ParseArgs` | function | `shellcodeloader.c:145` | `static void ParseArgs(const char* args, int alen,
+                      DWORD* pid, char* dll, ch...` |
 | `Reserved1` | type_alias | `shellcodeloader.c:83` | `typedef struct _PEB_LDR_DATA { BYTE Reserved1[8];` |
 | `Reserved1` | type_alias | `shellcodeloader.c:104` | `typedef struct _PEB { BYTE Reserved1[2];` |
 | `UniqueProcess` | type_alias | `shellcodeloader.c:50` | `typedef struct _CLIENT_ID { PVOID UniqueProcess;` |
