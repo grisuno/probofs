@@ -1,0 +1,1727 @@
+{
+  "concepts": [
+    {
+      "name": "imp",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 33,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "get",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 20,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "handle",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 9,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "address",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 7,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "load",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 7,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "proc",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 7,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "lean",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "library",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "mean",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "win32",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "define",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "stricmp",
+      "files": [
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "sudo.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "bypass",
+      "files": [
+        "loader.c",
+        "loader2.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "winhttp",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 21,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "data",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 10,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "proxy",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 9,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "loader",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 8,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "memory",
+      "files": [
+        "loader2.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 8,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "default",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "process",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "ntstatus",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 5,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "success",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 5,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "tipos",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 5,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "args",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "close",
+      "files": [
+        "getsystem.c",
+        "loader_fluc.c",
+        "sudo.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "hinternet",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "accept",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "access",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "additional",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "directos",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "dll",
+      "files": [
+        "loader.c",
+        "loader2.c",
+        "loader_fluc.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "headers",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "imports",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "memcpy",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "name",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "parse",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "referer",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "request",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "type",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "types",
+      "files": [
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "hook",
+      "files": [
+        "loader.c",
+        "loader_fluc.c"
+      ],
+      "mentions": 12,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "aes",
+      "files": [
+        "loader.c",
+        "loader_fluc.c"
+      ],
+      "mentions": 8,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "veh",
+      "files": [
+        "loader2.c",
+        "loader_fluc.c"
+      ],
+      "mentions": 7,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "bof",
+      "files": [
+        "loader.c",
+        "loader_fluc.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "snapprocess",
+      "files": [
+        "getsystem.c",
+        "sudo.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "th32",
+      "files": [
+        "getsystem.c",
+        "sudo.c"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "beacon",
+      "files": [
+        "beacon.h",
+        "loader.c"
+      ],
+      "mentions": 5,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "calg",
+      "files": [
+        "loader.c",
+        "loader_fluc.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "current",
+      "files": [
+        "loader.c",
+        "loader_fluc.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "decrypt",
+      "files": [
+        "loader.c",
+        "loader_fluc.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    }
+  ],
+  "relations": [
+    {
+      "source": "address",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "get",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "get",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "imp",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "imp",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "lean",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "lean",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "library",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "library",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "load",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "load",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "mean",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "mean",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "proc",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "proc",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "win32",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "win32",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "define",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "define",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "shellcodeloader.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "stricmp",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "stricmp",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "accept",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "accept",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "access",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "access",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "additional",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "additional",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "args",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "args",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "bypass",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "bypass",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "close",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "close",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "data",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "data",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "default",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "default",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "directos",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "directos",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "headers",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "headers",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "hinternet",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "hinternet",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "imports",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "imports",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "loader",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "loader",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "memcpy",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "memcpy",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "name",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "name",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "ntstatus",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "ntstatus",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "parse",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "parse",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "process",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "process",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "proxy",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "proxy",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "referer",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "referer",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "request",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "request",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "success",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "success",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "tipos",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "tipos",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "type",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "type",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "types",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "types",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "winhttp",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "winhttp",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "aes",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "aes",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "bof",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "bof",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "calg",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "calg",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "current",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "current",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "decrypt",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "decrypt",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "dll",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "dll",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "hook",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "hook",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "memory",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "memory",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader_fluc.c->beacon.h",
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "snapprocess",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "snapprocess",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "th32",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "th32",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "getsystem.c->beacon.h",
+        "sudo.c->beacon.h"
+      ]
+    },
+    {
+      "source": "veh",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.2,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "veh",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.2,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader_fluc.c->beacon.h"
+      ]
+    }
+  ],
+  "dialectic": [
+    "Thesis: `accept` centralizes 3 files; Antithesis: `access` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 3 files; Antithesis: `additional` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 3 files; Antithesis: `address` pulls 5 files with 3 shared (Jaccard 0.60); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 3 files; Antithesis: `aes` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 3 files; Antithesis: `args` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 3 files; Antithesis: `bof` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 3 files; Antithesis: `bypass` pulls 4 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 3 files; Antithesis: `calg` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 3 files; Antithesis: `current` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 3 files; Antithesis: `data` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
+  ]
+}
