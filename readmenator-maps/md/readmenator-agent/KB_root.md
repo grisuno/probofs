@@ -1,0 +1,348 @@
+# Subsystem: root
+
+## beacon.h
+- Layer: utility
+- Language: h
+- Symbols:
+  - `datap` (struct, line 6)
+  - `BEACON_H` (macro, line 2) `#define BEACON_H`
+  - `CALLBACK_OUTPUT` (macro, line 22) `#define CALLBACK_OUTPUT`
+  - `CALLBACK_ERROR` (macro, line 23) `#define CALLBACK_ERROR`
+- Imported by: `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+
+## build.sh
+- Layer: utility
+- Language: sh
+
+## desktop_vnc.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `api_t` (struct, line 103)
+  - `vnc_ctx_t` (struct, line 126)
+  - `heap_get` (function, line 141) `static void *heap_get(SIZE_T size)`
+  - `heap_drop` (function, line 147) `static void heap_drop(void *ptr)`
+  - `memzero` (function, line 153) `static void memzero(void *dst, SIZE_T len)`
+  - `close_handle` (function, line 160) `static void close_handle(HANDLE handle)`
+  - `rows_differ` (function, line 166) `static int rows_differ(const unsigned short *a, const unsigned short *b, int words)`
+  - `load_module` (function, line 176) `static void *load_module(const char *name)`
+  - `proc_addr` (function, line 181) `static void *proc_addr(void *module, const char *name)`
+  - `fill_api` (function, line 188) `static void fill_api(api_t *api)`
+  - `b64_encode` (function, line 215) `static void b64_encode(const unsigned char *src, int len, char *dst, int *out_len)`
+  - `emit_b64` (function, line 246) `static void emit_b64(const unsigned char *data, int len, const char *header)`
+  - `rle_gray` (function, line 277) `static int rle_gray(unsigned char *dst, int dst_max, const unsigned char *gray, int count)`
+  - `append_str` (function, line 294) `static void append_str(char **cursor, const char *text)`
+  - `append_int` (function, line 300) `static void append_int(char **cursor, int value)`
+  - `parse_tokens` (function, line 318) `static void parse_tokens(const char *args, char tokens[8][32], int *token_count)`
+  - `token_int` (function, line 337) `static int token_int(const char *token, int fallback)`
+  - `go_snap` (function, line 354) `static void go_snap(const char *args)`
+  - `rgb565_capture` (function, line 502) `static void rgb565_capture(vnc_ctx_t *ctx)`
+  - `sock_send_all` (function, line 559) `static int sock_send_all(SOCKET sock, const char *data, int len)`
+  - `sock_recv_fill` (function, line 572) `static int sock_recv_fill(SOCKET sock, char *buffer, int len)`
+  - `put_u16` (function, line 585) `static void put_u16(char *dst, int value)`
+  - `put_u32` (function, line 591) `static void put_u32(char *dst, int value)`
+  - `rfb_handshake` (function, line 599) `static int rfb_handshake(SOCKET client, vnc_ctx_t *ctx)`
+  - `send_framebuffer_update` (function, line 647) `static void send_framebuffer_update(SOCKET client, vnc_ctx_t *ctx, int incremental)`
+  - `rfb_pointer_event` (function, line 710) `static void rfb_pointer_event(vnc_ctx_t *ctx, const char *msg, unsigned char *prev_mask)`
+  - `rfb_key_event` (function, line 740) `static void rfb_key_event(vnc_ctx_t *ctx, const char *msg)`
+  - `serve_client` (function, line 839) `static void serve_client(SOCKET client, vnc_ctx_t *ctx)`
+  - `vnc_server_thread` (function, line 932) `static DWORD WINAPI vnc_server_thread(void *arg)`
+  - `go_serve` (function, line 979) `static void go_serve(const char *args)`
+  - `go_stop` (function, line 1111) `static void go_stop(void)`
+  - `go` (function, line 1132) `void go(char *args, int alen)`
+  - `desktop` (function, line 13) `* watch the live desktop (MITRE T1021.005). * mode = view (default) or full (mouse + keyboard * injection, a...`
+  - `BeaconPrintf` (function, line 45) `extern void BeaconPrintf(int type, const char *fmt, ...);`
+  - `short` (function, line 77) `typedef unsigned short (WINAPI *htons_t)(unsigned short);`
+  - `long` (function, line 78) `typedef unsigned long (WINAPI *htonl_t)(unsigned long);`
+  - `__imp_WSAStartup` (variable, line 47) `extern void *__imp_WSAStartup;`
+  - `__imp_WSASocketA` (variable, line 48) `extern void *__imp_WSASocketA;`
+  - `__imp_bind` (variable, line 49) `extern void *__imp_bind;`
+  - `__imp_listen` (variable, line 50) `extern void *__imp_listen;`
+  - `__imp_accept` (variable, line 51) `extern void *__imp_accept;`
+  - `__imp_send` (variable, line 52) `extern void *__imp_send;`
+  - `__imp_recv` (variable, line 53) `extern void *__imp_recv;`
+  - `__imp_closesocket` (variable, line 54) `extern void *__imp_closesocket;`
+  - `__imp_htons` (variable, line 55) `extern void *__imp_htons;`
+  - `__imp_htonl` (variable, line 56) `extern void *__imp_htonl;`
+  - `__imp_select` (variable, line 57) `extern void *__imp_select;`
+  - `__imp_ioctlsocket` (variable, line 58) `extern void *__imp_ioctlsocket;`
+  - `__imp_LoadLibraryA` (variable, line 59) `extern void *__imp_LoadLibraryA;`
+  - `__imp_GetModuleHandleA` (variable, line 60) `extern void *__imp_GetModuleHandleA;`
+  - `__imp_GetProcAddress` (variable, line 61) `extern void *__imp_GetProcAddress;`
+  - `__imp_VirtualAlloc` (variable, line 62) `extern void *__imp_VirtualAlloc;`
+  - `__imp_VirtualFree` (variable, line 63) `extern void *__imp_VirtualFree;`
+  - `__imp_CreateThread` (variable, line 64) `extern void *__imp_CreateThread;`
+  - `__imp_Sleep` (variable, line 65) `extern void *__imp_Sleep;`
+  - `__imp_CloseHandle` (variable, line 66) `extern void *__imp_CloseHandle;`
+  - `__imp_GetTickCount64` (variable, line 67) `extern void *__imp_GetTickCount64;`
+  - `WIN32_LEAN_AND_MEAN` (macro, line 29) `#define WIN32_LEAN_AND_MEAN`
+  - `CALLBACK_OUTPUT` (macro, line 33) `#define CALLBACK_OUTPUT`
+  - `CALLBACK_ERROR` (macro, line 34) `#define CALLBACK_ERROR`
+  - `DVNC_MAX_B64` (macro, line 36) `#define DVNC_MAX_B64`
+  - `DVNC_CHUNK` (macro, line 37) `#define DVNC_CHUNK`
+  - `DVNC_EVENT_NAME` (macro, line 38) `#define DVNC_EVENT_NAME`
+  - `DVNC_DEFAULT_PORT` (macro, line 39) `#define DVNC_DEFAULT_PORT`
+  - `DVNC_DEFAULT_SCALE` (macro, line 40) `#define DVNC_DEFAULT_SCALE`
+  - `DVNC_POLL_MS` (macro, line 41) `#define DVNC_POLL_MS`
+  - `FIONBIO_IOCTL` (macro, line 42) `#define FIONBIO_IOCTL`
+
+## getsystem.c
+- Doc: dwSize: define TH32CS_SNAPPROCESS 0x00000002
+- Layer: utility
+- Language: c
+- Symbols:
+  - `tagPROCESSENTRY32` (struct, line 31)
+  - `dwSize` (type_alias, line 30) `typedef struct tagPROCESSENTRY32 { DWORD dwSize;`
+  - `my_stricmp` (function, line 44) `static int my_stricmp(const char* s1, const char* s2)`
+  - `go` (function, line 57) `void go(char *args, int alen)`
+  - `__imp_LoadLibraryA` (variable, line 25) `extern PVOID __imp_LoadLibraryA;`
+  - `__imp_GetProcAddress` (variable, line 26) `extern PVOID __imp_GetProcAddress;`
+  - `__imp_CloseHandle` (variable, line 27) `extern PVOID __imp_CloseHandle;`
+  - `WIN32_LEAN_AND_MEAN` (macro, line 20) `#define WIN32_LEAN_AND_MEAN`
+  - `TH32CS_SNAPPROCESS` (macro, line 29) `#define TH32CS_SNAPPROCESS`
+- Depends on: `beacon.h`
+
+## loader.c
+- Doc: lpBaseOfDll: define NtCurrentProcess() ((HANDLE)(LONG_PTR)-1)
+- Layer: utility
+- Language: c
+- Symbols:
+  - `_BASE_RELOCATION_ENTRY` (struct, line 40)
+  - `_MODULEINFO` (struct, line 52)
+  - `DATA` (struct, line 35)
+  - `12` (type_alias, line 39) `typedef struct _BASE_RELOCATION_ENTRY { WORD Offset : 12;`
+  - `NTSTATUS` (type_alias, line 44) `typedef LONG NTSTATUS;`
+  - `lpBaseOfDll` (type_alias, line 51) `typedef struct _MODULEINFO { LPVOID lpBaseOfDll;`
+  - `HCRYPTPROV` (type_alias, line 57) `typedef ULONG_PTR HCRYPTPROV;`
+  - `HCRYPTHASH` (type_alias, line 59) `typedef ULONG_PTR HCRYPTHASH;`
+  - `HCRYPTKEY` (type_alias, line 60) `typedef ULONG_PTR HCRYPTKEY;`
+  - `HINTERNET` (type_alias, line 61) `typedef void* HINTERNET;`
+  - `ALG_ID` (type_alias, line 62) `typedef WORD ALG_ID;`
+  - `INTERNET_PORT` (type_alias, line 63) `typedef WORD INTERNET_PORT;`
+  - `my_stricmp` (function, line 92) `static int my_stricmp(const char *s1, const char *s2)`
+  - `my_memcpy` (function, line 105) `static void* my_memcpy(void* dst, const void* src, size_t len)`
+  - `my_strcpy` (function, line 113) `static void my_strcpy(char* dst, const char* src)`
+  - `my_atoi` (function, line 118) `static int my_atoi(const char* str)`
+  - `ParseArgs` (function, line 127) `static void ParseArgs(const char* args, int alen,
+                      char* host, int* port, ch...`
+  - `hookGetCommandLineW` (function, line 171) `LPWSTR hookGetCommandLineW()`
+  - `hookGetCommandLineA` (function, line 172) `LPSTR hookGetCommandLineA()`
+  - `hook__p___argv` (function, line 173) `char*** __cdecl hook__p___argv(void)`
+  - `hook__p___wargv` (function, line 174) `wchar_t*** __cdecl hook__p___wargv(void)`
+  - `hook__p___argc` (function, line 175) `int* __cdecl hook__p___argc(void)`
+  - `hook__wgetmainargs` (function, line 177) `int hook__wgetmainargs(int* _Argc, wchar_t*** _Argv, wchar_t*** _Env, int _useless_, void* _useless)`
+  - `hook__getmainargs` (function, line 183) `int hook__getmainargs(int* _Argc, char*** _Argv, char*** _Env, int _useless_, void* _useless)`
+  - `hookexit` (function, line 189) `int __cdecl hookexit(int status)`
+  - `hookExitProcess` (function, line 200) `void __stdcall hookExitProcess(UINT statuscode)`
+  - `masqueradeCmdline` (function, line 207) `void masqueradeCmdline()`
+  - `GetNTHeaders` (function, line 304) `char* GetNTHeaders(char* pe_buffer)`
+  - `GetPEDirectory` (function, line 316) `IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)`
+  - `RepairIAT` (function, line 326) `BOOL RepairIAT(PVOID modulePtr)`
+  - `my_stricmp` (function, line 383) `my_stricmp(func_name, "exit") == 0 ||
+                    my_stricmp(func_name, "_Exit") == 0 ||
+...`
+  - `RunPE` (function, line 404) `DWORD WINAPI RunPE(LPVOID lpParameter)`
+  - `PELoader` (function, line 410) `void PELoader(char* data, DWORD datasize)`
+  - `GetData` (function, line 508) `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource,
+             LPVOID (WINAPI *pVirtua...`
+  - `DecryptAES` (function, line 701) `void DecryptAES(char* shellcode, DWORD shellcodeLen, char* key, DWORD keyLen)`
+  - `go` (function, line 770) `void go(char *args, int alen)`
+  - `__imp_LoadLibraryA` (variable, line 29) `extern PVOID __imp_LoadLibraryA;`
+  - `__imp_GetProcAddress` (variable, line 30) `extern PVOID __imp_GetProcAddress;`
+  - `WIN32_LEAN_AND_MEAN` (macro, line 20) `#define WIN32_LEAN_AND_MEAN`
+  - `NT_SUCCESS` (macro, line 47) `#define NT_SUCCESS(Status)`
+  - `NtCurrentProcess` (macro, line 50) `#define NtCurrentProcess()`
+  - `PROV_RSA_AES` (macro, line 65) `#define PROV_RSA_AES`
+  - `CRYPT_VERIFYCONTEXT` (macro, line 66) `#define CRYPT_VERIFYCONTEXT`
+  - `CALG_SHA_256` (macro, line 67) `#define CALG_SHA_256`
+  - `CALG_AES_256` (macro, line 68) `#define CALG_AES_256`
+  - `WINHTTP_ACCESS_TYPE_DEFAULT_PROXY` (macro, line 70) `#define WINHTTP_ACCESS_TYPE_DEFAULT_PROXY`
+  - `WINHTTP_NO_PROXY_NAME` (macro, line 71) `#define WINHTTP_NO_PROXY_NAME`
+  - `WINHTTP_NO_PROXY_BYPASS` (macro, line 72) `#define WINHTTP_NO_PROXY_BYPASS`
+  - `WINHTTP_NO_REFERER` (macro, line 73) `#define WINHTTP_NO_REFERER`
+  - `WINHTTP_DEFAULT_ACCEPT_TYPES` (macro, line 74) `#define WINHTTP_DEFAULT_ACCEPT_TYPES`
+  - `WINHTTP_NO_ADDITIONAL_HEADERS` (macro, line 75) `#define WINHTTP_NO_ADDITIONAL_HEADERS`
+  - `WINHTTP_NO_REQUEST_DATA` (macro, line 76) `#define WINHTTP_NO_REQUEST_DATA`
+- Depends on: `beacon.h`
+
+## loader2.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `IsMemoryReadableSafe` (function, line 93) `static BOOLEAN IsMemoryReadableSafe(LPVOID ptr, SIZE_T size)`
+  - `CorrectedAPCBasedInjection` (function, line 128) `static BOOLEAN CorrectedAPCBasedInjection(DWORD target_pid, LPVOID shellcode, SIZE_T shellcode_size)`
+  - `FunctionalCOMHijack` (function, line 226) `static BOOLEAN FunctionalCOMHijack()`
+  - `EnhancedVectoredExceptionHandler` (function, line 319) `static LONG WINAPI EnhancedVectoredExceptionHandler(PEXCEPTION_POINTERS ExceptionInfo)`
+  - `EnhancedAMSIBypass` (function, line 379) `static BOOLEAN EnhancedAMSIBypass()`
+  - `EnhancedMemoryFluctuationWithAdvancedVEH` (function, line 421) `static BOOLEAN EnhancedMemoryFluctuationWithAdvancedVEH()`
+  - `main` (function, line 477) `int main(int argc, char* argv[])`
+  - `APC_TARGET_DLL` (macro, line 25) `#define APC_TARGET_DLL`
+  - `REMOTE_THREADLESS_PORT` (macro, line 26) `#define REMOTE_THREADLESS_PORT`
+  - `TRIGGER_FILE` (macro, line 27) `#define TRIGGER_FILE`
+  - `MALICIOUS_CLSID` (macro, line 30) `#define MALICIOUS_CLSID`
+  - `MALICIOUS_INTERFACE_IID` (macro, line 31) `#define MALICIOUS_INTERFACE_IID`
+  - `REGISTRY_KEY_SOFTWARE_CLASSES` (macro, line 32) `#define REGISTRY_KEY_SOFTWARE_CLASSES`
+  - `TRIGGER_CLASS` (macro, line 33) `#define TRIGGER_CLASS`
+  - `VEH_EXCEPTION_CODE` (macro, line 36) `#define VEH_EXCEPTION_CODE`
+  - `VEH_NONCONTINUABLE` (macro, line 37) `#define VEH_NONCONTINUABLE`
+  - `VEH_SINGLE_STEP` (macro, line 38) `#define VEH_SINGLE_STEP`
+
+## loader_fluc.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `_MODULEINFO` (struct, line 36)
+  - `DATA` (struct, line 77)
+  - `SLEEP_HOOK` (struct, line 78)
+  - `FLUX_CTX` (struct, line 79)
+  - `HINTERNET` (type_alias, line 8) `typedef void* HINTERNET;`
+  - `HCRYPTPROV` (type_alias, line 9) `typedef void* HCRYPTPROV;`
+  - `HCRYPTHASH` (type_alias, line 10) `typedef void* HCRYPTHASH;`
+  - `HCRYPTKEY` (type_alias, line 11) `typedef void* HCRYPTKEY;`
+  - `NTSTATUS` (type_alias, line 12) `typedef ULONG NTSTATUS;`
+  - `ALG_ID` (type_alias, line 13) `typedef WORD ALG_ID;`
+  - `LPCWSTR` (type_alias, line 14) `typedef const wchar_t* LPCWSTR;`
+  - `LPWSTR` (type_alias, line 15) `typedef wchar_t* LPWSTR;`
+  - `LPCSTR` (type_alias, line 16) `typedef const char* LPCSTR;`
+  - `LPSTR` (type_alias, line 17) `typedef char* LPSTR;`
+  - `LONG` (type_alias, line 18) `typedef long LONG;`
+  - `DWORD` (type_alias, line 19) `typedef unsigned long DWORD;`
+  - `WORD` (type_alias, line 20) `typedef unsigned short WORD;`
+  - `LPVOID` (type_alias, line 21) `typedef void* LPVOID;`
+  - `HANDLE` (type_alias, line 22) `typedef void* HANDLE;`
+  - `BOOL` (type_alias, line 23) `typedef int BOOL;`
+  - `UINT` (type_alias, line 24) `typedef unsigned int UINT;`
+  - `DWORD_PTR` (type_alias, line 25) `typedef unsigned long long DWORD_PTR;`
+  - `LPDWORD` (type_alias, line 26) `typedef DWORD* LPDWORD;`
+  - `LPBYTE` (type_alias, line 27) `typedef BYTE* LPBYTE;`
+  - `LPCVOID` (type_alias, line 28) `typedef const void* LPCVOID;`
+  - `HINTERNET` (type_alias, line 29) `typedef void* HINTERNET;`
+  - `HCRYPTPROV` (type_alias, line 30) `typedef void* HCRYPTPROV;`
+  - `HCRYPTHASH` (type_alias, line 31) `typedef void* HCRYPTHASH;`
+  - `HCRYPTKEY` (type_alias, line 32) `typedef void* HCRYPTKEY;`
+  - `NTSTATUS` (type_alias, line 33) `typedef ULONG NTSTATUS;`
+  - `ALG_ID` (type_alias, line 34) `typedef WORD ALG_ID;`
+  - `LPDWORD_PTR` (type_alias, line 35) `typedef DWORD_PTR* LPDWORD_PTR;`
+  - `lpBaseOfDll` (type_alias, line 36) `typedef struct _MODULEINFO { LPVOID lpBaseOfDll;`
+  - `my_memcpy` (function, line 92) `static void* my_memcpy(void* d, const void* s, SIZE_T n)`
+  - `my_stricmp` (function, line 93) `static int my_stricmp(const char* a, const char* b)`
+  - `VEH` (function, line 98) `static LONG CALLBACK VEH(PEXCEPTION_POINTERS p)`
+  - `InstallHook` (function, line 122) `static BOOL InstallHook(BYTE* target, LPVOID hook, BYTE* backup)`
+  - `RemoveHook` (function, line 137) `static void RemoveHook(BYTE* target, BYTE* backup)`
+  - `HookedSleep` (function, line 144) `static void WINAPI HookedSleep(DWORD ms)`
+  - `GetNTHeaders` (function, line 173) `char* GetNTHeaders(char* pe_buffer)`
+  - `GetPEDirectory` (function, line 184) `IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)`
+  - `RepairIAT` (function, line 193) `BOOL RepairIAT(PVOID modulePtr)`
+  - `RunPE` (function, line 243) `DWORD WINAPI RunPE(LPVOID lpParameter)`
+  - `PELoader` (function, line 249) `void PELoader(char* data, DWORD datasize)`
+  - `DecryptAES` (function, line 361) `void DecryptAES(char* data, DWORD* dataLen, char* key, DWORD keyLen)`
+  - `GetData` (function, line 405) `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource,
+             LPVOID (WINAPI *pVirtua...`
+  - `ParseArgs` (function, line 494) `static void ParseArgs(const char* args, int alen, char* host, int* port, char* pe, char* key, BOO...`
+  - `go` (function, line 523) `void go(char *args, int alen)`
+  - `__imp_LoadLibraryA` (variable, line 57) `extern PVOID __imp_LoadLibraryA;`
+  - `__imp_GetProcAddress` (variable, line 58) `extern PVOID __imp_GetProcAddress;`
+  - `__imp_VirtualAlloc` (variable, line 59) `extern PVOID __imp_VirtualAlloc;`
+  - `__imp_VirtualFree` (variable, line 60) `extern PVOID __imp_VirtualFree;`
+  - `__imp_VirtualProtect` (variable, line 61) `extern PVOID __imp_VirtualProtect;`
+  - `__imp_Sleep` (variable, line 62) `extern PVOID __imp_Sleep;`
+  - `__imp_CreateThread` (variable, line 63) `extern PVOID __imp_CreateThread;`
+  - `__imp_WaitForSingleObject` (variable, line 64) `extern PVOID __imp_WaitForSingleObject;`
+  - `__imp_CloseHandle` (variable, line 65) `extern PVOID __imp_CloseHandle;`
+  - `__imp_MultiByteToWideChar` (variable, line 66) `extern PVOID __imp_MultiByteToWideChar;`
+  - `__imp_WideCharToMultiByte` (variable, line 67) `extern PVOID __imp_WideCharToMultiByte;`
+  - `__imp_LocalAlloc` (variable, line 68) `extern PVOID __imp_LocalAlloc;`
+  - `__imp_LocalFree` (variable, line 69) `extern PVOID __imp_LocalFree;`
+  - `__imp_RtlZeroMemory` (variable, line 70) `extern PVOID __imp_RtlZeroMemory;`
+  - `__imp_RtlCopyMemory` (variable, line 71) `extern PVOID __imp_RtlCopyMemory;`
+  - `__imp_GetCurrentProcess` (variable, line 72) `extern PVOID __imp_GetCurrentProcess;`
+  - `WIN32_LEAN_AND_MEAN` (macro, line 1) `#define WIN32_LEAN_AND_MEAN`
+  - `NT_SUCCESS` (macro, line 38) `#define NT_SUCCESS(Status)`
+  - `NtCurrentProcess` (macro, line 39) `#define NtCurrentProcess()`
+  - `PROV_RSA_AES` (macro, line 41) `#define PROV_RSA_AES`
+  - `CRYPT_VERIFYCONTEXT` (macro, line 42) `#define CRYPT_VERIFYCONTEXT`
+  - `CALG_SHA_256` (macro, line 43) `#define CALG_SHA_256`
+  - `CALG_AES_256` (macro, line 44) `#define CALG_AES_256`
+  - `WINHTTP_ACCESS_TYPE_DEFAULT_PROXY` (macro, line 46) `#define WINHTTP_ACCESS_TYPE_DEFAULT_PROXY`
+  - `WINHTTP_NO_PROXY_NAME` (macro, line 47) `#define WINHTTP_NO_PROXY_NAME`
+  - `WINHTTP_NO_PROXY_BYPASS` (macro, line 48) `#define WINHTTP_NO_PROXY_BYPASS`
+  - `WINHTTP_NO_REFERER` (macro, line 49) `#define WINHTTP_NO_REFERER`
+  - `WINHTTP_DEFAULT_ACCEPT_TYPES` (macro, line 50) `#define WINHTTP_DEFAULT_ACCEPT_TYPES`
+  - `WINHTTP_NO_ADDITIONAL_HEADERS` (macro, line 51) `#define WINHTTP_NO_ADDITIONAL_HEADERS`
+  - `WINHTTP_NO_REQUEST_DATA` (macro, line 52) `#define WINHTTP_NO_REQUEST_DATA`
+- Depends on: `beacon.h`
+
+## shellcodeloader.c
+- Doc: UniqueProcess: ifndef NT_SUCCESS define NT_SUCCESS(Status) ((NTSTATUS)(Status) >= 0) endif
+- Layer: utility
+- Language: c
+- Symbols:
+  - `_CLIENT_ID` (struct, line 51)
+  - `_UNICODE_STRING` (struct, line 56)
+  - `_OBJECT_ATTRIBUTES` (struct, line 62)
+  - `_PEB_LDR_DATA` (struct, line 83)
+  - `_LDR_MODULE` (struct, line 89)
+  - `_PEB` (struct, line 105)
+  - `DATA` (struct, line 255)
+  - `NTSTATUS` (type_alias, line 46) `typedef LONG NTSTATUS;`
+  - `UniqueProcess` (type_alias, line 50) `typedef struct _CLIENT_ID { PVOID UniqueProcess;`
+  - `Length` (type_alias, line 55) `typedef struct _UNICODE_STRING { USHORT Length;`
+  - `Length` (type_alias, line 61) `typedef struct _OBJECT_ATTRIBUTES { ULONG Length;`
+  - `Reserved1` (type_alias, line 83) `typedef struct _PEB_LDR_DATA { BYTE Reserved1[8];`
+  - `InLoadOrderModuleList` (type_alias, line 88) `typedef struct _LDR_MODULE { LIST_ENTRY InLoadOrderModuleList;`
+  - `Reserved1` (type_alias, line 104) `typedef struct _PEB { BYTE Reserved1[2];`
+  - `HINTERNET` (type_alias, line 259) `typedef void* HINTERNET;`
+  - `my_memcpy` (function, line 123) `static void* my_memcpy(void* dst, const void* src, size_t len)`
+  - `my_strlen` (function, line 130) `static int my_strlen(const char* str)`
+  - `my_atoi` (function, line 136) `static int my_atoi(const char* str)`
+  - `ParseArgs` (function, line 145) `static void ParseArgs(const char* args, int alen,
+                      DWORD* pid, char* dll, ch...`
+  - `HashStringFowlerNollVoVariant1aA` (function, line 185) `ULONG HashStringFowlerNollVoVariant1aA(LPCSTR String)`
+  - `HashStringFowlerNollVoVariant1aW` (function, line 194) `ULONG HashStringFowlerNollVoVariant1aW(LPCWSTR String)`
+  - `_GetModuleHandle` (function, line 206) `HMODULE _GetModuleHandle(ULONG dllHash)`
+  - `_GetProcAddress` (function, line 223) `FARPROC _GetProcAddress(HMODULE dllBase, ULONG funcHash)`
+  - `GetData` (function, line 269) `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource,
+             LPVOID (WINAPI *pVirtua...`
+  - `findMemoryHole` (function, line 392) `UINT_PTR findMemoryHole(HANDLE proc, UINT_PTR exportAddr, SIZE_T size)`
+  - `go` (function, line 419) `void go(char *args, int alen)`
+  - `__imp_LoadLibraryA` (variable, line 40) `extern PVOID __imp_LoadLibraryA;`
+  - `__imp_GetProcAddress` (variable, line 41) `extern PVOID __imp_GetProcAddress;`
+  - `WIN32_LEAN_AND_MEAN` (macro, line 33) `#define WIN32_LEAN_AND_MEAN`
+  - `NT_SUCCESS` (macro, line 48) `#define NT_SUCCESS(Status)`
+  - `InitializeObjectAttributes` (macro, line 71) `#define InitializeObjectAttributes(p, n, a, r, s)`
+  - `WINHTTP_ACCESS_TYPE_DEFAULT_PROXY` (macro, line 261) `#define WINHTTP_ACCESS_TYPE_DEFAULT_PROXY`
+  - `WINHTTP_NO_PROXY_NAME` (macro, line 262) `#define WINHTTP_NO_PROXY_NAME`
+  - `WINHTTP_NO_PROXY_BYPASS` (macro, line 263) `#define WINHTTP_NO_PROXY_BYPASS`
+  - `WINHTTP_NO_REFERER` (macro, line 264) `#define WINHTTP_NO_REFERER`
+  - `WINHTTP_DEFAULT_ACCEPT_TYPES` (macro, line 265) `#define WINHTTP_DEFAULT_ACCEPT_TYPES`
+  - `WINHTTP_NO_ADDITIONAL_HEADERS` (macro, line 266) `#define WINHTTP_NO_ADDITIONAL_HEADERS`
+  - `WINHTTP_NO_REQUEST_DATA` (macro, line 267) `#define WINHTTP_NO_REQUEST_DATA`
+- Depends on: `beacon.h`
+
+## sudo.c
+- Doc: dwSize: define TH32CS_SNAPPROCESS 0x00000002
+- Layer: utility
+- Language: c
+- Symbols:
+  - `tagPROCESSENTRY32` (struct, line 33)
+  - `tagPROCESSENTRY32` (struct, line 265)
+  - `dwSize` (type_alias, line 32) `typedef struct tagPROCESSENTRY32 { DWORD dwSize;`
+  - `dwSize` (type_alias, line 264) `typedef struct tagPROCESSENTRY32 { DWORD dwSize;`
+  - `my_stricmp` (function, line 46) `static int my_stricmp(const char* s1, const char* s2)`
+  - `go` (function, line 59) `void go(char *args, int alen)`
+  - `my_stricmp` (function, line 278) `static int my_stricmp(const char* s1, const char* s2)`
+  - `go` (function, line 291) `void go(char *args, int alen)`
+  - `__imp_LoadLibraryA` (variable, line 25) `extern PVOID __imp_LoadLibraryA;`
+  - `__imp_GetProcAddress` (variable, line 26) `extern PVOID __imp_GetProcAddress;`
+  - `__imp_CloseHandle` (variable, line 27) `extern PVOID __imp_CloseHandle;`
+  - `__imp_ImpersonateLoggedOnUser` (variable, line 28) `extern PVOID __imp_ImpersonateLoggedOnUser;`
+  - `__imp_RevertToSelf` (variable, line 29) `extern PVOID __imp_RevertToSelf;`
+  - `__imp_LoadLibraryA` (variable, line 257) `extern PVOID __imp_LoadLibraryA;`
+  - `__imp_GetProcAddress` (variable, line 258) `extern PVOID __imp_GetProcAddress;`
+  - `__imp_CloseHandle` (variable, line 259) `extern PVOID __imp_CloseHandle;`
+  - `__imp_ImpersonateLoggedOnUser` (variable, line 260) `extern PVOID __imp_ImpersonateLoggedOnUser;`
+  - `__imp_RevertToSelf` (variable, line 261) `extern PVOID __imp_RevertToSelf;`
+  - `WIN32_LEAN_AND_MEAN` (macro, line 20) `#define WIN32_LEAN_AND_MEAN`
+  - `TH32CS_SNAPPROCESS` (macro, line 31) `#define TH32CS_SNAPPROCESS`
+  - `TH32CS_SNAPPROCESS` (macro, line 263) `#define TH32CS_SNAPPROCESS`
+- Depends on: `beacon.h`

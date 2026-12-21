@@ -3,30 +3,59 @@
     {
       "name": "imp",
       "files": [
+        "desktop_vnc.c",
         "getsystem.c",
         "loader.c",
         "loader_fluc.c",
         "shellcodeloader.c",
         "sudo.c"
       ],
-      "mentions": 33,
+      "mentions": 54,
       "confidence": "EXTRACTED"
     },
     {
       "name": "get",
       "files": [
+        "desktop_vnc.c",
         "getsystem.c",
         "loader.c",
         "loader_fluc.c",
         "shellcodeloader.c",
         "sudo.c"
       ],
-      "mentions": 20,
+      "mentions": 24,
       "confidence": "EXTRACTED"
     },
     {
       "name": "handle",
       "files": [
+        "desktop_vnc.c",
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 12,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "load",
+      "files": [
+        "desktop_vnc.c",
+        "getsystem.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 9,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "proc",
+      "files": [
+        "desktop_vnc.c",
         "getsystem.c",
         "loader.c",
         "loader_fluc.c",
@@ -39,82 +68,85 @@
     {
       "name": "address",
       "files": [
+        "desktop_vnc.c",
         "getsystem.c",
         "loader.c",
         "loader_fluc.c",
         "shellcodeloader.c",
         "sudo.c"
       ],
-      "mentions": 7,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "load",
-      "files": [
-        "getsystem.c",
-        "loader.c",
-        "loader_fluc.c",
-        "shellcodeloader.c",
-        "sudo.c"
-      ],
-      "mentions": 7,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "proc",
-      "files": [
-        "getsystem.c",
-        "loader.c",
-        "loader_fluc.c",
-        "shellcodeloader.c",
-        "sudo.c"
-      ],
-      "mentions": 7,
+      "mentions": 8,
       "confidence": "EXTRACTED"
     },
     {
       "name": "lean",
       "files": [
+        "desktop_vnc.c",
         "getsystem.c",
         "loader.c",
         "loader_fluc.c",
         "shellcodeloader.c",
         "sudo.c"
       ],
-      "mentions": 6,
+      "mentions": 7,
       "confidence": "EXTRACTED"
     },
     {
       "name": "library",
       "files": [
+        "desktop_vnc.c",
         "getsystem.c",
         "loader.c",
         "loader_fluc.c",
         "shellcodeloader.c",
         "sudo.c"
       ],
-      "mentions": 6,
+      "mentions": 7,
       "confidence": "EXTRACTED"
     },
     {
       "name": "mean",
       "files": [
+        "desktop_vnc.c",
         "getsystem.c",
         "loader.c",
         "loader_fluc.c",
         "shellcodeloader.c",
         "sudo.c"
       ],
-      "mentions": 6,
+      "mentions": 7,
       "confidence": "EXTRACTED"
     },
     {
       "name": "win32",
       "files": [
+        "desktop_vnc.c",
         "getsystem.c",
         "loader.c",
         "loader_fluc.c",
         "shellcodeloader.c",
+        "sudo.c"
+      ],
+      "mentions": 7,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "default",
+      "files": [
+        "desktop_vnc.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 8,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "close",
+      "files": [
+        "desktop_vnc.c",
+        "getsystem.c",
+        "loader_fluc.c",
         "sudo.c"
       ],
       "mentions": 6,
@@ -143,10 +175,43 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "accept",
+      "files": [
+        "desktop_vnc.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "bypass",
       "files": [
         "loader.c",
         "loader2.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "name",
+      "files": [
+        "desktop_vnc.c",
+        "loader.c",
+        "loader_fluc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 4,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "parse",
+      "files": [
+        "desktop_vnc.c",
+        "loader.c",
         "loader_fluc.c",
         "shellcodeloader.c"
       ],
@@ -204,11 +269,11 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "default",
+      "name": "beacon",
       "files": [
-        "loader.c",
-        "loader_fluc.c",
-        "shellcodeloader.c"
+        "beacon.h",
+        "desktop_vnc.c",
+        "loader.c"
       ],
       "mentions": 6,
       "confidence": "EXTRACTED"
@@ -264,16 +329,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "close",
-      "files": [
-        "getsystem.c",
-        "loader_fluc.c",
-        "sudo.c"
-      ],
-      "mentions": 4,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "hinternet",
       "files": [
         "loader.c",
@@ -281,16 +336,6 @@
         "shellcodeloader.c"
       ],
       "mentions": 4,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "accept",
-      "files": [
-        "loader.c",
-        "loader_fluc.c",
-        "shellcodeloader.c"
-      ],
-      "mentions": 3,
       "confidence": "EXTRACTED"
     },
     {
@@ -354,6 +399,26 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "key",
+      "files": [
+        "desktop_vnc.c",
+        "loader.c",
+        "loader2.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "long",
+      "files": [
+        "desktop_vnc.c",
+        "loader.c",
+        "loader_fluc.c"
+      ],
+      "mentions": 3,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "memcpy",
       "files": [
         "loader.c",
@@ -364,21 +429,11 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "name",
+      "name": "port",
       "files": [
+        "desktop_vnc.c",
         "loader.c",
-        "loader_fluc.c",
-        "shellcodeloader.c"
-      ],
-      "mentions": 3,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "parse",
-      "files": [
-        "loader.c",
-        "loader_fluc.c",
-        "shellcodeloader.c"
+        "loader2.c"
       ],
       "mentions": 3,
       "confidence": "EXTRACTED"
@@ -442,6 +497,15 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "module",
+      "files": [
+        "desktop_vnc.c",
+        "shellcodeloader.c"
+      ],
+      "mentions": 7,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "veh",
       "files": [
         "loader2.c",
@@ -466,51 +530,6 @@
         "sudo.c"
       ],
       "mentions": 6,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "th32",
-      "files": [
-        "getsystem.c",
-        "sudo.c"
-      ],
-      "mentions": 6,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "beacon",
-      "files": [
-        "beacon.h",
-        "loader.c"
-      ],
-      "mentions": 5,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "calg",
-      "files": [
-        "loader.c",
-        "loader_fluc.c"
-      ],
-      "mentions": 4,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "current",
-      "files": [
-        "loader.c",
-        "loader_fluc.c"
-      ],
-      "mentions": 4,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "decrypt",
-      "files": [
-        "loader.c",
-        "loader_fluc.c"
-      ],
-      "mentions": 4,
       "confidence": "EXTRACTED"
     }
   ],
@@ -1516,72 +1535,6 @@
       ]
     },
     {
-      "source": "calg",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.4,
-      "confidence": "INFERRED",
-      "evidence": [
-        "loader.c->beacon.h",
-        "loader_fluc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "calg",
-      "target": "beacon",
-      "verb": "depends_on",
-      "strength": 0.4,
-      "confidence": "INFERRED",
-      "evidence": [
-        "loader.c->beacon.h",
-        "loader_fluc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "current",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.4,
-      "confidence": "INFERRED",
-      "evidence": [
-        "loader.c->beacon.h",
-        "loader_fluc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "current",
-      "target": "beacon",
-      "verb": "depends_on",
-      "strength": 0.4,
-      "confidence": "INFERRED",
-      "evidence": [
-        "loader.c->beacon.h",
-        "loader_fluc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "decrypt",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.4,
-      "confidence": "INFERRED",
-      "evidence": [
-        "loader.c->beacon.h",
-        "loader_fluc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "decrypt",
-      "target": "beacon",
-      "verb": "depends_on",
-      "strength": 0.4,
-      "confidence": "INFERRED",
-      "evidence": [
-        "loader.c->beacon.h",
-        "loader_fluc.c->beacon.h"
-      ]
-    },
-    {
       "source": "dll",
       "target": "beacon",
       "verb": "consumes",
@@ -1616,6 +1569,28 @@
     },
     {
       "source": "hook",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "long",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.4,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h",
+        "loader_fluc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "long",
       "target": "beacon",
       "verb": "depends_on",
       "strength": 0.4,
@@ -1670,25 +1645,63 @@
       ]
     },
     {
-      "source": "th32",
+      "source": "key",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.4,
+      "strength": 0.2,
       "confidence": "INFERRED",
       "evidence": [
-        "getsystem.c->beacon.h",
-        "sudo.c->beacon.h"
+        "loader.c->beacon.h"
       ]
     },
     {
-      "source": "th32",
+      "source": "key",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.4,
+      "strength": 0.2,
       "confidence": "INFERRED",
       "evidence": [
-        "getsystem.c->beacon.h",
-        "sudo.c->beacon.h"
+        "loader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "module",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.2,
+      "confidence": "INFERRED",
+      "evidence": [
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "module",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.2,
+      "confidence": "INFERRED",
+      "evidence": [
+        "shellcodeloader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "port",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.2,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h"
+      ]
+    },
+    {
+      "source": "port",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.2,
+      "confidence": "INFERRED",
+      "evidence": [
+        "loader.c->beacon.h"
       ]
     },
     {
@@ -1713,15 +1726,15 @@
     }
   ],
   "dialectic": [
-    "Thesis: `accept` centralizes 3 files; Antithesis: `access` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `accept` centralizes 3 files; Antithesis: `additional` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `accept` centralizes 3 files; Antithesis: `address` pulls 5 files with 3 shared (Jaccard 0.60); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `accept` centralizes 3 files; Antithesis: `aes` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `accept` centralizes 3 files; Antithesis: `args` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `accept` centralizes 3 files; Antithesis: `bof` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `accept` centralizes 3 files; Antithesis: `bypass` pulls 4 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `accept` centralizes 3 files; Antithesis: `calg` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `accept` centralizes 3 files; Antithesis: `current` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `accept` centralizes 3 files; Antithesis: `data` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
+    "Thesis: `accept` centralizes 4 files; Antithesis: `access` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 4 files; Antithesis: `additional` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 4 files; Antithesis: `address` pulls 6 files with 4 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 4 files; Antithesis: `aes` pulls 2 files with 2 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 4 files; Antithesis: `args` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 4 files; Antithesis: `beacon` pulls 3 files with 2 shared (Jaccard 0.40); Synthesis: should they merge, split by layer, or keep `consumes` explicit?",
+    "Thesis: `accept` centralizes 4 files; Antithesis: `bof` pulls 2 files with 2 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 4 files; Antithesis: `bypass` pulls 4 files with 3 shared (Jaccard 0.60); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 4 files; Antithesis: `close` pulls 4 files with 2 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `accept` centralizes 4 files; Antithesis: `data` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
   ]
 }

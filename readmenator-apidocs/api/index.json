@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "format": "jsonl",
+ "meta": {
+  "modules": 9,
+  "entities": 240,
+  "languages": {
+   "c": 7,
+   "h": 1,
+   "sh": 1
+  },
+  "kinds": {
+   "function": 43,
+   "macro": 65,
+   "module": 9,
+   "struct": 20,
+   "type_alias": 49,
+   "variable": 54
+  },
+  "truncated": false,
+  "skipped_files": 0,
+  "privacy_mode": false
+ },
+ "coverage": {
+  "overall": {
+   "documented": 35,
+   "total": 186,
+   "percent": 18.8
+  },
+  "by_kind": {
+   "function": {
+    "documented": 15,
+    "total": 43,
+    "percent": 34.9
+   },
+   "macro": {
+    "documented": 7,
+    "total": 65,
+    "percent": 10.8
+   },
+   "module": {
+    "documented": 1,
+    "total": 9,
+    "percent": 11.1
+   },
+   "struct": {
+    "documented": 4,
+    "total": 20,
+    "percent": 20.0
+   },
+   "type_alias": {
+    "documented": 8,
+    "total": 49,
+    "percent": 16.3
+   }
+  },
+  "by_module": {
+   "beacon.h": {
+    "documented": 0,
+    "total": 4,
+    "percent": 0.0
+   },
+   "build.sh": {
+    "documented": 0,
+    "total": 1,
+    "percent": 0.0
+   },
+   "desktop_vnc.c": {
+    "documented": 0,
+    "total": 18,
+    "percent": 0.0
+   },
+   "getsystem.c": {
+    "documented": 2,
+    "total": 6,
+    "percent": 33.3
+   },
+   "loader.c": {
+    "documented": 9,
+    "total": 46,
+    "percent": 19.6
+   },
+   "loader2.c": {
+    "documented": 4,
+    "total": 12,
+    "percent": 33.3
+   },
+   "loader_fluc.c": {
+    "documented": 7,
+    "total": 56,
+    "percent": 12.5
+   },
+   "shellcodeloader.c": {
+    "documented": 10,
+    "total": 33,
+    "percent": 30.3
+   },
+   "sudo.c": {
+    "documented": 3,
+    "total": 10,
+    "percent": 30.0
+   }
+  }
+ },
+ "modules": [
+  {
+   "uid": "beacon.h",
+   "path": "modules/beacon.h.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "build.sh",
+   "path": "modules/build.sh.jsonl",
+   "entities": 1
+  },
+  {
+   "uid": "desktop_vnc.c",
+   "path": "modules/desktop_vnc.c.jsonl",
+   "entities": 39
+  },
+  {
+   "uid": "getsystem.c",
+   "path": "modules/getsystem.c.jsonl",
+   "entities": 9
+  },
+  {
+   "uid": "loader.c",
+   "path": "modules/loader.c.jsonl",
+   "entities": 48
+  },
+  {
+   "uid": "loader2.c",
+   "path": "modules/loader2.c.jsonl",
+   "entities": 12
+  },
+  {
+   "uid": "loader_fluc.c",
+   "path": "modules/loader_fluc.c.jsonl",
+   "entities": 72
+  },
+  {
+   "uid": "shellcodeloader.c",
+   "path": "modules/shellcodeloader.c.jsonl",
+   "entities": 35
+  },
+  {
+   "uid": "sudo.c",
+   "path": "modules/sudo.c.jsonl",
+   "entities": 20
+  }
+ ],
+ "warnings": {
+  "path": "warnings.jsonl",
+  "total": 151
+ },
+ "usage": [
+  "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",
+  "grep -h '\"qualname\":\"<Owner.method>\"' readmenator-apidocs/api/modules/*.jsonl",
+  "cat readmenator-apidocs/api/modules/<module-slug>.jsonl",
+  "grep -h '\"code\":\"DOC001\"' readmenator-apidocs/api/warnings.jsonl"
+ ]
+}

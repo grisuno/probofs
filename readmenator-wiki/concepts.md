@@ -4,56 +4,56 @@ Second-brain semantic layer: nouns map atomically to file sets (EXTRACTED); verb
 
 | Concept | Files | Mentions | Top Files |
 |---------|-------|----------|-----------|
-| `imp` | 5 | 33 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
-| `get` | 5 | 20 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
-| `handle` | 5 | 9 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
-| `address` | 5 | 7 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
-| `load` | 5 | 7 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
-| `proc` | 5 | 7 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
-| `lean` | 5 | 6 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
-| `library` | 5 | 6 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
-| `mean` | 5 | 6 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
-| `win32` | 5 | 6 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c` |
+| `imp` | 6 | 54 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `get` | 6 | 24 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `handle` | 6 | 12 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `load` | 6 | 9 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `proc` | 6 | 9 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `address` | 6 | 8 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `lean` | 6 | 7 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `library` | 6 | 7 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `mean` | 6 | 7 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `win32` | 6 | 7 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `default` | 4 | 8 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `close` | 4 | 6 | `desktop_vnc.c`, `getsystem.c`, `loader_fluc.c`, `sudo.c` |
 | `define` | 4 | 6 | `getsystem.c`, `loader.c`, `shellcodeloader.c`, `sudo.c` |
 | `stricmp` | 4 | 6 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `sudo.c` |
+| `accept` | 4 | 4 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `bypass` | 4 | 4 | `loader.c`, `loader2.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `name` | 4 | 4 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `parse` | 4 | 4 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `winhttp` | 3 | 21 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `data` | 3 | 10 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `proxy` | 3 | 9 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `loader` | 3 | 8 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `memory` | 3 | 8 | `loader2.c`, `loader_fluc.c`, `shellcodeloader.c` |
-| `default` | 3 | 6 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `beacon` | 3 | 6 | `beacon.h`, `desktop_vnc.c`, `loader.c` |
 | `process` | 3 | 6 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `ntstatus` | 3 | 5 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `success` | 3 | 5 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `tipos` | 3 | 5 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `args` | 3 | 4 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
-| `close` | 3 | 4 | `getsystem.c`, `loader_fluc.c`, `sudo.c` |
 | `hinternet` | 3 | 4 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
-| `accept` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `access` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `additional` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `directos` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `dll` | 3 | 3 | `loader.c`, `loader2.c`, `loader_fluc.c` |
 | `headers` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `imports` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `key` | 3 | 3 | `desktop_vnc.c`, `loader.c`, `loader2.c` |
+| `long` | 3 | 3 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c` |
 | `memcpy` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
-| `name` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
-| `parse` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
+| `port` | 3 | 3 | `desktop_vnc.c`, `loader.c`, `loader2.c` |
 | `referer` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `request` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `type` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `types` | 3 | 3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c` |
 | `hook` | 2 | 12 | `loader.c`, `loader_fluc.c` |
 | `aes` | 2 | 8 | `loader.c`, `loader_fluc.c` |
+| `module` | 2 | 7 | `desktop_vnc.c`, `shellcodeloader.c` |
 | `veh` | 2 | 7 | `loader2.c`, `loader_fluc.c` |
 | `bof` | 2 | 6 | `loader.c`, `loader_fluc.c` |
 | `snapprocess` | 2 | 6 | `getsystem.c`, `sudo.c` |
-| `th32` | 2 | 6 | `getsystem.c`, `sudo.c` |
-| `beacon` | 2 | 5 | `beacon.h`, `loader.c` |
-| `calg` | 2 | 4 | `loader.c`, `loader_fluc.c` |
-| `current` | 2 | 4 | `loader.c`, `loader_fluc.c` |
-| `decrypt` | 2 | 4 | `loader.c`, `loader_fluc.c` |
 
 ## Verb Edges
 
@@ -112,13 +112,13 @@ Second-brain semantic layer: nouns map atomically to file sets (EXTRACTED); verb
 
 ## Dialectic Prompts
 
-- Thesis: `accept` centralizes 3 files; Antithesis: `access` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `additional` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `address` pulls 5 files with 3 shared (Jaccard 0.60); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `aes` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `args` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `bof` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `bypass` pulls 4 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `calg` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `current` pulls 2 files with 2 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `accept` centralizes 3 files; Antithesis: `data` pulls 3 files with 3 shared (Jaccard 1.00); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `access` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `additional` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `address` pulls 6 files with 4 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `aes` pulls 2 files with 2 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `args` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `beacon` pulls 3 files with 2 shared (Jaccard 0.40); Synthesis: should they merge, split by layer, or keep `consumes` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `bof` pulls 2 files with 2 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `bypass` pulls 4 files with 3 shared (Jaccard 0.60); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `close` pulls 4 files with 2 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `data` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?

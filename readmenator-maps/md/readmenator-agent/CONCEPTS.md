@@ -1,0 +1,120 @@
+# Concepts
+
+Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges (INFERRED).
+
+- `imp` | files=6 | mentions=54 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `get` | files=6 | mentions=24 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `handle` | files=6 | mentions=12 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `load` | files=6 | mentions=9 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `proc` | files=6 | mentions=9 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `address` | files=6 | mentions=8 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `lean` | files=6 | mentions=7 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `library` | files=6 | mentions=7 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `mean` | files=6 | mentions=7 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `win32` | files=6 | mentions=7 | `desktop_vnc.c`, `getsystem.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`, `sudo.c`
+- `default` | files=4 | mentions=8 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `close` | files=4 | mentions=6 | `desktop_vnc.c`, `getsystem.c`, `loader_fluc.c`, `sudo.c`
+- `define` | files=4 | mentions=6 | `getsystem.c`, `loader.c`, `shellcodeloader.c`, `sudo.c`
+- `stricmp` | files=4 | mentions=6 | `getsystem.c`, `loader.c`, `loader_fluc.c`, `sudo.c`
+- `accept` | files=4 | mentions=4 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `bypass` | files=4 | mentions=4 | `loader.c`, `loader2.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `name` | files=4 | mentions=4 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `parse` | files=4 | mentions=4 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `winhttp` | files=3 | mentions=21 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `data` | files=3 | mentions=10 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `proxy` | files=3 | mentions=9 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `loader` | files=3 | mentions=8 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `memory` | files=3 | mentions=8 | `loader2.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `beacon` | files=3 | mentions=6 | `beacon.h`, `desktop_vnc.c`, `loader.c`
+- `process` | files=3 | mentions=6 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `ntstatus` | files=3 | mentions=5 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `success` | files=3 | mentions=5 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `tipos` | files=3 | mentions=5 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `args` | files=3 | mentions=4 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `hinternet` | files=3 | mentions=4 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `access` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `additional` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `directos` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `dll` | files=3 | mentions=3 | `loader.c`, `loader2.c`, `loader_fluc.c`
+- `headers` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `imports` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `key` | files=3 | mentions=3 | `desktop_vnc.c`, `loader.c`, `loader2.c`
+- `long` | files=3 | mentions=3 | `desktop_vnc.c`, `loader.c`, `loader_fluc.c`
+- `memcpy` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `port` | files=3 | mentions=3 | `desktop_vnc.c`, `loader.c`, `loader2.c`
+- `referer` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `request` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `type` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `types` | files=3 | mentions=3 | `loader.c`, `loader_fluc.c`, `shellcodeloader.c`
+- `hook` | files=2 | mentions=12 | `loader.c`, `loader_fluc.c`
+- `aes` | files=2 | mentions=8 | `loader.c`, `loader_fluc.c`
+- `module` | files=2 | mentions=7 | `desktop_vnc.c`, `shellcodeloader.c`
+- `veh` | files=2 | mentions=7 | `loader2.c`, `loader_fluc.c`
+- `bof` | files=2 | mentions=6 | `loader.c`, `loader_fluc.c`
+- `snapprocess` | files=2 | mentions=6 | `getsystem.c`, `sudo.c`
+
+## Verb Edges
+
+- `address` --consumes--> `beacon` (strength 1.00)
+- `address` --depends_on--> `beacon` (strength 1.00)
+- `get` --consumes--> `beacon` (strength 1.00)
+- `get` --depends_on--> `beacon` (strength 1.00)
+- `handle` --consumes--> `beacon` (strength 1.00)
+- `handle` --depends_on--> `beacon` (strength 1.00)
+- `imp` --consumes--> `beacon` (strength 1.00)
+- `imp` --depends_on--> `beacon` (strength 1.00)
+- `lean` --consumes--> `beacon` (strength 1.00)
+- `lean` --depends_on--> `beacon` (strength 1.00)
+- `library` --consumes--> `beacon` (strength 1.00)
+- `library` --depends_on--> `beacon` (strength 1.00)
+- `load` --consumes--> `beacon` (strength 1.00)
+- `load` --depends_on--> `beacon` (strength 1.00)
+- `mean` --consumes--> `beacon` (strength 1.00)
+- `mean` --depends_on--> `beacon` (strength 1.00)
+- `proc` --consumes--> `beacon` (strength 1.00)
+- `proc` --depends_on--> `beacon` (strength 1.00)
+- `win32` --consumes--> `beacon` (strength 1.00)
+- `win32` --depends_on--> `beacon` (strength 1.00)
+- `define` --consumes--> `beacon` (strength 0.80)
+- `define` --depends_on--> `beacon` (strength 0.80)
+- `stricmp` --consumes--> `beacon` (strength 0.80)
+- `stricmp` --depends_on--> `beacon` (strength 0.80)
+- `accept` --consumes--> `beacon` (strength 0.60)
+- `accept` --depends_on--> `beacon` (strength 0.60)
+- `access` --consumes--> `beacon` (strength 0.60)
+- `access` --depends_on--> `beacon` (strength 0.60)
+- `additional` --consumes--> `beacon` (strength 0.60)
+- `additional` --depends_on--> `beacon` (strength 0.60)
+- `args` --consumes--> `beacon` (strength 0.60)
+- `args` --depends_on--> `beacon` (strength 0.60)
+- `bypass` --consumes--> `beacon` (strength 0.60)
+- `bypass` --depends_on--> `beacon` (strength 0.60)
+- `close` --consumes--> `beacon` (strength 0.60)
+- `close` --depends_on--> `beacon` (strength 0.60)
+- `data` --consumes--> `beacon` (strength 0.60)
+- `data` --depends_on--> `beacon` (strength 0.60)
+- `default` --consumes--> `beacon` (strength 0.60)
+- `default` --depends_on--> `beacon` (strength 0.60)
+- `directos` --consumes--> `beacon` (strength 0.60)
+- `directos` --depends_on--> `beacon` (strength 0.60)
+- `headers` --consumes--> `beacon` (strength 0.60)
+- `headers` --depends_on--> `beacon` (strength 0.60)
+- `hinternet` --consumes--> `beacon` (strength 0.60)
+- `hinternet` --depends_on--> `beacon` (strength 0.60)
+- `imports` --consumes--> `beacon` (strength 0.60)
+- `imports` --depends_on--> `beacon` (strength 0.60)
+- `loader` --consumes--> `beacon` (strength 0.60)
+- `loader` --depends_on--> `beacon` (strength 0.60)
+
+## Dialectic
+
+- Thesis: `accept` centralizes 4 files; Antithesis: `access` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `additional` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `address` pulls 6 files with 4 shared (Jaccard 0.67); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `aes` pulls 2 files with 2 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `args` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `beacon` pulls 3 files with 2 shared (Jaccard 0.40); Synthesis: should they merge, split by layer, or keep `consumes` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `bof` pulls 2 files with 2 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `bypass` pulls 4 files with 3 shared (Jaccard 0.60); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `close` pulls 4 files with 2 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `accept` centralizes 4 files; Antithesis: `data` pulls 3 files with 3 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?

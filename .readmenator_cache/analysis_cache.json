@@ -1,0 +1,80 @@
+{
+  "analysis_v2": {
+    "god_nodes": [
+      [
+        "beacon.h",
+        10.4
+      ],
+      [
+        "loader_fluc.c",
+        9.8
+      ],
+      [
+        "loader.c",
+        7.2
+      ],
+      [
+        "desktop_vnc.c",
+        6.7
+      ],
+      [
+        "shellcodeloader.c",
+        5.800000000000001
+      ],
+      [
+        "sudo.c",
+        4.1
+      ],
+      [
+        "getsystem.c",
+        2.9
+      ],
+      [
+        "loader2.c",
+        1.7000000000000002
+      ],
+      [
+        "build.sh",
+        0.0
+      ]
+    ],
+    "communities": [
+      {
+        "id": 0,
+        "label": "root",
+        "file_ids": [
+          "loader_fluc.c",
+          "sudo.c",
+          "loader.c",
+          "shellcodeloader.c",
+          "beacon.h",
+          "getsystem.c"
+        ],
+        "cohesion": 1.0,
+        "size": 6
+      }
+    ],
+    "surprising_connections": [],
+    "suggested_questions": [
+      "What does beacon.h depend on, and what depends on it? (5 connections)",
+      "What does loader_fluc.c depend on, and what depends on it? (1 connections)",
+      "What does loader.c depend on, and what depends on it? (1 connections)",
+      "How are the 6 files in 'root' related to each other?",
+      "What is datap in beacon.h and how is it used?"
+    ]
+  },
+  "layers": {
+    "beacon.h": "utility",
+    "build.sh": "utility",
+    "desktop_vnc.c": "utility",
+    "getsystem.c": "utility",
+    "loader.c": "utility",
+    "loader2.c": "utility",
+    "loader_fluc.c": "utility",
+    "shellcodeloader.c": "utility",
+    "sudo.c": "utility"
+  },
+  "security": {
+    "findings": []
+  }
+}

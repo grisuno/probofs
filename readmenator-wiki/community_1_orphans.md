@@ -1,37 +1,51 @@
 # orphans
 
-*Community 1 | 2 files | cohesion 0.00*
+*Community 1 | 3 files | cohesion 0.00*
 
 ## Definition
 
-This community groups 2 file(s) rooted at `root` with dominant language sh (cohesion 0.00). Central symbols: `APC_TARGET_DLL`, `CorrectedAPCBasedInjection`, `EnhancedAMSIBypass`, `EnhancedMemoryFluctuationWithAdvancedVEH`, `EnhancedVectoredExceptionHandler`, `FunctionalCOMHijack`, `IsMemoryReadableSafe`, `MALICIOUS_CLSID`. Core file: `loader2.c` (17 symbols).
+This community groups 3 file(s) rooted at `root` with dominant language c (cohesion 0.00). Central symbols: `APC_TARGET_DLL`, `BeaconPrintf`, `CALLBACK_ERROR`, `CALLBACK_OUTPUT`, `CorrectedAPCBasedInjection`, `DVNC_CHUNK`, `DVNC_DEFAULT_PORT`, `DVNC_DEFAULT_SCALE`. Core file: `desktop_vnc.c` (67 symbols).
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | `build.sh` | sh | utility | 0 | no |
+| `desktop_vnc.c` | c | utility | 67 | no |
 | `loader2.c` | c | utility | 17 | no |
 
 ## Key Symbols
 
-- `APC_TARGET_DLL` (macro, `loader2.c:25`) `#define APC_TARGET_DLL`
-- `REMOTE_THREADLESS_PORT` (macro, `loader2.c:26`) `#define REMOTE_THREADLESS_PORT`
-- `TRIGGER_FILE` (macro, `loader2.c:27`) `#define TRIGGER_FILE`
-- `MALICIOUS_CLSID` (macro, `loader2.c:30`) `#define MALICIOUS_CLSID`
-- `MALICIOUS_INTERFACE_IID` (macro, `loader2.c:31`) `#define MALICIOUS_INTERFACE_IID`
-- `REGISTRY_KEY_SOFTWARE_CLASSES` (macro, `loader2.c:32`) `#define REGISTRY_KEY_SOFTWARE_CLASSES`
-- `TRIGGER_CLASS` (macro, `loader2.c:33`) `#define TRIGGER_CLASS`
-- `VEH_EXCEPTION_CODE` (macro, `loader2.c:36`) `#define VEH_EXCEPTION_CODE`
-- `VEH_NONCONTINUABLE` (macro, `loader2.c:37`) `#define VEH_NONCONTINUABLE`
-- `VEH_SINGLE_STEP` (macro, `loader2.c:38`) `#define VEH_SINGLE_STEP`
-- `IsMemoryReadableSafe` (function, `loader2.c:93`) `static BOOLEAN IsMemoryReadableSafe(LPVOID ptr, SIZE_T size)` - =============== SAFE MEMORY VALIDATION ===============
-- `CorrectedAPCBasedInjection` (function, `loader2.c:128`) `static BOOLEAN CorrectedAPCBasedInjection(DWORD target_pid, LPVOID shellcode, SI` - =============== CORRECTED APC-BASED INJECTION (NOT TRULY THREADLESS) ===============
-- `FunctionalCOMHijack` (function, `loader2.c:226`) `static BOOLEAN FunctionalCOMHijack()` - =============== FUNCTIONAL COM HIJACKING WITH TRIGGER ===============
-- `EnhancedVectoredExceptionHandler` (function, `loader2.c:319`) `static LONG WINAPI EnhancedVectoredExceptionHandler(PEXCEPTION_POINTERS Exceptio` - =============== ENHANCED VEH HANDLER WITH ANTI-DEBUGGING ===============
-- `EnhancedAMSIBypass` (function, `loader2.c:379`) `static BOOLEAN EnhancedAMSIBypass()` - =============== ENHANCED AMSI BYPASS ===============
-- `EnhancedMemoryFluctuationWithAdvancedVEH` (function, `loader2.c:421`) `static BOOLEAN EnhancedMemoryFluctuationWithAdvancedVEH()` - =============== ENHANCED MEMORY FLUCTUATION ===============
-- `main` (function, `loader2.c:477`) `int main(int argc, char* argv[])` - =============== MAIN APPLICATION - FULLY CORRECTED ===============
+- `desktop` (function, `desktop_vnc.c:13`) `* watch the live desktop (MITRE T1021.005). * mode = view (default) or full (mou`
+- `WIN32_LEAN_AND_MEAN` (macro, `desktop_vnc.c:29`) `#define WIN32_LEAN_AND_MEAN`
+- `CALLBACK_OUTPUT` (macro, `desktop_vnc.c:33`) `#define CALLBACK_OUTPUT`
+- `CALLBACK_ERROR` (macro, `desktop_vnc.c:34`) `#define CALLBACK_ERROR`
+- `DVNC_MAX_B64` (macro, `desktop_vnc.c:36`) `#define DVNC_MAX_B64`
+- `DVNC_CHUNK` (macro, `desktop_vnc.c:37`) `#define DVNC_CHUNK`
+- `DVNC_EVENT_NAME` (macro, `desktop_vnc.c:38`) `#define DVNC_EVENT_NAME`
+- `DVNC_DEFAULT_PORT` (macro, `desktop_vnc.c:39`) `#define DVNC_DEFAULT_PORT`
+- `DVNC_DEFAULT_SCALE` (macro, `desktop_vnc.c:40`) `#define DVNC_DEFAULT_SCALE`
+- `DVNC_POLL_MS` (macro, `desktop_vnc.c:41`) `#define DVNC_POLL_MS`
+- `FIONBIO_IOCTL` (macro, `desktop_vnc.c:42`) `#define FIONBIO_IOCTL`
+- `BeaconPrintf` (function, `desktop_vnc.c:45`) `extern void BeaconPrintf(int type, const char *fmt, ...);`
+- `__imp_WSAStartup` (variable, `desktop_vnc.c:47`) `extern void *__imp_WSAStartup;`
+- `__imp_WSASocketA` (variable, `desktop_vnc.c:48`) `extern void *__imp_WSASocketA;`
+- `__imp_bind` (variable, `desktop_vnc.c:49`) `extern void *__imp_bind;`
+- `__imp_listen` (variable, `desktop_vnc.c:50`) `extern void *__imp_listen;`
+- `__imp_accept` (variable, `desktop_vnc.c:51`) `extern void *__imp_accept;`
+- `__imp_send` (variable, `desktop_vnc.c:52`) `extern void *__imp_send;`
+- `__imp_recv` (variable, `desktop_vnc.c:53`) `extern void *__imp_recv;`
+- `__imp_closesocket` (variable, `desktop_vnc.c:54`) `extern void *__imp_closesocket;`
+- `__imp_htons` (variable, `desktop_vnc.c:55`) `extern void *__imp_htons;`
+- `__imp_htonl` (variable, `desktop_vnc.c:56`) `extern void *__imp_htonl;`
+- `__imp_select` (variable, `desktop_vnc.c:57`) `extern void *__imp_select;`
+- `__imp_ioctlsocket` (variable, `desktop_vnc.c:58`) `extern void *__imp_ioctlsocket;`
+- `__imp_LoadLibraryA` (variable, `desktop_vnc.c:59`) `extern void *__imp_LoadLibraryA;`
+- `__imp_GetModuleHandleA` (variable, `desktop_vnc.c:60`) `extern void *__imp_GetModuleHandleA;`
+- `__imp_GetProcAddress` (variable, `desktop_vnc.c:61`) `extern void *__imp_GetProcAddress;`
+- `__imp_VirtualAlloc` (variable, `desktop_vnc.c:62`) `extern void *__imp_VirtualAlloc;`
+- `__imp_VirtualFree` (variable, `desktop_vnc.c:63`) `extern void *__imp_VirtualFree;`
+- `__imp_CreateThread` (variable, `desktop_vnc.c:64`) `extern void *__imp_CreateThread;`
 
 ## Internal vs External Edges
 
@@ -44,15 +58,17 @@ This community groups 2 file(s) rooted at `root` with dominant language sh (cohe
 
 ## Risks
 
+- [dataflow DEAD_STORE] `desktop_vnc.c:847` `serve_client` `do_ioctl`: `do_ioctl` assigned at line 847 but never read afterwards.
 - [dataflow UNCHECKED_ALLOC] `loader2.c:435` `EnhancedMemoryFluctuationWithAdvancedVEH` `xor_key`: Result of allocator stored in `xor_key` is never checked against NULL.
 
 ## Open Questions
 
-- Why do 2 file(s) lack file-level docs (e.g. `build.sh`)? What purpose do they serve?
+- Why do 3 file(s) lack file-level docs (e.g. `build.sh`)? What purpose do they serve?
 - What would break if the most connected file in orphans changed?
 - Should orphans be split, given cohesion 0.00?
 
 ## Sources
 
 - `build.sh`
+- `desktop_vnc.c`
 - `loader2.c`

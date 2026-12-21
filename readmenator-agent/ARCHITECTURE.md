@@ -10,16 +10,11 @@
 
 ## External Imports
 
-- `beacon.h` -> `windows.h`
-- `getsystem.c` -> `windows.h`
-- `loader.c` -> `windows.h`
-- `loader2.c` -> `process.h`
-- `loader2.c` -> `stdio.h`
-- `loader2.c` -> `stdlib.h`
-- `loader2.c` -> `string.h`
-- `loader2.c` -> `tlhelp32.h`
-- `loader2.c` -> `windows.h`
-- `loader2.c` -> `wininet.h`
-- `loader_fluc.c` -> `windows.h`
-- `shellcodeloader.c` -> `windows.h`
-- `sudo.c` -> `windows.h`
+- `beacon.h` -> windows.h
+- `desktop_vnc.c` -> windows.h, winsock2.h
+- `getsystem.c` -> windows.h
+- `loader.c` -> windows.h
+- `loader2.c` -> process.h, stdio.h, stdlib.h, string.h, tlhelp32.h, windows.h, wininet.h
+- `loader_fluc.c` -> windows.h
+- `shellcodeloader.c` -> windows.h
+- `sudo.c` -> windows.h

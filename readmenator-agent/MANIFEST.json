@@ -1,24 +1,110 @@
 {
   "tool": "readmenator",
-  "generated_at": "2026-09-18T06:57:47Z",
-  "project_root": "/tmp/push_probofs_20260918_033829",
-  "files": 8,
-  "symbols": 219,
-  "imports": 18,
+  "schema_version": 2,
+  "generated_at": "2026-12-21T02:23:27Z",
+  "project_root": ".",
+  "project_name": "probofs",
+  "git_commit": "58f9d4cfe85b9504943d962855bbd58c92636d4d",
+  "git_branch": "main",
+  "source_fingerprint": "205bcf0b861a3f99fda4cba433b0af9dfd934abb0823f85acec8d2cb04f0d41a",
+  "freshness_check": "readmenator . fresh  # exit 0 = docs match sources, exit 1 = run: readmenator . --rebuild",
+  "files": 9,
+  "symbols": 286,
+  "imports": 20,
+  "calls": 0,
+  "inherits": 0,
   "resolved_imports": 5,
   "security_findings": 0,
   "languages": {
+    "c": 7,
     "h": 1,
-    "sh": 1,
-    "c": 6
+    "sh": 1
+  },
+  "subsystems": {
+    "root": 9
   },
   "entrypoints": [],
   "start_here": "INDEX.md",
+  "read_order": [
+    "readmenator-agent/MEMORY.md  # rules, workflow, done criteria, session log",
+    "readmenator-wiki/index.md  # big picture, communities, god nodes",
+    "readmenator-agent/INDEX.md  # file -> purpose -> used-by count",
+    "readmenator-agent/GOTCHAS.md  # blast radius before editing",
+    "readmenator-agent/KB_<subsystem>.md  # only the subsystem you touch"
+  ],
   "workflow": [
     "ls *.md readmenator-*/  # orient: docs first, ignore build noise",
-    "grep -n '<keyword>' INDEX.md",
+    "grep -n '<keyword>' INDEX*.md SYMBOLS*.md",
+    "readmenator . ask '<question>'  # GraphRAG context (--global for overviews)",
     "cat KB_<subsystem>.md",
-    "grep -n '<file>' ARCHITECTURE.md SYMBOLS.md"
+    "grep -n '<file>' ARCHITECTURE*.md API*.md"
+  ],
+  "documents": [
+    {
+      "path": "API.md",
+      "lines": 122,
+      "approx_tokens": 2506
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "lines": 20,
+      "approx_tokens": 129
+    },
+    {
+      "path": "CONCEPTS.md",
+      "lines": 120,
+      "approx_tokens": 2265
+    },
+    {
+      "path": "GOTCHAS.md",
+      "lines": 38,
+      "approx_tokens": 388
+    },
+    {
+      "path": "INDEX.md",
+      "lines": 13,
+      "approx_tokens": 169
+    },
+    {
+      "path": "KB_root.md",
+      "lines": 348,
+      "approx_tokens": 5917
+    },
+    {
+      "path": "SECURITY.md",
+      "lines": 3,
+      "approx_tokens": 10
+    },
+    {
+      "path": "SYMBOLS.md",
+      "lines": 290,
+      "approx_tokens": 6615
+    },
+    {
+      "path": "recipes/add-function.md",
+      "lines": 9,
+      "approx_tokens": 99
+    },
+    {
+      "path": "recipes/change-impact.md",
+      "lines": 9,
+      "approx_tokens": 105
+    },
+    {
+      "path": "recipes/fix-cycle.md",
+      "lines": 6,
+      "approx_tokens": 65
+    },
+    {
+      "path": "recipes/fix-security.md",
+      "lines": 6,
+      "approx_tokens": 69
+    },
+    {
+      "path": "recipes/reduce-complexity.md",
+      "lines": 9,
+      "approx_tokens": 71
+    }
   ],
   "regenerate": "readmenator . --rebuild"
 }
