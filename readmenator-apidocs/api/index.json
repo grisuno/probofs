@@ -2,19 +2,19 @@
  "schema_version": 1,
  "format": "jsonl",
  "meta": {
-  "modules": 9,
-  "entities": 240,
+  "modules": 10,
+  "entities": 281,
   "languages": {
-   "c": 7,
+   "c": 8,
    "h": 1,
    "sh": 1
   },
   "kinds": {
-   "function": 43,
-   "macro": 65,
-   "module": 9,
-   "struct": 20,
-   "type_alias": 49,
+   "function": 45,
+   "macro": 103,
+   "module": 10,
+   "struct": 21,
+   "type_alias": 48,
    "variable": 54
   },
   "truncated": false,
@@ -24,34 +24,34 @@
  "coverage": {
   "overall": {
    "documented": 35,
-   "total": 186,
-   "percent": 18.8
+   "total": 227,
+   "percent": 15.4
   },
   "by_kind": {
    "function": {
     "documented": 15,
-    "total": 43,
-    "percent": 34.9
+    "total": 45,
+    "percent": 33.3
    },
    "macro": {
-    "documented": 7,
-    "total": 65,
-    "percent": 10.8
+    "documented": 9,
+    "total": 103,
+    "percent": 8.7
    },
    "module": {
-    "documented": 1,
-    "total": 9,
-    "percent": 11.1
+    "documented": 0,
+    "total": 10,
+    "percent": 0.0
    },
    "struct": {
     "documented": 4,
-    "total": 20,
-    "percent": 20.0
+    "total": 21,
+    "percent": 19.0
    },
    "type_alias": {
-    "documented": 8,
-    "total": 49,
-    "percent": 16.3
+    "documented": 7,
+    "total": 48,
+    "percent": 14.6
    }
   },
   "by_module": {
@@ -67,23 +67,28 @@
    },
    "desktop_vnc.c": {
     "documented": 0,
-    "total": 18,
+    "total": 19,
     "percent": 0.0
+   },
+   "experiments/loader2.c": {
+    "documented": 4,
+    "total": 12,
+    "percent": 33.3
    },
    "getsystem.c": {
     "documented": 2,
     "total": 6,
     "percent": 33.3
    },
+   "iat_resolve.c": {
+    "documented": 1,
+    "total": 45,
+    "percent": 2.2
+   },
    "loader.c": {
     "documented": 9,
-    "total": 46,
-    "percent": 19.6
-   },
-   "loader2.c": {
-    "documented": 4,
-    "total": 12,
-    "percent": 33.3
+    "total": 45,
+    "percent": 20.0
    },
    "loader_fluc.c": {
     "documented": 7,
@@ -96,9 +101,9 @@
     "percent": 30.3
    },
    "sudo.c": {
-    "documented": 3,
-    "total": 10,
-    "percent": 30.0
+    "documented": 2,
+    "total": 6,
+    "percent": 33.3
    }
   }
  },
@@ -116,7 +121,12 @@
   {
    "uid": "desktop_vnc.c",
    "path": "modules/desktop_vnc.c.jsonl",
-   "entities": 39
+   "entities": 41
+  },
+  {
+   "uid": "experiments/loader2.c",
+   "path": "modules/experiments.loader2.c.jsonl",
+   "entities": 12
   },
   {
    "uid": "getsystem.c",
@@ -124,19 +134,19 @@
    "entities": 9
   },
   {
-   "uid": "loader.c",
-   "path": "modules/loader.c.jsonl",
-   "entities": 48
+   "uid": "iat_resolve.c",
+   "path": "modules/iat_resolve.c.jsonl",
+   "entities": 47
   },
   {
-   "uid": "loader2.c",
-   "path": "modules/loader2.c.jsonl",
-   "entities": 12
+   "uid": "loader.c",
+   "path": "modules/loader.c.jsonl",
+   "entities": 47
   },
   {
    "uid": "loader_fluc.c",
    "path": "modules/loader_fluc.c.jsonl",
-   "entities": 72
+   "entities": 73
   },
   {
    "uid": "shellcodeloader.c",
@@ -146,12 +156,12 @@
   {
    "uid": "sudo.c",
    "path": "modules/sudo.c.jsonl",
-   "entities": 20
+   "entities": 12
   }
  ],
  "warnings": {
   "path": "warnings.jsonl",
-  "total": 151
+  "total": 192
  },
  "usage": [
   "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",

@@ -2,15 +2,13 @@
 
 > Source: [loader_fluc.c:1](../../loader_fluc.c#L1) | language `c` | coverage 12.5% | [API index](../index.md)
 
-================================ TIPOS DE WINDOWS FALTANTES (BOF) ================================
-
 ## Contents
 
 - **Structs:** [`_MODULEINFO`](#_moduleinfo), [`DATA`](#data), [`SLEEP_HOOK`](#sleep_hook), [`FLUX_CTX`](#flux_ctx)
 - **Type Aliases:** [`HINTERNET`](#hinternet), [`HCRYPTPROV`](#hcryptprov), [`HCRYPTHASH`](#hcrypthash), [`HCRYPTKEY`](#hcryptkey), [`NTSTATUS`](#ntstatus), [`ALG_ID`](#alg_id), [`LPCWSTR`](#lpcwstr), [`LPWSTR`](#lpwstr), [`LPCSTR`](#lpcstr), [`LPSTR`](#lpstr), [`LONG`](#long), [`DWORD`](#dword), [`WORD`](#word), [`LPVOID`](#lpvoid), [`HANDLE`](#handle), [`BOOL`](#bool), [`UINT`](#uint), [`DWORD_PTR`](#dword_ptr), [`LPDWORD`](#lpdword), [`LPBYTE`](#lpbyte), [`LPCVOID`](#lpcvoid), [`HINTERNET`](#hinternet), [`HCRYPTPROV`](#hcryptprov), [`HCRYPTHASH`](#hcrypthash), [`HCRYPTKEY`](#hcryptkey), [`NTSTATUS`](#ntstatus), [`ALG_ID`](#alg_id), [`LPDWORD_PTR`](#lpdword_ptr)
 - **Functions:** [`GetNTHeaders`](#getntheaders), [`GetPEDirectory`](#getpedirectory), [`RepairIAT`](#repairiat), [`RunPE`](#runpe), [`PELoader`](#peloader), [`DecryptAES`](#decryptaes), [`GetData`](#getdata), [`go`](#go)
 - **Macros:** [`WIN32_LEAN_AND_MEAN`](#win32_lean_and_mean), [`NT_SUCCESS`](#nt_success), [`NtCurrentProcess`](#ntcurrentprocess), [`PROV_RSA_AES`](#prov_rsa_aes), [`CRYPT_VERIFYCONTEXT`](#crypt_verifycontext), [`CALG_SHA_256`](#calg_sha_256), [`CALG_AES_256`](#calg_aes_256), [`WINHTTP_ACCESS_TYPE_DEFAULT_PROXY`](#winhttp_access_type_default_proxy), [`WINHTTP_NO_PROXY_NAME`](#winhttp_no_proxy_name), [`WINHTTP_NO_PROXY_BYPASS`](#winhttp_no_proxy_bypass), [`WINHTTP_NO_REFERER`](#winhttp_no_referer), [`WINHTTP_DEFAULT_ACCEPT_TYPES`](#winhttp_default_accept_types), [`WINHTTP_NO_ADDITIONAL_HEADERS`](#winhttp_no_additional_headers), [`WINHTTP_NO_REQUEST_DATA`](#winhttp_no_request_data)
-- **Variables:** [`__imp_LoadLibraryA`](#__imp_loadlibrarya), [`__imp_GetProcAddress`](#__imp_getprocaddress), [`__imp_VirtualAlloc`](#__imp_virtualalloc), [`__imp_VirtualFree`](#__imp_virtualfree), [`__imp_VirtualProtect`](#__imp_virtualprotect), [`__imp_Sleep`](#__imp_sleep), [`__imp_CreateThread`](#__imp_createthread), [`__imp_WaitForSingleObject`](#__imp_waitforsingleobject), [`__imp_CloseHandle`](#__imp_closehandle), [`__imp_MultiByteToWideChar`](#__imp_multibytetowidechar), [`__imp_WideCharToMultiByte`](#__imp_widechartomultibyte), [`__imp_LocalAlloc`](#__imp_localalloc), [`__imp_LocalFree`](#__imp_localfree), [`__imp_RtlZeroMemory`](#__imp_rtlzeromemory), [`__imp_RtlCopyMemory`](#__imp_rtlcopymemory), [`__imp_GetCurrentProcess`](#__imp_getcurrentprocess)
+- **Variables:** [`__imp_LoadLibraryA`](#__imp_loadlibrarya), [`__imp_GetProcAddress`](#__imp_getprocaddress), [`__imp_VirtualAlloc`](#__imp_virtualalloc), [`__imp_VirtualFree`](#__imp_virtualfree), [`__imp_VirtualProtect`](#__imp_virtualprotect), [`__imp_Sleep`](#__imp_sleep), [`__imp_CreateThread`](#__imp_createthread), [`__imp_WaitForSingleObject`](#__imp_waitforsingleobject), [`__imp_CloseHandle`](#__imp_closehandle), [`__imp_MultiByteToWideChar`](#__imp_multibytetowidechar), [`__imp_WideCharToMultiByte`](#__imp_widechartomultibyte), [`__imp_LocalAlloc`](#__imp_localalloc), [`__imp_LocalFree`](#__imp_localfree), [`__imp_RtlZeroMemory`](#__imp_rtlzeromemory), [`__imp_RtlCopyMemory`](#__imp_rtlcopymemory), [`__imp_GetCurrentProcess`](#__imp_getcurrentprocess), [`__imp_GetModuleHandleA`](#__imp_getmodulehandlea)
 
 ## Type Diagram
 
@@ -87,7 +85,6 @@ flowchart LR
     n_loader_fluc_c__HINTERNET(["HINTERNET"])
     n_loader_fluc_c__go(["go"])
     n_desktop_vnc_c__BeaconPrintf["desktop_vnc.BeaconPrintf"]
-    n_loader_c__my_stricmp_383["loader.my_stricmp"]
     n_loader_fluc_c__GetPEDirectory --> n_loader_fluc_c__GetNTHeaders
     n_loader_fluc_c__RepairIAT --> n_loader_fluc_c__GetPEDirectory
     n_loader_fluc_c__PELoader --> n_loader_fluc_c__BOOL
@@ -108,7 +105,6 @@ flowchart LR
     n_loader_fluc_c__go --> n_loader_fluc_c__LPVOID
     n_loader_fluc_c__go --> n_loader_fluc_c__PELoader
     n_loader_fluc_c__PELoader -.-> n_desktop_vnc_c__BeaconPrintf
-    n_loader_fluc_c__PELoader -.-> n_loader_c__my_stricmp_383
     n_loader_fluc_c__go -.-> n_desktop_vnc_c__BeaconPrintf
 ```
 
@@ -118,7 +114,7 @@ flowchart LR
 
 ### `_MODULEINFO`
 
-`struct` | [loader_fluc.c:36](../../loader_fluc.c#L36)
+`struct` | [loader_fluc.c:47](../../loader_fluc.c#L47)
 
 ```c
 typedef struct _MODULEINFO { LPVOID lpBaseOfDll; DWORD SizeOfImage; LPVOID EntryPoint; } MODULEINFO, *LPMODULEINFO;
@@ -134,7 +130,7 @@ typedef struct _MODULEINFO { LPVOID lpBaseOfDll; DWORD SizeOfImage; LPVOID Entry
 
 #### `_MODULEINFO.lpBaseOfDll`
 
-`type_alias` | [loader_fluc.c:36](../../loader_fluc.c#L36)
+`type_alias` | [loader_fluc.c:47](../../loader_fluc.c#L47)
 
 ```c
 typedef struct _MODULEINFO { LPVOID lpBaseOfDll;
@@ -146,7 +142,7 @@ typedef struct _MODULEINFO { LPVOID lpBaseOfDll;
 
 ### `DATA`
 
-`struct` | [loader_fluc.c:77](../../loader_fluc.c#L77)
+`struct` | [loader_fluc.c:89](../../loader_fluc.c#L89)
 
 ```c
 typedef struct { LPVOID data; SIZE_T len; } DATA;
@@ -160,10 +156,10 @@ TIPOS
 
 ### `SLEEP_HOOK`
 
-`struct` | [loader_fluc.c:78](../../loader_fluc.c#L78)
+`struct` | [loader_fluc.c:90](../../loader_fluc.c#L90)
 
 ```c
-typedef struct { BYTE stub[16]; FARPROC origSleep; } SLEEP_HOOK;
+typedef struct { BYTE stub[16]; FARPROC origSleep; void *pNtDelayExecution; BOOL installed; } SLEEP_HOOK;
 ```
 
 ---
@@ -172,7 +168,7 @@ typedef struct { BYTE stub[16]; FARPROC origSleep; } SLEEP_HOOK;
 
 ### `FLUX_CTX`
 
-`struct` | [loader_fluc.c:79](../../loader_fluc.c#L79)
+`struct` | [loader_fluc.c:91](../../loader_fluc.c#L91)
 
 ```c
 typedef struct { LPVOID addr; SIZE_T size; BOOL enc; DWORD key; DWORD oldProt; } FLUX_CTX;
@@ -186,7 +182,7 @@ typedef struct { LPVOID addr; SIZE_T size; BOOL enc; DWORD key; DWORD oldProt; }
 
 ### `HINTERNET`
 
-`type_alias` | [loader_fluc.c:8](../../loader_fluc.c#L8)
+`type_alias` | [loader_fluc.c:19](../../loader_fluc.c#L19)
 
 ```c
 typedef void* HINTERNET;
@@ -200,7 +196,7 @@ TIPOS DE WINDOWS FALTANTES (BOF)
 
 ### `HCRYPTPROV`
 
-`type_alias` | [loader_fluc.c:9](../../loader_fluc.c#L9)
+`type_alias` | [loader_fluc.c:20](../../loader_fluc.c#L20)
 
 ```c
 typedef void* HCRYPTPROV;
@@ -212,7 +208,7 @@ typedef void* HCRYPTPROV;
 
 ### `HCRYPTHASH`
 
-`type_alias` | [loader_fluc.c:10](../../loader_fluc.c#L10)
+`type_alias` | [loader_fluc.c:21](../../loader_fluc.c#L21)
 
 ```c
 typedef void* HCRYPTHASH;
@@ -224,7 +220,7 @@ typedef void* HCRYPTHASH;
 
 ### `HCRYPTKEY`
 
-`type_alias` | [loader_fluc.c:11](../../loader_fluc.c#L11)
+`type_alias` | [loader_fluc.c:22](../../loader_fluc.c#L22)
 
 ```c
 typedef void* HCRYPTKEY;
@@ -236,7 +232,7 @@ typedef void* HCRYPTKEY;
 
 ### `NTSTATUS`
 
-`type_alias` | [loader_fluc.c:12](../../loader_fluc.c#L12)
+`type_alias` | [loader_fluc.c:23](../../loader_fluc.c#L23)
 
 ```c
 typedef ULONG NTSTATUS;
@@ -248,7 +244,7 @@ typedef ULONG NTSTATUS;
 
 ### `ALG_ID`
 
-`type_alias` | [loader_fluc.c:13](../../loader_fluc.c#L13)
+`type_alias` | [loader_fluc.c:24](../../loader_fluc.c#L24)
 
 ```c
 typedef WORD ALG_ID;
@@ -260,7 +256,7 @@ typedef WORD ALG_ID;
 
 ### `LPCWSTR`
 
-`type_alias` `const` | [loader_fluc.c:14](../../loader_fluc.c#L14)
+`type_alias` `const` | [loader_fluc.c:25](../../loader_fluc.c#L25)
 
 ```c
 typedef const wchar_t* LPCWSTR;
@@ -272,7 +268,7 @@ typedef const wchar_t* LPCWSTR;
 
 ### `LPWSTR`
 
-`type_alias` | [loader_fluc.c:15](../../loader_fluc.c#L15)
+`type_alias` | [loader_fluc.c:26](../../loader_fluc.c#L26)
 
 ```c
 typedef wchar_t* LPWSTR;
@@ -284,7 +280,7 @@ typedef wchar_t* LPWSTR;
 
 ### `LPCSTR`
 
-`type_alias` `const` | [loader_fluc.c:16](../../loader_fluc.c#L16)
+`type_alias` `const` | [loader_fluc.c:27](../../loader_fluc.c#L27)
 
 ```c
 typedef const char* LPCSTR;
@@ -296,7 +292,7 @@ typedef const char* LPCSTR;
 
 ### `LPSTR`
 
-`type_alias` | [loader_fluc.c:17](../../loader_fluc.c#L17)
+`type_alias` | [loader_fluc.c:28](../../loader_fluc.c#L28)
 
 ```c
 typedef char* LPSTR;
@@ -308,7 +304,7 @@ typedef char* LPSTR;
 
 ### `LONG`
 
-`type_alias` | [loader_fluc.c:18](../../loader_fluc.c#L18)
+`type_alias` | [loader_fluc.c:29](../../loader_fluc.c#L29)
 
 ```c
 typedef long LONG;
@@ -320,7 +316,7 @@ typedef long LONG;
 
 ### `DWORD`
 
-`type_alias` | [loader_fluc.c:19](../../loader_fluc.c#L19)
+`type_alias` | [loader_fluc.c:30](../../loader_fluc.c#L30)
 
 ```c
 typedef unsigned long DWORD;
@@ -332,7 +328,7 @@ typedef unsigned long DWORD;
 
 ### `WORD`
 
-`type_alias` | [loader_fluc.c:20](../../loader_fluc.c#L20)
+`type_alias` | [loader_fluc.c:31](../../loader_fluc.c#L31)
 
 ```c
 typedef unsigned short WORD;
@@ -344,7 +340,7 @@ typedef unsigned short WORD;
 
 ### `LPVOID`
 
-`type_alias` | [loader_fluc.c:21](../../loader_fluc.c#L21)
+`type_alias` | [loader_fluc.c:32](../../loader_fluc.c#L32)
 
 ```c
 typedef void* LPVOID;
@@ -356,7 +352,7 @@ typedef void* LPVOID;
 
 ### `HANDLE`
 
-`type_alias` | [loader_fluc.c:22](../../loader_fluc.c#L22)
+`type_alias` | [loader_fluc.c:33](../../loader_fluc.c#L33)
 
 ```c
 typedef void* HANDLE;
@@ -368,7 +364,7 @@ typedef void* HANDLE;
 
 ### `BOOL`
 
-`type_alias` | [loader_fluc.c:23](../../loader_fluc.c#L23)
+`type_alias` | [loader_fluc.c:34](../../loader_fluc.c#L34)
 
 ```c
 typedef int BOOL;
@@ -380,7 +376,7 @@ typedef int BOOL;
 
 ### `UINT`
 
-`type_alias` | [loader_fluc.c:24](../../loader_fluc.c#L24)
+`type_alias` | [loader_fluc.c:35](../../loader_fluc.c#L35)
 
 ```c
 typedef unsigned int UINT;
@@ -392,7 +388,7 @@ typedef unsigned int UINT;
 
 ### `DWORD_PTR`
 
-`type_alias` | [loader_fluc.c:25](../../loader_fluc.c#L25)
+`type_alias` | [loader_fluc.c:36](../../loader_fluc.c#L36)
 
 ```c
 typedef unsigned long long DWORD_PTR;
@@ -404,7 +400,7 @@ typedef unsigned long long DWORD_PTR;
 
 ### `LPDWORD`
 
-`type_alias` | [loader_fluc.c:26](../../loader_fluc.c#L26)
+`type_alias` | [loader_fluc.c:37](../../loader_fluc.c#L37)
 
 ```c
 typedef DWORD* LPDWORD;
@@ -416,7 +412,7 @@ typedef DWORD* LPDWORD;
 
 ### `LPBYTE`
 
-`type_alias` | [loader_fluc.c:27](../../loader_fluc.c#L27)
+`type_alias` | [loader_fluc.c:38](../../loader_fluc.c#L38)
 
 ```c
 typedef BYTE* LPBYTE;
@@ -428,7 +424,7 @@ typedef BYTE* LPBYTE;
 
 ### `LPCVOID`
 
-`type_alias` `const` | [loader_fluc.c:28](../../loader_fluc.c#L28)
+`type_alias` `const` | [loader_fluc.c:39](../../loader_fluc.c#L39)
 
 ```c
 typedef const void* LPCVOID;
@@ -440,7 +436,7 @@ typedef const void* LPCVOID;
 
 ### `HINTERNET`
 
-`type_alias` | [loader_fluc.c:29](../../loader_fluc.c#L29)
+`type_alias` | [loader_fluc.c:40](../../loader_fluc.c#L40)
 
 ```c
 typedef void* HINTERNET;
@@ -452,7 +448,7 @@ typedef void* HINTERNET;
 
 ### `HCRYPTPROV`
 
-`type_alias` | [loader_fluc.c:30](../../loader_fluc.c#L30)
+`type_alias` | [loader_fluc.c:41](../../loader_fluc.c#L41)
 
 ```c
 typedef void* HCRYPTPROV;
@@ -464,7 +460,7 @@ typedef void* HCRYPTPROV;
 
 ### `HCRYPTHASH`
 
-`type_alias` | [loader_fluc.c:31](../../loader_fluc.c#L31)
+`type_alias` | [loader_fluc.c:42](../../loader_fluc.c#L42)
 
 ```c
 typedef void* HCRYPTHASH;
@@ -476,7 +472,7 @@ typedef void* HCRYPTHASH;
 
 ### `HCRYPTKEY`
 
-`type_alias` | [loader_fluc.c:32](../../loader_fluc.c#L32)
+`type_alias` | [loader_fluc.c:43](../../loader_fluc.c#L43)
 
 ```c
 typedef void* HCRYPTKEY;
@@ -488,7 +484,7 @@ typedef void* HCRYPTKEY;
 
 ### `NTSTATUS`
 
-`type_alias` | [loader_fluc.c:33](../../loader_fluc.c#L33)
+`type_alias` | [loader_fluc.c:44](../../loader_fluc.c#L44)
 
 ```c
 typedef ULONG NTSTATUS;
@@ -500,7 +496,7 @@ typedef ULONG NTSTATUS;
 
 ### `ALG_ID`
 
-`type_alias` | [loader_fluc.c:34](../../loader_fluc.c#L34)
+`type_alias` | [loader_fluc.c:45](../../loader_fluc.c#L45)
 
 ```c
 typedef WORD ALG_ID;
@@ -512,7 +508,7 @@ typedef WORD ALG_ID;
 
 ### `LPDWORD_PTR`
 
-`type_alias` | [loader_fluc.c:35](../../loader_fluc.c#L35)
+`type_alias` | [loader_fluc.c:46](../../loader_fluc.c#L46)
 
 ```c
 typedef DWORD_PTR* LPDWORD_PTR;
@@ -526,7 +522,7 @@ typedef DWORD_PTR* LPDWORD_PTR;
 
 ### `GetNTHeaders`
 
-`function` | [loader_fluc.c:173](../../loader_fluc.c#L173)
+`function` | [loader_fluc.c:202](../../loader_fluc.c#L202)
 
 ```c
 char* GetNTHeaders(char* pe_buffer)
@@ -550,7 +546,7 @@ PE LOADER (YA LO TENÍAS)
 
 ### `GetPEDirectory`
 
-`function` | [loader_fluc.c:184](../../loader_fluc.c#L184)
+`function` | [loader_fluc.c:213](../../loader_fluc.c#L213)
 
 ```c
 IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)
@@ -575,7 +571,7 @@ IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)
 
 ### `RepairIAT`
 
-`function` | [loader_fluc.c:193](../../loader_fluc.c#L193)
+`function` | [loader_fluc.c:222](../../loader_fluc.c#L222)
 
 ```c
 BOOL RepairIAT(PVOID modulePtr)
@@ -599,7 +595,7 @@ BOOL RepairIAT(PVOID modulePtr)
 
 ### `RunPE`
 
-`function` | [loader_fluc.c:243](../../loader_fluc.c#L243)
+`function` | [loader_fluc.c:272](../../loader_fluc.c#L272)
 
 ```c
 DWORD WINAPI RunPE(LPVOID lpParameter)
@@ -619,7 +615,7 @@ DWORD WINAPI RunPE(LPVOID lpParameter)
 
 ### `PELoader`
 
-`function` | [loader_fluc.c:249](../../loader_fluc.c#L249)
+`function` | [loader_fluc.c:384](../../loader_fluc.c#L384)
 
 ```c
 void PELoader(char* data, DWORD datasize)
@@ -632,7 +628,7 @@ void PELoader(char* data, DWORD datasize)
 | `data` | `char*` |  |  |
 | `datasize` | `DWORD` |  |  |
 
-*Calls:* [`BeaconPrintf`](desktop_vnc.c.md#beaconprintf), [`my_stricmp`](loader.c.md#my_stricmp), [`BOOL`](#bool), [`DWORD`](#dword), [`GetNTHeaders`](#getntheaders), [`GetPEDirectory`](#getpedirectory), [`HANDLE`](#handle), [`LPVOID`](#lpvoid), [`NTSTATUS`](#ntstatus), [`RepairIAT`](#repairiat)
+*Calls:* [`BeaconPrintf`](desktop_vnc.c.md#beaconprintf), [`BOOL`](#bool), [`DWORD`](#dword), [`GetNTHeaders`](#getntheaders), [`GetPEDirectory`](#getpedirectory), [`HANDLE`](#handle), [`LPVOID`](#lpvoid), [`NTSTATUS`](#ntstatus), [`RepairIAT`](#repairiat)
 
 *Called by:* [`go`](#go)
 
@@ -642,7 +638,7 @@ void PELoader(char* data, DWORD datasize)
 
 ### `DecryptAES`
 
-`function` | [loader_fluc.c:361](../../loader_fluc.c#L361)
+`function` | [loader_fluc.c:540](../../loader_fluc.c#L540)
 
 ```c
 void DecryptAES(char* data, DWORD* dataLen, char* key, DWORD keyLen)
@@ -669,7 +665,7 @@ AES DECRYPT (YA LO TENÍAS)
 
 ### `GetData`
 
-`function` | [loader_fluc.c:405](../../loader_fluc.c#L405)
+`function` | [loader_fluc.c:584](../../loader_fluc.c#L584)
 
 ```c
 DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource, LPVOID (WINAPI *pVirtualAlloc_fn)(LPVOID, SIZE_T, DWORD, DWORD), BOOL (WINAPI *pVirtualFree_fn)(LPVOID, SIZE_T, DWORD))
@@ -699,7 +695,7 @@ DOWNLOAD (YA LO TENÍAS)
 
 ### `go`
 
-`function` | [loader_fluc.c:523](../../loader_fluc.c#L523)
+`function` | [loader_fluc.c:702](../../loader_fluc.c#L702)
 
 ```c
 void go(char *args, int alen)
@@ -724,11 +720,22 @@ GO
 
 ### `WIN32_LEAN_AND_MEAN`
 
-`macro` | [loader_fluc.c:1](../../loader_fluc.c#L1)
+`macro` | [loader_fluc.c:12](../../loader_fluc.c#L12)
 
 ```c
 #define WIN32_LEAN_AND_MEAN
 ```
+
+This file is part of Black Basalt Beacon / LazyOwn.
+
+SPDX-License-Identifier: LicenseRef-AGPL-NOAI-1.0
+
+Copyright (c) LazyOwn RedTeam 2025. All rights reserved.
+
+Licensed under the AGPLv3 plus the NOAI terms of the
+AGPLv3 + NO ANTHROPIC + NO OPENAI + NO GOOGLE + NO XAI
+License (AGPL-NOAI-1.0). See the LICENSE file in this
+repository for the complete terms.
 
 ---
 
@@ -736,7 +743,7 @@ GO
 
 ### `NT_SUCCESS`
 
-`macro` | [loader_fluc.c:38](../../loader_fluc.c#L38)
+`macro` | [loader_fluc.c:49](../../loader_fluc.c#L49)
 
 ```c
 #define NT_SUCCESS(Status)
@@ -748,7 +755,7 @@ GO
 
 ### `NtCurrentProcess`
 
-`macro` | [loader_fluc.c:39](../../loader_fluc.c#L39)
+`macro` | [loader_fluc.c:50](../../loader_fluc.c#L50)
 
 ```c
 #define NtCurrentProcess()
@@ -760,7 +767,7 @@ GO
 
 ### `PROV_RSA_AES`
 
-`macro` | [loader_fluc.c:41](../../loader_fluc.c#L41)
+`macro` | [loader_fluc.c:52](../../loader_fluc.c#L52)
 
 ```c
 #define PROV_RSA_AES
@@ -772,7 +779,7 @@ GO
 
 ### `CRYPT_VERIFYCONTEXT`
 
-`macro` | [loader_fluc.c:42](../../loader_fluc.c#L42)
+`macro` | [loader_fluc.c:53](../../loader_fluc.c#L53)
 
 ```c
 #define CRYPT_VERIFYCONTEXT
@@ -784,7 +791,7 @@ GO
 
 ### `CALG_SHA_256`
 
-`macro` | [loader_fluc.c:43](../../loader_fluc.c#L43)
+`macro` | [loader_fluc.c:54](../../loader_fluc.c#L54)
 
 ```c
 #define CALG_SHA_256
@@ -796,7 +803,7 @@ GO
 
 ### `CALG_AES_256`
 
-`macro` | [loader_fluc.c:44](../../loader_fluc.c#L44)
+`macro` | [loader_fluc.c:55](../../loader_fluc.c#L55)
 
 ```c
 #define CALG_AES_256
@@ -808,7 +815,7 @@ GO
 
 ### `WINHTTP_ACCESS_TYPE_DEFAULT_PROXY`
 
-`macro` | [loader_fluc.c:46](../../loader_fluc.c#L46)
+`macro` | [loader_fluc.c:57](../../loader_fluc.c#L57)
 
 ```c
 #define WINHTTP_ACCESS_TYPE_DEFAULT_PROXY
@@ -820,7 +827,7 @@ GO
 
 ### `WINHTTP_NO_PROXY_NAME`
 
-`macro` | [loader_fluc.c:47](../../loader_fluc.c#L47)
+`macro` | [loader_fluc.c:58](../../loader_fluc.c#L58)
 
 ```c
 #define WINHTTP_NO_PROXY_NAME
@@ -832,7 +839,7 @@ GO
 
 ### `WINHTTP_NO_PROXY_BYPASS`
 
-`macro` | [loader_fluc.c:48](../../loader_fluc.c#L48)
+`macro` | [loader_fluc.c:59](../../loader_fluc.c#L59)
 
 ```c
 #define WINHTTP_NO_PROXY_BYPASS
@@ -844,7 +851,7 @@ GO
 
 ### `WINHTTP_NO_REFERER`
 
-`macro` | [loader_fluc.c:49](../../loader_fluc.c#L49)
+`macro` | [loader_fluc.c:60](../../loader_fluc.c#L60)
 
 ```c
 #define WINHTTP_NO_REFERER
@@ -856,7 +863,7 @@ GO
 
 ### `WINHTTP_DEFAULT_ACCEPT_TYPES`
 
-`macro` | [loader_fluc.c:50](../../loader_fluc.c#L50)
+`macro` | [loader_fluc.c:61](../../loader_fluc.c#L61)
 
 ```c
 #define WINHTTP_DEFAULT_ACCEPT_TYPES
@@ -868,7 +875,7 @@ GO
 
 ### `WINHTTP_NO_ADDITIONAL_HEADERS`
 
-`macro` | [loader_fluc.c:51](../../loader_fluc.c#L51)
+`macro` | [loader_fluc.c:62](../../loader_fluc.c#L62)
 
 ```c
 #define WINHTTP_NO_ADDITIONAL_HEADERS
@@ -880,7 +887,7 @@ GO
 
 ### `WINHTTP_NO_REQUEST_DATA`
 
-`macro` | [loader_fluc.c:52](../../loader_fluc.c#L52)
+`macro` | [loader_fluc.c:63](../../loader_fluc.c#L63)
 
 ```c
 #define WINHTTP_NO_REQUEST_DATA
@@ -894,7 +901,7 @@ GO
 
 ### `__imp_LoadLibraryA`
 
-`variable` `extern` | [loader_fluc.c:57](../../loader_fluc.c#L57)
+`variable` `extern` | [loader_fluc.c:68](../../loader_fluc.c#L68)
 
 ```c
 extern PVOID __imp_LoadLibraryA;
@@ -908,7 +915,7 @@ IMPORTS DIRECTOS (BOF)
 
 ### `__imp_GetProcAddress`
 
-`variable` `extern` | [loader_fluc.c:58](../../loader_fluc.c#L58)
+`variable` `extern` | [loader_fluc.c:69](../../loader_fluc.c#L69)
 
 ```c
 extern PVOID __imp_GetProcAddress;
@@ -920,7 +927,7 @@ extern PVOID __imp_GetProcAddress;
 
 ### `__imp_VirtualAlloc`
 
-`variable` `extern` | [loader_fluc.c:59](../../loader_fluc.c#L59)
+`variable` `extern` | [loader_fluc.c:70](../../loader_fluc.c#L70)
 
 ```c
 extern PVOID __imp_VirtualAlloc;
@@ -932,7 +939,7 @@ extern PVOID __imp_VirtualAlloc;
 
 ### `__imp_VirtualFree`
 
-`variable` `extern` | [loader_fluc.c:60](../../loader_fluc.c#L60)
+`variable` `extern` | [loader_fluc.c:71](../../loader_fluc.c#L71)
 
 ```c
 extern PVOID __imp_VirtualFree;
@@ -944,7 +951,7 @@ extern PVOID __imp_VirtualFree;
 
 ### `__imp_VirtualProtect`
 
-`variable` `extern` | [loader_fluc.c:61](../../loader_fluc.c#L61)
+`variable` `extern` | [loader_fluc.c:72](../../loader_fluc.c#L72)
 
 ```c
 extern PVOID __imp_VirtualProtect;
@@ -956,7 +963,7 @@ extern PVOID __imp_VirtualProtect;
 
 ### `__imp_Sleep`
 
-`variable` `extern` | [loader_fluc.c:62](../../loader_fluc.c#L62)
+`variable` `extern` | [loader_fluc.c:73](../../loader_fluc.c#L73)
 
 ```c
 extern PVOID __imp_Sleep;
@@ -968,7 +975,7 @@ extern PVOID __imp_Sleep;
 
 ### `__imp_CreateThread`
 
-`variable` `extern` | [loader_fluc.c:63](../../loader_fluc.c#L63)
+`variable` `extern` | [loader_fluc.c:74](../../loader_fluc.c#L74)
 
 ```c
 extern PVOID __imp_CreateThread;
@@ -980,7 +987,7 @@ extern PVOID __imp_CreateThread;
 
 ### `__imp_WaitForSingleObject`
 
-`variable` `extern` | [loader_fluc.c:64](../../loader_fluc.c#L64)
+`variable` `extern` | [loader_fluc.c:75](../../loader_fluc.c#L75)
 
 ```c
 extern PVOID __imp_WaitForSingleObject;
@@ -992,7 +999,7 @@ extern PVOID __imp_WaitForSingleObject;
 
 ### `__imp_CloseHandle`
 
-`variable` `extern` | [loader_fluc.c:65](../../loader_fluc.c#L65)
+`variable` `extern` | [loader_fluc.c:76](../../loader_fluc.c#L76)
 
 ```c
 extern PVOID __imp_CloseHandle;
@@ -1004,7 +1011,7 @@ extern PVOID __imp_CloseHandle;
 
 ### `__imp_MultiByteToWideChar`
 
-`variable` `extern` | [loader_fluc.c:66](../../loader_fluc.c#L66)
+`variable` `extern` | [loader_fluc.c:77](../../loader_fluc.c#L77)
 
 ```c
 extern PVOID __imp_MultiByteToWideChar;
@@ -1016,7 +1023,7 @@ extern PVOID __imp_MultiByteToWideChar;
 
 ### `__imp_WideCharToMultiByte`
 
-`variable` `extern` | [loader_fluc.c:67](../../loader_fluc.c#L67)
+`variable` `extern` | [loader_fluc.c:78](../../loader_fluc.c#L78)
 
 ```c
 extern PVOID __imp_WideCharToMultiByte;
@@ -1028,7 +1035,7 @@ extern PVOID __imp_WideCharToMultiByte;
 
 ### `__imp_LocalAlloc`
 
-`variable` `extern` | [loader_fluc.c:68](../../loader_fluc.c#L68)
+`variable` `extern` | [loader_fluc.c:79](../../loader_fluc.c#L79)
 
 ```c
 extern PVOID __imp_LocalAlloc;
@@ -1040,7 +1047,7 @@ extern PVOID __imp_LocalAlloc;
 
 ### `__imp_LocalFree`
 
-`variable` `extern` | [loader_fluc.c:69](../../loader_fluc.c#L69)
+`variable` `extern` | [loader_fluc.c:80](../../loader_fluc.c#L80)
 
 ```c
 extern PVOID __imp_LocalFree;
@@ -1052,7 +1059,7 @@ extern PVOID __imp_LocalFree;
 
 ### `__imp_RtlZeroMemory`
 
-`variable` `extern` | [loader_fluc.c:70](../../loader_fluc.c#L70)
+`variable` `extern` | [loader_fluc.c:81](../../loader_fluc.c#L81)
 
 ```c
 extern PVOID __imp_RtlZeroMemory;
@@ -1064,7 +1071,7 @@ extern PVOID __imp_RtlZeroMemory;
 
 ### `__imp_RtlCopyMemory`
 
-`variable` `extern` | [loader_fluc.c:71](../../loader_fluc.c#L71)
+`variable` `extern` | [loader_fluc.c:82](../../loader_fluc.c#L82)
 
 ```c
 extern PVOID __imp_RtlCopyMemory;
@@ -1076,10 +1083,22 @@ extern PVOID __imp_RtlCopyMemory;
 
 ### `__imp_GetCurrentProcess`
 
-`variable` `extern` | [loader_fluc.c:72](../../loader_fluc.c#L72)
+`variable` `extern` | [loader_fluc.c:83](../../loader_fluc.c#L83)
 
 ```c
 extern PVOID __imp_GetCurrentProcess;
+```
+
+---
+
+<a id="__imp_getmodulehandlea"></a>
+
+### `__imp_GetModuleHandleA`
+
+`variable` `extern` | [loader_fluc.c:84](../../loader_fluc.c#L84)
+
+```c
+extern PVOID __imp_GetModuleHandleA;
 ```
 
 ---

@@ -1,6 +1,6 @@
-# `loader2.c`
+# `experiments/loader2.c`
 
-> Source: [loader2.c:1](../../loader2.c#L1) | language `c` | coverage 33.3% | [API index](../index.md)
+> Source: [experiments/loader2.c:1](../../experiments/loader2.c#L1) | language `c` | coverage 33.3% | [API index](../index.md)
 
 ## Contents
 
@@ -13,7 +13,7 @@
 
 ### `main`
 
-`function` | [loader2.c:477](../../loader2.c#L477)
+`function` | [experiments/loader2.c:489](../../experiments/loader2.c#L489)
 
 ```c
 int main(int argc, char* argv[])
@@ -38,7 +38,7 @@ int main(int argc, char* argv[])
 
 ### `APC_TARGET_DLL`
 
-`macro` | [loader2.c:25](../../loader2.c#L25)
+`macro` | [experiments/loader2.c:37](../../experiments/loader2.c#L37)
 
 ```c
 #define APC_TARGET_DLL
@@ -52,7 +52,7 @@ int main(int argc, char* argv[])
 
 ### `REMOTE_THREADLESS_PORT`
 
-`macro` | [loader2.c:26](../../loader2.c#L26)
+`macro` | [experiments/loader2.c:38](../../experiments/loader2.c#L38)
 
 ```c
 #define REMOTE_THREADLESS_PORT
@@ -64,7 +64,7 @@ int main(int argc, char* argv[])
 
 ### `TRIGGER_FILE`
 
-`macro` | [loader2.c:27](../../loader2.c#L27)
+`macro` | [experiments/loader2.c:39](../../experiments/loader2.c#L39)
 
 ```c
 #define TRIGGER_FILE
@@ -76,7 +76,7 @@ int main(int argc, char* argv[])
 
 ### `MALICIOUS_CLSID`
 
-`macro` | [loader2.c:30](../../loader2.c#L30)
+`macro` | [experiments/loader2.c:42](../../experiments/loader2.c#L42)
 
 ```c
 #define MALICIOUS_CLSID
@@ -90,7 +90,7 @@ int main(int argc, char* argv[])
 
 ### `MALICIOUS_INTERFACE_IID`
 
-`macro` | [loader2.c:31](../../loader2.c#L31)
+`macro` | [experiments/loader2.c:43](../../experiments/loader2.c#L43)
 
 ```c
 #define MALICIOUS_INTERFACE_IID
@@ -102,7 +102,7 @@ int main(int argc, char* argv[])
 
 ### `REGISTRY_KEY_SOFTWARE_CLASSES`
 
-`macro` | [loader2.c:32](../../loader2.c#L32)
+`macro` | [experiments/loader2.c:44](../../experiments/loader2.c#L44)
 
 ```c
 #define REGISTRY_KEY_SOFTWARE_CLASSES
@@ -114,7 +114,7 @@ int main(int argc, char* argv[])
 
 ### `TRIGGER_CLASS`
 
-`macro` | [loader2.c:33](../../loader2.c#L33)
+`macro` | [experiments/loader2.c:45](../../experiments/loader2.c#L45)
 
 ```c
 #define TRIGGER_CLASS
@@ -126,7 +126,7 @@ int main(int argc, char* argv[])
 
 ### `VEH_EXCEPTION_CODE`
 
-`macro` | [loader2.c:36](../../loader2.c#L36)
+`macro` | [experiments/loader2.c:48](../../experiments/loader2.c#L48)
 
 ```c
 #define VEH_EXCEPTION_CODE
@@ -140,7 +140,7 @@ int main(int argc, char* argv[])
 
 ### `VEH_NONCONTINUABLE`
 
-`macro` | [loader2.c:37](../../loader2.c#L37)
+`macro` | [experiments/loader2.c:49](../../experiments/loader2.c#L49)
 
 ```c
 #define VEH_NONCONTINUABLE
@@ -152,7 +152,7 @@ int main(int argc, char* argv[])
 
 ### `VEH_SINGLE_STEP`
 
-`macro` | [loader2.c:38](../../loader2.c#L38)
+`macro` | [experiments/loader2.c:50](../../experiments/loader2.c#L50)
 
 ```c
 #define VEH_SINGLE_STEP

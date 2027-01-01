@@ -1,6 +1,6 @@
 # Audit Report
 
-*Project: probofs | 2026-12-20 | offline, deterministic*
+*Project: probofs | 2027-01-01 | offline, deterministic*
 
 ## Confidence Trail
 
@@ -8,16 +8,16 @@ Every edge is tagged. Extracted means parsed from source; inferred means derived
 
 | Confidence | Count | Meaning |
 |------------|-------|---------|
-| EXTRACTED | 5 | Resolved import edges parsed from source |
-| EXTRACTED | 20 | Raw import statements (may include externals) |
+| EXTRACTED | 6 | Resolved import edges parsed from source |
+| EXTRACTED | 22 | Raw import statements (may include externals) |
 | INFERRED | 0 | Surprising cross-community bridges |
 | AMBIGUOUS | 0 | No uncertain edges are emitted by the static scanner |
 
 ## Coverage
 
-- Files: 9, communities: 2
-- File doc coverage: 1/9
-- Orphans (no docs at any level): 3
+- Files: 10, communities: 2
+- File doc coverage: 0/10
+- Orphans (no docs at any level): 4
 - Layers detected: 1
 - Security findings: 0
 - Large files (>256KB, maybe generated): 0
@@ -31,7 +31,7 @@ Every edge is tagged. Extracted means parsed from source; inferred means derived
 
 ## Token Benchmark
 
-- Wiki index plus community pages estimate: ~2468 tokens (chars/4).
+- Wiki index plus community pages estimate: ~2833 tokens (chars/4).
 - Full re-read of every source file would cost strictly more on any non-trivial project; this wiki is the cheaper entry point.
 - Generation cost: $0, offline, no network calls.
 

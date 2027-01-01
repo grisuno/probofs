@@ -1,19 +1,19 @@
 {
  "metadata": {
-  "generated_at": "2026-12-21T02:24:50.010575+00:00",
-  "source_tree_hash": "205bcf0b861a3f99fda4cba433b0af9dfd934abb0823f85acec8d2cb04f0d41a",
+  "generated_at": "2027-01-01T23:34:37.029958+00:00",
+  "source_tree_hash": "86fb09ac6be8673b53e9f38dec9f810bd5be24ff36e394dd1176901602546372",
   "repo_name": "probofs",
   "depth_level": 1,
   "depth_cap": 3,
   "file_coverage_summary": {
-   "total_files": 9,
-   "analyzed": 9,
+   "total_files": 10,
+   "analyzed": 10,
    "not_analyzed": 0,
    "not_analyzed_by_reason": {}
   },
   "tree_spec": {}
  },
- "description": "Static architecture map of 9 files (c, h, sh) in 1 components: root. Structure is extracted statically without LLM calls; component prose may be enriched locally.",
+ "description": "Static architecture map of 10 files (c, h, sh) in 1 components: root. Structure is extracted statically without LLM calls; component prose may be enriched locally.",
  "files": {
   "beacon.h": {
    "language": "h",
@@ -25,121 +25,117 @@
   },
   "desktop_vnc.c": {
    "language": "c",
-   "symbols": 67
+   "symbols": 74
   },
-  "getsystem.c": {
-   "language": "c",
-   "symbols": 9
-  },
-  "loader.c": {
-   "language": "c",
-   "symbols": 52
-  },
-  "loader2.c": {
+  "experiments/loader2.c": {
    "language": "c",
    "symbols": 17
   },
+  "getsystem.c": {
+   "language": "c",
+   "symbols": 10
+  },
+  "iat_resolve.c": {
+   "language": "c",
+   "symbols": 67
+  },
+  "loader.c": {
+   "language": "c",
+   "symbols": 65
+  },
   "loader_fluc.c": {
    "language": "c",
-   "symbols": 78
+   "symbols": 85
   },
   "shellcodeloader.c": {
    "language": "c",
-   "symbols": 38
+   "symbols": 41
   },
   "sudo.c": {
    "language": "c",
-   "symbols": 21
+   "symbols": 13
   }
  },
  "methods_index": {
   "beacon.h|beacon.h::BEACON_H": {
    "file_path": "beacon.h",
    "qualified_name": "beacon.h::BEACON_H",
-   "start_line": 2,
-   "end_line": 5,
+   "start_line": 13,
+   "end_line": 16,
    "type": "FUNCTION",
-   "content_hash": "0a18a6730e412bb5"
+   "content_hash": "6fc5d2f008255a4e"
   },
   "beacon.h|beacon.h::datap": {
    "file_path": "beacon.h",
    "qualified_name": "beacon.h::datap",
-   "start_line": 6,
-   "end_line": 21,
+   "start_line": 17,
+   "end_line": 32,
    "type": "CLASS",
-   "content_hash": "c42f6758550a941d"
+   "content_hash": "24226a473d2dae6b"
   },
   "beacon.h|beacon.h::CALLBACK_OUTPUT": {
    "file_path": "beacon.h",
    "qualified_name": "beacon.h::CALLBACK_OUTPUT",
-   "start_line": 22,
-   "end_line": 22,
+   "start_line": 33,
+   "end_line": 33,
    "type": "FUNCTION",
-   "content_hash": "08e2af89e5ac21a3"
+   "content_hash": "9161d4bd4ea28244"
   },
   "beacon.h|beacon.h::CALLBACK_ERROR": {
    "file_path": "beacon.h",
    "qualified_name": "beacon.h::CALLBACK_ERROR",
-   "start_line": 23,
-   "end_line": 25,
+   "start_line": 34,
+   "end_line": 36,
    "type": "FUNCTION",
-   "content_hash": "abb7adb416bb83b9"
+   "content_hash": "e0829fcb85f06f16"
   },
   "desktop_vnc.c|desktop_vnc.c::desktop": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::desktop",
    "start_line": 13,
-   "end_line": 28,
+   "end_line": 29,
    "type": "FUNCTION",
    "content_hash": "c8d043a631e49c4e"
   },
   "desktop_vnc.c|desktop_vnc.c::WIN32_LEAN_AND_MEAN": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::WIN32_LEAN_AND_MEAN",
-   "start_line": 29,
-   "end_line": 32,
+   "start_line": 30,
+   "end_line": 33,
    "type": "FUNCTION",
-   "content_hash": "d42457c73d1d69a6"
+   "content_hash": "6adfb862b0622ada"
   },
   "desktop_vnc.c|desktop_vnc.c::CALLBACK_OUTPUT": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::CALLBACK_OUTPUT",
-   "start_line": 33,
-   "end_line": 33,
+   "start_line": 34,
+   "end_line": 34,
    "type": "FUNCTION",
-   "content_hash": "27266b2adbdea9ea"
+   "content_hash": "3fb1d677dfa1f2ef"
   },
   "desktop_vnc.c|desktop_vnc.c::CALLBACK_ERROR": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::CALLBACK_ERROR",
-   "start_line": 34,
-   "end_line": 35,
+   "start_line": 35,
+   "end_line": 36,
    "type": "FUNCTION",
-   "content_hash": "f3463b45c42b21cb"
+   "content_hash": "a856193974f6e959"
   },
   "desktop_vnc.c|desktop_vnc.c::DVNC_MAX_B64": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::DVNC_MAX_B64",
-   "start_line": 36,
-   "end_line": 36,
+   "start_line": 37,
+   "end_line": 37,
    "type": "FUNCTION",
-   "content_hash": "f4a4bf0594103546"
+   "content_hash": "4b01427dfe591031"
   },
   "desktop_vnc.c|desktop_vnc.c::DVNC_CHUNK": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::DVNC_CHUNK",
-   "start_line": 37,
-   "end_line": 37,
-   "type": "FUNCTION",
-   "content_hash": "4b2f13c6068a54f7"
-  },
-  "desktop_vnc.c|desktop_vnc.c::DVNC_EVENT_NAME": {
-   "file_path": "desktop_vnc.c",
-   "qualified_name": "desktop_vnc.c::DVNC_EVENT_NAME",
    "start_line": 38,
    "end_line": 38,
    "type": "FUNCTION",
-   "content_hash": "ea7aa4924d227e69"
+   "content_hash": "473c6130020e9c7f"
   },
   "desktop_vnc.c|desktop_vnc.c::DVNC_DEFAULT_PORT": {
    "file_path": "desktop_vnc.c",
@@ -177,2071 +173,2879 @@
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::BeaconPrintf",
    "start_line": 45,
-   "end_line": 46,
+   "end_line": 45,
    "type": "FUNCTION",
    "content_hash": "47572b4f3eff56ef"
+  },
+  "desktop_vnc.c|desktop_vnc.c::BofPinSections": {
+   "file_path": "desktop_vnc.c",
+   "qualified_name": "desktop_vnc.c::BofPinSections",
+   "start_line": 46,
+   "end_line": 47,
+   "type": "FUNCTION",
+   "content_hash": "891e19fa7ff6e481"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_WSAStartup": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_WSAStartup",
-   "start_line": 47,
-   "end_line": 47,
+   "start_line": 48,
+   "end_line": 48,
    "type": "FUNCTION",
-   "content_hash": "9afd36e5f834aacc"
+   "content_hash": "cd2b953b95b9c87c"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_WSASocketA": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_WSASocketA",
-   "start_line": 48,
-   "end_line": 48,
+   "start_line": 49,
+   "end_line": 49,
    "type": "FUNCTION",
-   "content_hash": "350182505da3b8b8"
+   "content_hash": "220ea0fa9ca1da21"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_bind": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_bind",
-   "start_line": 49,
-   "end_line": 49,
+   "start_line": 50,
+   "end_line": 50,
    "type": "FUNCTION",
-   "content_hash": "d006083fa85ba09e"
+   "content_hash": "b76d8671fc3ab3ef"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_listen": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_listen",
-   "start_line": 50,
-   "end_line": 50,
+   "start_line": 51,
+   "end_line": 51,
    "type": "FUNCTION",
-   "content_hash": "0f68dc47e5ea160c"
+   "content_hash": "837312ad9fec8ae0"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_accept": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_accept",
-   "start_line": 51,
-   "end_line": 51,
+   "start_line": 52,
+   "end_line": 52,
    "type": "FUNCTION",
-   "content_hash": "be91a3336781d9bb"
+   "content_hash": "5a5881423dfad4bf"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_send": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_send",
-   "start_line": 52,
-   "end_line": 52,
+   "start_line": 53,
+   "end_line": 53,
    "type": "FUNCTION",
-   "content_hash": "b24ae89c2db99577"
+   "content_hash": "f39e26a3ab5ec315"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_recv": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_recv",
-   "start_line": 53,
-   "end_line": 53,
+   "start_line": 54,
+   "end_line": 54,
    "type": "FUNCTION",
-   "content_hash": "f6e157c2bb761fe5"
+   "content_hash": "64763b566addac39"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_closesocket": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_closesocket",
-   "start_line": 54,
-   "end_line": 54,
+   "start_line": 55,
+   "end_line": 55,
    "type": "FUNCTION",
-   "content_hash": "f38f39944660a581"
+   "content_hash": "3030a3669a83cfe0"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_htons": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_htons",
-   "start_line": 55,
-   "end_line": 55,
+   "start_line": 56,
+   "end_line": 56,
    "type": "FUNCTION",
-   "content_hash": "8664f670425f6383"
+   "content_hash": "4c19f491bd0b0998"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_htonl": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_htonl",
-   "start_line": 56,
-   "end_line": 56,
+   "start_line": 57,
+   "end_line": 57,
    "type": "FUNCTION",
-   "content_hash": "790cb35dcda52ce5"
+   "content_hash": "eb5d604340833ab9"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_select": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_select",
-   "start_line": 57,
-   "end_line": 57,
+   "start_line": 58,
+   "end_line": 58,
    "type": "FUNCTION",
-   "content_hash": "558dffc8378aeceb"
+   "content_hash": "c2896293ed7f23d4"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_ioctlsocket": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_ioctlsocket",
-   "start_line": 58,
-   "end_line": 58,
+   "start_line": 59,
+   "end_line": 59,
    "type": "FUNCTION",
-   "content_hash": "498e31e9727d9554"
+   "content_hash": "74f94d174ace656f"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_LoadLibraryA": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_LoadLibraryA",
-   "start_line": 59,
-   "end_line": 59,
+   "start_line": 60,
+   "end_line": 60,
    "type": "FUNCTION",
-   "content_hash": "e3248db0d00dc4ac"
+   "content_hash": "5f1eaa48b0c55c1f"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_GetModuleHandleA": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_GetModuleHandleA",
-   "start_line": 60,
-   "end_line": 60,
+   "start_line": 61,
+   "end_line": 61,
    "type": "FUNCTION",
-   "content_hash": "ece5133ed0aaca22"
+   "content_hash": "1a91e754512920db"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_GetProcAddress": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_GetProcAddress",
-   "start_line": 61,
-   "end_line": 61,
+   "start_line": 62,
+   "end_line": 62,
    "type": "FUNCTION",
-   "content_hash": "6ac42d948399f24d"
+   "content_hash": "7dbc5ad500fccec0"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_VirtualAlloc": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_VirtualAlloc",
-   "start_line": 62,
-   "end_line": 62,
+   "start_line": 63,
+   "end_line": 63,
    "type": "FUNCTION",
-   "content_hash": "506d2e9c06f29499"
+   "content_hash": "bbd31a3b101ae402"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_VirtualFree": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_VirtualFree",
-   "start_line": 63,
-   "end_line": 63,
+   "start_line": 64,
+   "end_line": 64,
    "type": "FUNCTION",
-   "content_hash": "fa78cce10d30ef4d"
+   "content_hash": "f3c2de3ee5c3d546"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_CreateThread": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_CreateThread",
-   "start_line": 64,
-   "end_line": 64,
+   "start_line": 65,
+   "end_line": 65,
    "type": "FUNCTION",
-   "content_hash": "44a5dce95a20f3da"
+   "content_hash": "09a3ec7d97a537a2"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_Sleep": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_Sleep",
-   "start_line": 65,
-   "end_line": 65,
+   "start_line": 66,
+   "end_line": 66,
    "type": "FUNCTION",
-   "content_hash": "a0a84ada5a2b3de8"
+   "content_hash": "e627fe11db42e380"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_CloseHandle": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_CloseHandle",
-   "start_line": 66,
-   "end_line": 66,
+   "start_line": 67,
+   "end_line": 67,
    "type": "FUNCTION",
-   "content_hash": "e810f187b903b2d2"
+   "content_hash": "78e7ee2edfed00f5"
   },
   "desktop_vnc.c|desktop_vnc.c::__imp_GetTickCount64": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::__imp_GetTickCount64",
-   "start_line": 67,
-   "end_line": 76,
+   "start_line": 68,
+   "end_line": 68,
    "type": "FUNCTION",
-   "content_hash": "19fb7928d1e7dcf9"
+   "content_hash": "965b7629a64833ae"
+  },
+  "desktop_vnc.c|desktop_vnc.c::__imp_GetCurrentProcessId": {
+   "file_path": "desktop_vnc.c",
+   "qualified_name": "desktop_vnc.c::__imp_GetCurrentProcessId",
+   "start_line": 69,
+   "end_line": 78,
+   "type": "FUNCTION",
+   "content_hash": "a284502140ec128b"
   },
   "desktop_vnc.c|desktop_vnc.c::short": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::short",
-   "start_line": 77,
-   "end_line": 77,
+   "start_line": 79,
+   "end_line": 79,
    "type": "FUNCTION",
-   "content_hash": "31fba0e5c5409815"
+   "content_hash": "8e1a60d85e193038"
   },
   "desktop_vnc.c|desktop_vnc.c::long": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::long",
-   "start_line": 78,
-   "end_line": 102,
+   "start_line": 80,
+   "end_line": 104,
    "type": "FUNCTION",
-   "content_hash": "d2393b448bda3c77"
+   "content_hash": "049b712791891a09"
   },
   "desktop_vnc.c|desktop_vnc.c::api_t": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::api_t",
-   "start_line": 103,
-   "end_line": 125,
+   "start_line": 105,
+   "end_line": 127,
    "type": "CLASS",
-   "content_hash": "cfdbc1f7271d0c02"
+   "content_hash": "50269691178d0bdc"
   },
   "desktop_vnc.c|desktop_vnc.c::vnc_ctx_t": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::vnc_ctx_t",
-   "start_line": 126,
-   "end_line": 140,
+   "start_line": 128,
+   "end_line": 144,
    "type": "CLASS",
-   "content_hash": "a49e75eb4ae0831c"
+   "content_hash": "383883c9d4e14b31"
   },
   "desktop_vnc.c|desktop_vnc.c::heap_get": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::heap_get",
-   "start_line": 141,
-   "end_line": 146,
+   "start_line": 145,
+   "end_line": 150,
    "type": "FUNCTION",
-   "content_hash": "6122c18691884f88"
+   "content_hash": "25fca4b58781d956"
   },
   "desktop_vnc.c|desktop_vnc.c::heap_drop": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::heap_drop",
-   "start_line": 147,
-   "end_line": 152,
+   "start_line": 151,
+   "end_line": 156,
    "type": "FUNCTION",
-   "content_hash": "d7ecc1b1684418d7"
+   "content_hash": "041f4f2610e91579"
   },
   "desktop_vnc.c|desktop_vnc.c::memzero": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::memzero",
-   "start_line": 153,
-   "end_line": 159,
+   "start_line": 157,
+   "end_line": 163,
    "type": "FUNCTION",
-   "content_hash": "9fb4a7c68550bf86"
+   "content_hash": "4b7fc6a596eba394"
   },
   "desktop_vnc.c|desktop_vnc.c::close_handle": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::close_handle",
-   "start_line": 160,
-   "end_line": 165,
+   "start_line": 164,
+   "end_line": 169,
    "type": "FUNCTION",
-   "content_hash": "ba7540361120905b"
+   "content_hash": "9bbec928ac9c904c"
   },
   "desktop_vnc.c|desktop_vnc.c::rows_differ": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::rows_differ",
-   "start_line": 166,
-   "end_line": 175,
+   "start_line": 170,
+   "end_line": 179,
    "type": "FUNCTION",
-   "content_hash": "2357118d5802bb79"
+   "content_hash": "73330fd09f56911d"
   },
   "desktop_vnc.c|desktop_vnc.c::load_module": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::load_module",
-   "start_line": 176,
-   "end_line": 180,
+   "start_line": 180,
+   "end_line": 184,
    "type": "FUNCTION",
-   "content_hash": "83ee722a04b0d9c6"
+   "content_hash": "2587f73fce2f2a48"
   },
   "desktop_vnc.c|desktop_vnc.c::proc_addr": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::proc_addr",
-   "start_line": 181,
-   "end_line": 187,
+   "start_line": 185,
+   "end_line": 191,
    "type": "FUNCTION",
-   "content_hash": "aa96caad84fbf6d3"
+   "content_hash": "2e8284f984ec6d97"
   },
   "desktop_vnc.c|desktop_vnc.c::fill_api": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::fill_api",
-   "start_line": 188,
-   "end_line": 214,
+   "start_line": 192,
+   "end_line": 218,
    "type": "FUNCTION",
-   "content_hash": "d5d8a4933000919b"
+   "content_hash": "bf04a9d1a32a42a5"
   },
   "desktop_vnc.c|desktop_vnc.c::b64_encode": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::b64_encode",
-   "start_line": 215,
-   "end_line": 245,
+   "start_line": 219,
+   "end_line": 249,
    "type": "FUNCTION",
-   "content_hash": "b71b70b100ff9636"
+   "content_hash": "aac30f318987e80a"
   },
   "desktop_vnc.c|desktop_vnc.c::emit_b64": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::emit_b64",
-   "start_line": 246,
-   "end_line": 276,
+   "start_line": 250,
+   "end_line": 280,
    "type": "FUNCTION",
-   "content_hash": "469752969ccd9c60"
+   "content_hash": "85a861d72ee0ac7b"
   },
   "desktop_vnc.c|desktop_vnc.c::rle_gray": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::rle_gray",
-   "start_line": 277,
-   "end_line": 293,
+   "start_line": 281,
+   "end_line": 297,
    "type": "FUNCTION",
-   "content_hash": "1735e74d250caf94"
+   "content_hash": "6887668299dc4b71"
   },
   "desktop_vnc.c|desktop_vnc.c::append_str": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::append_str",
-   "start_line": 294,
-   "end_line": 299,
+   "start_line": 298,
+   "end_line": 303,
    "type": "FUNCTION",
-   "content_hash": "69e51dbea379ccda"
+   "content_hash": "4def53302562bd05"
   },
   "desktop_vnc.c|desktop_vnc.c::append_int": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::append_int",
-   "start_line": 300,
-   "end_line": 317,
+   "start_line": 304,
+   "end_line": 321,
    "type": "FUNCTION",
-   "content_hash": "6d43a02df8a43c42"
+   "content_hash": "6a6f190431178f70"
   },
   "desktop_vnc.c|desktop_vnc.c::parse_tokens": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::parse_tokens",
-   "start_line": 318,
-   "end_line": 336,
+   "start_line": 322,
+   "end_line": 340,
    "type": "FUNCTION",
-   "content_hash": "d2cda1387cd1a595"
+   "content_hash": "fbab2b123145306e"
   },
   "desktop_vnc.c|desktop_vnc.c::token_int": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::token_int",
-   "start_line": 337,
-   "end_line": 353,
+   "start_line": 341,
+   "end_line": 357,
    "type": "FUNCTION",
-   "content_hash": "5fb9f215fc269511"
+   "content_hash": "c738ba5faaeadce6"
   },
   "desktop_vnc.c|desktop_vnc.c::go_snap": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::go_snap",
-   "start_line": 354,
-   "end_line": 501,
+   "start_line": 358,
+   "end_line": 505,
    "type": "FUNCTION",
-   "content_hash": "b2d311fa8fd819bf"
+   "content_hash": "a46b99eccf796213"
   },
   "desktop_vnc.c|desktop_vnc.c::rgb565_capture": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::rgb565_capture",
-   "start_line": 502,
-   "end_line": 558,
+   "start_line": 506,
+   "end_line": 562,
    "type": "FUNCTION",
-   "content_hash": "4f19116acc37c6a0"
+   "content_hash": "2b44e61d23ccc56e"
   },
   "desktop_vnc.c|desktop_vnc.c::sock_send_all": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::sock_send_all",
-   "start_line": 559,
-   "end_line": 571,
+   "start_line": 563,
+   "end_line": 575,
    "type": "FUNCTION",
-   "content_hash": "fe9e439ce4be63f3"
+   "content_hash": "890e2b9476734bc4"
   },
   "desktop_vnc.c|desktop_vnc.c::sock_recv_fill": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::sock_recv_fill",
-   "start_line": 572,
-   "end_line": 584,
+   "start_line": 576,
+   "end_line": 588,
    "type": "FUNCTION",
-   "content_hash": "ac2c33706ee2123e"
+   "content_hash": "d9feb42ca0d27b2b"
   },
   "desktop_vnc.c|desktop_vnc.c::put_u16": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::put_u16",
-   "start_line": 585,
-   "end_line": 590,
+   "start_line": 589,
+   "end_line": 594,
    "type": "FUNCTION",
-   "content_hash": "c14bb30ea3022715"
+   "content_hash": "d73cbee495263d93"
   },
   "desktop_vnc.c|desktop_vnc.c::put_u32": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::put_u32",
-   "start_line": 591,
-   "end_line": 598,
+   "start_line": 595,
+   "end_line": 602,
    "type": "FUNCTION",
-   "content_hash": "e0e2d05b71e7d137"
+   "content_hash": "3e715211703b078c"
+  },
+  "desktop_vnc.c|desktop_vnc.c::bitrev8": {
+   "file_path": "desktop_vnc.c",
+   "qualified_name": "desktop_vnc.c::bitrev8",
+   "start_line": 603,
+   "end_line": 610,
+   "type": "FUNCTION",
+   "content_hash": "4a0e2d656d6eaa38"
+  },
+  "desktop_vnc.c|desktop_vnc.c::make_event_name": {
+   "file_path": "desktop_vnc.c",
+   "qualified_name": "desktop_vnc.c::make_event_name",
+   "start_line": 611,
+   "end_line": 625,
+   "type": "FUNCTION",
+   "content_hash": "71358f0d3600ea52"
+  },
+  "desktop_vnc.c|desktop_vnc.c::vnc_des_encrypt": {
+   "file_path": "desktop_vnc.c",
+   "qualified_name": "desktop_vnc.c::vnc_des_encrypt",
+   "start_line": 626,
+   "end_line": 671,
+   "type": "FUNCTION",
+   "content_hash": "720c6ff6087001e0"
+  },
+  "desktop_vnc.c|desktop_vnc.c::random_challenge": {
+   "file_path": "desktop_vnc.c",
+   "qualified_name": "desktop_vnc.c::random_challenge",
+   "start_line": 672,
+   "end_line": 674,
+   "type": "FUNCTION",
+   "content_hash": "3e4099cbb7d002ce"
+  },
+  "desktop_vnc.c|desktop_vnc.c::char": {
+   "file_path": "desktop_vnc.c",
+   "qualified_name": "desktop_vnc.c::char",
+   "start_line": 675,
+   "end_line": 686,
+   "type": "FUNCTION",
+   "content_hash": "ccfc5733925cab7a"
+  },
+  "desktop_vnc.c|desktop_vnc.c::gen_password": {
+   "file_path": "desktop_vnc.c",
+   "qualified_name": "desktop_vnc.c::gen_password",
+   "start_line": 687,
+   "end_line": 699,
+   "type": "FUNCTION",
+   "content_hash": "fae1bdc84fce03d9"
   },
   "desktop_vnc.c|desktop_vnc.c::rfb_handshake": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::rfb_handshake",
-   "start_line": 599,
-   "end_line": 646,
+   "start_line": 700,
+   "end_line": 774,
    "type": "FUNCTION",
-   "content_hash": "45937a7d6b0ee4be"
+   "content_hash": "815fdfd6c8e55443"
   },
   "desktop_vnc.c|desktop_vnc.c::send_framebuffer_update": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::send_framebuffer_update",
-   "start_line": 647,
-   "end_line": 709,
+   "start_line": 775,
+   "end_line": 837,
    "type": "FUNCTION",
-   "content_hash": "45712b32c2bdd72d"
+   "content_hash": "3238c0a2f4df3cf1"
   },
   "desktop_vnc.c|desktop_vnc.c::rfb_pointer_event": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::rfb_pointer_event",
-   "start_line": 710,
-   "end_line": 739,
+   "start_line": 838,
+   "end_line": 867,
    "type": "FUNCTION",
-   "content_hash": "5718b24d1c24f566"
+   "content_hash": "ea956e5a56e254f6"
   },
   "desktop_vnc.c|desktop_vnc.c::rfb_key_event": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::rfb_key_event",
-   "start_line": 740,
-   "end_line": 838,
+   "start_line": 868,
+   "end_line": 966,
    "type": "FUNCTION",
-   "content_hash": "57bb09d9a8a362dc"
+   "content_hash": "ce1e808357e85175"
   },
   "desktop_vnc.c|desktop_vnc.c::serve_client": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::serve_client",
-   "start_line": 839,
-   "end_line": 931,
+   "start_line": 967,
+   "end_line": 1059,
    "type": "FUNCTION",
-   "content_hash": "a37e4ace8af77142"
+   "content_hash": "1197daa443197a6c"
   },
   "desktop_vnc.c|desktop_vnc.c::vnc_server_thread": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::vnc_server_thread",
-   "start_line": 932,
-   "end_line": 978,
+   "start_line": 1060,
+   "end_line": 1106,
    "type": "FUNCTION",
-   "content_hash": "7394b9e473f65597"
+   "content_hash": "c512f13c4befbde1"
   },
   "desktop_vnc.c|desktop_vnc.c::go_serve": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::go_serve",
-   "start_line": 979,
-   "end_line": 1110,
+   "start_line": 1107,
+   "end_line": 1251,
    "type": "FUNCTION",
-   "content_hash": "39f8d93ab8cf7bfa"
+   "content_hash": "9ec28a380c1875e3"
   },
   "desktop_vnc.c|desktop_vnc.c::go_stop": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::go_stop",
-   "start_line": 1111,
-   "end_line": 1131,
+   "start_line": 1252,
+   "end_line": 1274,
    "type": "FUNCTION",
-   "content_hash": "a985e999e0085bce"
+   "content_hash": "1058d4e23312bb43"
   },
   "desktop_vnc.c|desktop_vnc.c::go": {
    "file_path": "desktop_vnc.c",
    "qualified_name": "desktop_vnc.c::go",
-   "start_line": 1132,
-   "end_line": 1165,
+   "start_line": 1275,
+   "end_line": 1308,
    "type": "FUNCTION",
-   "content_hash": "ce05da791e20d930"
+   "content_hash": "f57794caf96a867f"
+  },
+  "experiments/loader2.c|experiments/loader2.c::APC_TARGET_DLL": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::APC_TARGET_DLL",
+   "start_line": 37,
+   "end_line": 37,
+   "type": "FUNCTION",
+   "content_hash": "72c8031d37dbedf0"
+  },
+  "experiments/loader2.c|experiments/loader2.c::REMOTE_THREADLESS_PORT": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::REMOTE_THREADLESS_PORT",
+   "start_line": 38,
+   "end_line": 38,
+   "type": "FUNCTION",
+   "content_hash": "79ddcebbd2651b15"
+  },
+  "experiments/loader2.c|experiments/loader2.c::TRIGGER_FILE": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::TRIGGER_FILE",
+   "start_line": 39,
+   "end_line": 41,
+   "type": "FUNCTION",
+   "content_hash": "6fa1da027e00202b"
+  },
+  "experiments/loader2.c|experiments/loader2.c::MALICIOUS_CLSID": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::MALICIOUS_CLSID",
+   "start_line": 42,
+   "end_line": 42,
+   "type": "FUNCTION",
+   "content_hash": "2118bbb89187947d"
+  },
+  "experiments/loader2.c|experiments/loader2.c::MALICIOUS_INTERFACE_IID": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::MALICIOUS_INTERFACE_IID",
+   "start_line": 43,
+   "end_line": 43,
+   "type": "FUNCTION",
+   "content_hash": "d9eee0fa8155f3d5"
+  },
+  "experiments/loader2.c|experiments/loader2.c::REGISTRY_KEY_SOFTWARE_CLASSES": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::REGISTRY_KEY_SOFTWARE_CLASSES",
+   "start_line": 44,
+   "end_line": 44,
+   "type": "FUNCTION",
+   "content_hash": "c65b0fe7cf1e2b86"
+  },
+  "experiments/loader2.c|experiments/loader2.c::TRIGGER_CLASS": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::TRIGGER_CLASS",
+   "start_line": 45,
+   "end_line": 47,
+   "type": "FUNCTION",
+   "content_hash": "03af0e897867a43a"
+  },
+  "experiments/loader2.c|experiments/loader2.c::VEH_EXCEPTION_CODE": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::VEH_EXCEPTION_CODE",
+   "start_line": 48,
+   "end_line": 48,
+   "type": "FUNCTION",
+   "content_hash": "a97ac5839e6994aa"
+  },
+  "experiments/loader2.c|experiments/loader2.c::VEH_NONCONTINUABLE": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::VEH_NONCONTINUABLE",
+   "start_line": 49,
+   "end_line": 49,
+   "type": "FUNCTION",
+   "content_hash": "d6b7646de0e1ac96"
+  },
+  "experiments/loader2.c|experiments/loader2.c::VEH_SINGLE_STEP": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::VEH_SINGLE_STEP",
+   "start_line": 50,
+   "end_line": 104,
+   "type": "FUNCTION",
+   "content_hash": "1a4a80dcdc066afd"
+  },
+  "experiments/loader2.c|experiments/loader2.c::IsMemoryReadableSafe": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::IsMemoryReadableSafe",
+   "start_line": 105,
+   "end_line": 139,
+   "type": "FUNCTION",
+   "content_hash": "783fc1cc14661cd6"
+  },
+  "experiments/loader2.c|experiments/loader2.c::CorrectedAPCBasedInjection": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::CorrectedAPCBasedInjection",
+   "start_line": 140,
+   "end_line": 237,
+   "type": "FUNCTION",
+   "content_hash": "f19de18a6a3cb6a6"
+  },
+  "experiments/loader2.c|experiments/loader2.c::FunctionalCOMHijack": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::FunctionalCOMHijack",
+   "start_line": 238,
+   "end_line": 330,
+   "type": "FUNCTION",
+   "content_hash": "dab2ee411a211acd"
+  },
+  "experiments/loader2.c|experiments/loader2.c::EnhancedVectoredExceptionHandler": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::EnhancedVectoredExceptionHandler",
+   "start_line": 331,
+   "end_line": 390,
+   "type": "FUNCTION",
+   "content_hash": "95accc49741dba13"
+  },
+  "experiments/loader2.c|experiments/loader2.c::EnhancedAMSIBypass": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::EnhancedAMSIBypass",
+   "start_line": 391,
+   "end_line": 432,
+   "type": "FUNCTION",
+   "content_hash": "ab59c534140fa0b7"
+  },
+  "experiments/loader2.c|experiments/loader2.c::EnhancedMemoryFluctuationWithAdvancedVEH": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::EnhancedMemoryFluctuationWithAdvancedVEH",
+   "start_line": 433,
+   "end_line": 488,
+   "type": "FUNCTION",
+   "content_hash": "c1f1dd143feb78be"
+  },
+  "experiments/loader2.c|experiments/loader2.c::main": {
+   "file_path": "experiments/loader2.c",
+   "qualified_name": "experiments/loader2.c::main",
+   "start_line": 489,
+   "end_line": 655,
+   "type": "FUNCTION",
+   "content_hash": "124abd5cda310ff1"
   },
   "getsystem.c|getsystem.c::WIN32_LEAN_AND_MEAN": {
    "file_path": "getsystem.c",
    "qualified_name": "getsystem.c::WIN32_LEAN_AND_MEAN",
-   "start_line": 20,
-   "end_line": 24,
+   "start_line": 16,
+   "end_line": 20,
    "type": "FUNCTION",
-   "content_hash": "815ae5f6f606ab42"
+   "content_hash": "a7fc4a9b84bb2a72"
   },
   "getsystem.c|getsystem.c::__imp_LoadLibraryA": {
    "file_path": "getsystem.c",
    "qualified_name": "getsystem.c::__imp_LoadLibraryA",
-   "start_line": 25,
-   "end_line": 25,
+   "start_line": 21,
+   "end_line": 21,
    "type": "FUNCTION",
-   "content_hash": "f366e36c6386c126"
+   "content_hash": "cbcc70d4b0548015"
   },
   "getsystem.c|getsystem.c::__imp_GetProcAddress": {
    "file_path": "getsystem.c",
    "qualified_name": "getsystem.c::__imp_GetProcAddress",
-   "start_line": 26,
-   "end_line": 26,
+   "start_line": 22,
+   "end_line": 22,
    "type": "FUNCTION",
-   "content_hash": "b736470fe6e89a74"
+   "content_hash": "f8648112c15f3232"
   },
   "getsystem.c|getsystem.c::__imp_CloseHandle": {
    "file_path": "getsystem.c",
    "qualified_name": "getsystem.c::__imp_CloseHandle",
-   "start_line": 27,
-   "end_line": 28,
+   "start_line": 23,
+   "end_line": 24,
    "type": "FUNCTION",
-   "content_hash": "90d64967d34d05b2"
+   "content_hash": "cebf84d8cf854cd3"
   },
   "getsystem.c|getsystem.c::TH32CS_SNAPPROCESS": {
    "file_path": "getsystem.c",
    "qualified_name": "getsystem.c::TH32CS_SNAPPROCESS",
-   "start_line": 29,
-   "end_line": 29,
+   "start_line": 25,
+   "end_line": 25,
    "type": "FUNCTION",
-   "content_hash": "8607fbde51bc893d"
+   "content_hash": "0aad6d62e9f0bed9"
   },
   "getsystem.c|getsystem.c::dwSize": {
    "file_path": "getsystem.c",
    "qualified_name": "getsystem.c::dwSize",
-   "start_line": 30,
-   "end_line": 30,
+   "start_line": 26,
+   "end_line": 26,
    "type": "FUNCTION",
-   "content_hash": "5d334f7f89e0c89a"
+   "content_hash": "d529c12a8306a972"
   },
   "getsystem.c|getsystem.c::tagPROCESSENTRY32": {
    "file_path": "getsystem.c",
    "qualified_name": "getsystem.c::tagPROCESSENTRY32",
-   "start_line": 31,
-   "end_line": 43,
+   "start_line": 27,
+   "end_line": 39,
    "type": "CLASS",
-   "content_hash": "7d60645497806048"
+   "content_hash": "bf1aa828912e00a4"
   },
   "getsystem.c|getsystem.c::my_stricmp": {
    "file_path": "getsystem.c",
    "qualified_name": "getsystem.c::my_stricmp",
-   "start_line": 44,
-   "end_line": 56,
+   "start_line": 40,
+   "end_line": 52,
    "type": "FUNCTION",
-   "content_hash": "b5cc85d5a868fdf0"
+   "content_hash": "97859f2cf69c8ca0"
+  },
+  "getsystem.c|getsystem.c::enable_debug_privilege": {
+   "file_path": "getsystem.c",
+   "qualified_name": "getsystem.c::enable_debug_privilege",
+   "start_line": 53,
+   "end_line": 87,
+   "type": "FUNCTION",
+   "content_hash": "4850d15128efc822"
   },
   "getsystem.c|getsystem.c::go": {
    "file_path": "getsystem.c",
    "qualified_name": "getsystem.c::go",
-   "start_line": 57,
-   "end_line": 284,
+   "start_line": 88,
+   "end_line": 336,
    "type": "FUNCTION",
-   "content_hash": "c8d7178a511c2792"
+   "content_hash": "066054190271d2d8"
+  },
+  "iat_resolve.c|iat_resolve.c::WIN32_LEAN_AND_MEAN": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::WIN32_LEAN_AND_MEAN",
+   "start_line": 12,
+   "end_line": 15,
+   "type": "FUNCTION",
+   "content_hash": "26b564b202e900e9"
+  },
+  "iat_resolve.c|iat_resolve.c::__imp_GetModuleHandleA": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::__imp_GetModuleHandleA",
+   "start_line": 16,
+   "end_line": 16,
+   "type": "FUNCTION",
+   "content_hash": "435b20a5824c7698"
+  },
+  "iat_resolve.c|iat_resolve.c::__imp_VirtualQuery": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::__imp_VirtualQuery",
+   "start_line": 17,
+   "end_line": 18,
+   "type": "FUNCTION",
+   "content_hash": "ced5be88b85e60fd"
+  },
+  "iat_resolve.c|iat_resolve.c::DOS_ELFANEW": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DOS_ELFANEW",
+   "start_line": 19,
+   "end_line": 19,
+   "type": "FUNCTION",
+   "content_hash": "c6a0e315c778144b"
+  },
+  "iat_resolve.c|iat_resolve.c::NT_OPT_MAGIC": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::NT_OPT_MAGIC",
+   "start_line": 20,
+   "end_line": 20,
+   "type": "FUNCTION",
+   "content_hash": "6e72dc8538611685"
+  },
+  "iat_resolve.c|iat_resolve.c::NT_SIZE_OF_IMAGE": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::NT_SIZE_OF_IMAGE",
+   "start_line": 21,
+   "end_line": 21,
+   "type": "FUNCTION",
+   "content_hash": "689b25becdc935f2"
+  },
+  "iat_resolve.c|iat_resolve.c::NT_EXPORT_DD": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::NT_EXPORT_DD",
+   "start_line": 22,
+   "end_line": 22,
+   "type": "FUNCTION",
+   "content_hash": "5a44fc5da0a1ea01"
+  },
+  "iat_resolve.c|iat_resolve.c::NT_IMPORT_DD": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::NT_IMPORT_DD",
+   "start_line": 23,
+   "end_line": 23,
+   "type": "FUNCTION",
+   "content_hash": "6c12771a34f13ff4"
+  },
+  "iat_resolve.c|iat_resolve.c::IID_NAME": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IID_NAME",
+   "start_line": 24,
+   "end_line": 24,
+   "type": "FUNCTION",
+   "content_hash": "9d98d8c80c212b4e"
+  },
+  "iat_resolve.c|iat_resolve.c::IID_FIRSTTHUNK": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IID_FIRSTTHUNK",
+   "start_line": 25,
+   "end_line": 25,
+   "type": "FUNCTION",
+   "content_hash": "4382f48e0f534ef1"
+  },
+  "iat_resolve.c|iat_resolve.c::IID_SIZE": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IID_SIZE",
+   "start_line": 26,
+   "end_line": 26,
+   "type": "FUNCTION",
+   "content_hash": "b4324184bef8d0d4"
+  },
+  "iat_resolve.c|iat_resolve.c::IED_NAME": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IED_NAME",
+   "start_line": 27,
+   "end_line": 27,
+   "type": "FUNCTION",
+   "content_hash": "73b86f40ed802130"
+  },
+  "iat_resolve.c|iat_resolve.c::IED_BASE": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IED_BASE",
+   "start_line": 28,
+   "end_line": 28,
+   "type": "FUNCTION",
+   "content_hash": "23f74e933f216b2f"
+  },
+  "iat_resolve.c|iat_resolve.c::IED_NUMFUNCS": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IED_NUMFUNCS",
+   "start_line": 29,
+   "end_line": 29,
+   "type": "FUNCTION",
+   "content_hash": "d11b828f70c518d3"
+  },
+  "iat_resolve.c|iat_resolve.c::IED_NUMNAMES": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IED_NUMNAMES",
+   "start_line": 30,
+   "end_line": 30,
+   "type": "FUNCTION",
+   "content_hash": "bde2de7a90bf963f"
+  },
+  "iat_resolve.c|iat_resolve.c::IED_ADDROFFUNCS": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IED_ADDROFFUNCS",
+   "start_line": 31,
+   "end_line": 31,
+   "type": "FUNCTION",
+   "content_hash": "82530a16733f45fb"
+  },
+  "iat_resolve.c|iat_resolve.c::IED_ADDRNAMES": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IED_ADDRNAMES",
+   "start_line": 32,
+   "end_line": 32,
+   "type": "FUNCTION",
+   "content_hash": "eeddcb44a1e7bc4c"
+  },
+  "iat_resolve.c|iat_resolve.c::IED_ADDRORDINALS": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::IED_ADDRORDINALS",
+   "start_line": 33,
+   "end_line": 34,
+   "type": "FUNCTION",
+   "content_hash": "4e50c2b6277f8d94"
+  },
+  "iat_resolve.c|iat_resolve.c::PE_SIGNATURE": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::PE_SIGNATURE",
+   "start_line": 35,
+   "end_line": 35,
+   "type": "FUNCTION",
+   "content_hash": "be9db4069b4e3722"
+  },
+  "iat_resolve.c|iat_resolve.c::PE32PLUS_MAGIC": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::PE32PLUS_MAGIC",
+   "start_line": 36,
+   "end_line": 37,
+   "type": "FUNCTION",
+   "content_hash": "14697a0c64638ff3"
+  },
+  "iat_resolve.c|iat_resolve.c::MAX_THUNKS": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::MAX_THUNKS",
+   "start_line": 38,
+   "end_line": 38,
+   "type": "FUNCTION",
+   "content_hash": "398d4c617a95179e"
+  },
+  "iat_resolve.c|iat_resolve.c::MAX_DESCRIPTORS": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::MAX_DESCRIPTORS",
+   "start_line": 39,
+   "end_line": 39,
+   "type": "FUNCTION",
+   "content_hash": "370a1882e95e4a38"
+  },
+  "iat_resolve.c|iat_resolve.c::MAX_FORWARD_DEPTH": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::MAX_FORWARD_DEPTH",
+   "start_line": 40,
+   "end_line": 40,
+   "type": "FUNCTION",
+   "content_hash": "60da4d13b2db002f"
+  },
+  "iat_resolve.c|iat_resolve.c::MAX_TOKENS": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::MAX_TOKENS",
+   "start_line": 41,
+   "end_line": 41,
+   "type": "FUNCTION",
+   "content_hash": "b16156196eff879d"
+  },
+  "iat_resolve.c|iat_resolve.c::MAX_TOKEN_LEN": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::MAX_TOKEN_LEN",
+   "start_line": 42,
+   "end_line": 42,
+   "type": "FUNCTION",
+   "content_hash": "47c81416c5c33286"
+  },
+  "iat_resolve.c|iat_resolve.c::MAX_ARGS": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::MAX_ARGS",
+   "start_line": 43,
+   "end_line": 43,
+   "type": "FUNCTION",
+   "content_hash": "92dcf4078068f172"
+  },
+  "iat_resolve.c|iat_resolve.c::MAX_MODULE_LEN": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::MAX_MODULE_LEN",
+   "start_line": 44,
+   "end_line": 44,
+   "type": "FUNCTION",
+   "content_hash": "5d7675fe549ee911"
+  },
+  "iat_resolve.c|iat_resolve.c::MAX_FWD_STRING": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::MAX_FWD_STRING",
+   "start_line": 45,
+   "end_line": 46,
+   "type": "FUNCTION",
+   "content_hash": "0c6ab79d2e217d29"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_NO_HOST": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_NO_HOST",
+   "start_line": 47,
+   "end_line": 47,
+   "type": "FUNCTION",
+   "content_hash": "a8135629f903caf9"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_NO_IMPORT_DIR": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_NO_IMPORT_DIR",
+   "start_line": 48,
+   "end_line": 48,
+   "type": "FUNCTION",
+   "content_hash": "c31c2c1f90fa2525"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_NO_KERNEL32_DESC": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_NO_KERNEL32_DESC",
+   "start_line": 49,
+   "end_line": 49,
+   "type": "FUNCTION",
+   "content_hash": "23a0924eaa68da9a"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_NO_IAT": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_NO_IAT",
+   "start_line": 50,
+   "end_line": 50,
+   "type": "FUNCTION",
+   "content_hash": "72c14a8e0d311889"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_IAT_EXHAUSTED": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_IAT_EXHAUSTED",
+   "start_line": 51,
+   "end_line": 51,
+   "type": "FUNCTION",
+   "content_hash": "f34d17c79f6b207a"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_EXPORT_NOT_FOUND": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_EXPORT_NOT_FOUND",
+   "start_line": 52,
+   "end_line": 52,
+   "type": "FUNCTION",
+   "content_hash": "4de4f4f39a5aa809"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_NO_EXPORT_DIR": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_NO_EXPORT_DIR",
+   "start_line": 53,
+   "end_line": 53,
+   "type": "FUNCTION",
+   "content_hash": "f96b26e5391124f7"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_NO_NAMES": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_NO_NAMES",
+   "start_line": 54,
+   "end_line": 54,
+   "type": "FUNCTION",
+   "content_hash": "3400942d72b8a2a0"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_FORWARD_MODULE": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_FORWARD_MODULE",
+   "start_line": 55,
+   "end_line": 55,
+   "type": "FUNCTION",
+   "content_hash": "d1c894ea6e2fc703"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_FORWARD_BAD": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_FORWARD_BAD",
+   "start_line": 56,
+   "end_line": 56,
+   "type": "FUNCTION",
+   "content_hash": "736c9416ac7ba8c1"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_FORWARD_DEPTH": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_FORWARD_DEPTH",
+   "start_line": 57,
+   "end_line": 57,
+   "type": "FUNCTION",
+   "content_hash": "8152a2fc3baaa701"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_BAD_MODULE": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_BAD_MODULE",
+   "start_line": 58,
+   "end_line": 58,
+   "type": "FUNCTION",
+   "content_hash": "ebf7fe0944c50ba2"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_NO_VQUERY": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_NO_VQUERY",
+   "start_line": 59,
+   "end_line": 59,
+   "type": "FUNCTION",
+   "content_hash": "be4e67e3177b2c19"
+  },
+  "iat_resolve.c|iat_resolve.c::DIAG_FORWARD_CYCLE": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::DIAG_FORWARD_CYCLE",
+   "start_line": 60,
+   "end_line": 61,
+   "type": "FUNCTION",
+   "content_hash": "af6c0eaa08151681"
+  },
+  "iat_resolve.c|iat_resolve.c::long": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::long",
+   "start_line": 62,
+   "end_line": 66,
+   "type": "FUNCTION",
+   "content_hash": "7ac4acbdca392ac8"
+  },
+  "iat_resolve.c|iat_resolve.c::exports_t": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::exports_t",
+   "start_line": 67,
+   "end_line": 80,
+   "type": "CLASS",
+   "content_hash": "ce8d42c309a886bb"
+  },
+  "iat_resolve.c|iat_resolve.c::resolve_state_t": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::resolve_state_t",
+   "start_line": 81,
+   "end_line": 86,
+   "type": "CLASS",
+   "content_hash": "e11afaa1004b3e68"
+  },
+  "iat_resolve.c|iat_resolve.c::HMODULE": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::HMODULE",
+   "start_line": 87,
+   "end_line": 89,
+   "type": "FUNCTION",
+   "content_hash": "ca39e5c80e935166"
+  },
+  "iat_resolve.c|iat_resolve.c::fold_eq": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::fold_eq",
+   "start_line": 90,
+   "end_line": 101,
+   "type": "FUNCTION",
+   "content_hash": "2785530f06525500"
+  },
+  "iat_resolve.c|iat_resolve.c::all_digits": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::all_digits",
+   "start_line": 102,
+   "end_line": 113,
+   "type": "FUNCTION",
+   "content_hash": "b1e84544b5aecece"
+  },
+  "iat_resolve.c|iat_resolve.c::parse_u64": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::parse_u64",
+   "start_line": 114,
+   "end_line": 123,
+   "type": "FUNCTION",
+   "content_hash": "445acf013036b278"
+  },
+  "iat_resolve.c|iat_resolve.c::parse_hex": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::parse_hex",
+   "start_line": 124,
+   "end_line": 144,
+   "type": "FUNCTION",
+   "content_hash": "3b9112a9957feac2"
+  },
+  "iat_resolve.c|iat_resolve.c::diag_name": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::diag_name",
+   "start_line": 145,
+   "end_line": 165,
+   "type": "FUNCTION",
+   "content_hash": "41579449ed0d574c"
+  },
+  "iat_resolve.c|iat_resolve.c::starts_with_ci": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::starts_with_ci",
+   "start_line": 166,
+   "end_line": 180,
+   "type": "FUNCTION",
+   "content_hash": "4158482165a7a164"
+  },
+  "iat_resolve.c|iat_resolve.c::validated_nt": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::validated_nt",
+   "start_line": 181,
+   "end_line": 197,
+   "type": "FUNCTION",
+   "content_hash": "3e39ea8e550d304f"
+  },
+  "iat_resolve.c|iat_resolve.c::load_exports": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::load_exports",
+   "start_line": 198,
+   "end_line": 235,
+   "type": "FUNCTION",
+   "content_hash": "641181e77e299409"
+  },
+  "iat_resolve.c|iat_resolve.c::lookup_name_rva": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::lookup_name_rva",
+   "start_line": 236,
+   "end_line": 249,
+   "type": "FUNCTION",
+   "content_hash": "5595be2f1fe09a29"
+  },
+  "iat_resolve.c|iat_resolve.c::lookup_ordinal_rva": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::lookup_ordinal_rva",
+   "start_line": 250,
+   "end_line": 259,
+   "type": "FUNCTION",
+   "content_hash": "f1538c9a17e061ec"
+  },
+  "iat_resolve.c|iat_resolve.c::is_forwarder": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::is_forwarder",
+   "start_line": 260,
+   "end_line": 265,
+   "type": "FUNCTION",
+   "content_hash": "b19a946df1cfaa84"
+  },
+  "iat_resolve.c|iat_resolve.c::split_forwarder": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::split_forwarder",
+   "start_line": 266,
+   "end_line": 293,
+   "type": "FUNCTION",
+   "content_hash": "19dfc442adedcc57"
+  },
+  "iat_resolve.c|iat_resolve.c::resolve_api_set": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::resolve_api_set",
+   "start_line": 294,
+   "end_line": 336,
+   "type": "FUNCTION",
+   "content_hash": "8324bd0922e81711"
+  },
+  "iat_resolve.c|iat_resolve.c::resolve_rva": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::resolve_rva",
+   "start_line": 337,
+   "end_line": 418,
+   "type": "FUNCTION",
+   "content_hash": "41e0e7bd4faa4dba"
+  },
+  "iat_resolve.c|iat_resolve.c::resolve_export": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::resolve_export",
+   "start_line": 419,
+   "end_line": 434,
+   "type": "FUNCTION",
+   "content_hash": "93dac44d05dfad51"
+  },
+  "iat_resolve.c|iat_resolve.c::module_export_name": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::module_export_name",
+   "start_line": 435,
+   "end_line": 456,
+   "type": "FUNCTION",
+   "content_hash": "c22acd0a7fff1606"
+  },
+  "iat_resolve.c|iat_resolve.c::copy_label": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::copy_label",
+   "start_line": 457,
+   "end_line": 468,
+   "type": "FUNCTION",
+   "content_hash": "7c72e1ef9054d654"
+  },
+  "iat_resolve.c|iat_resolve.c::find_kernel32_base": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::find_kernel32_base",
+   "start_line": 469,
+   "end_line": 559,
+   "type": "FUNCTION",
+   "content_hash": "3179f175b19f4bfb"
+  },
+  "iat_resolve.c|iat_resolve.c::print_diag": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::print_diag",
+   "start_line": 560,
+   "end_line": 582,
+   "type": "FUNCTION",
+   "content_hash": "e2615b97673fd95b"
+  },
+  "iat_resolve.c|iat_resolve.c::parse_tokens": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::parse_tokens",
+   "start_line": 583,
+   "end_line": 612,
+   "type": "FUNCTION",
+   "content_hash": "4971d61fa2b3ecaa"
+  },
+  "iat_resolve.c|iat_resolve.c::go": {
+   "file_path": "iat_resolve.c",
+   "qualified_name": "iat_resolve.c::go",
+   "start_line": 613,
+   "end_line": 679,
+   "type": "FUNCTION",
+   "content_hash": "358a697b623b651c"
   },
   "loader.c|loader.c::WIN32_LEAN_AND_MEAN": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::WIN32_LEAN_AND_MEAN",
-   "start_line": 20,
-   "end_line": 28,
+   "start_line": 12,
+   "end_line": 20,
    "type": "FUNCTION",
-   "content_hash": "1823284b056fd4ba"
+   "content_hash": "c136950dc49f05fa"
   },
   "loader.c|loader.c::__imp_LoadLibraryA": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::__imp_LoadLibraryA",
-   "start_line": 29,
-   "end_line": 29,
+   "start_line": 21,
+   "end_line": 21,
    "type": "FUNCTION",
-   "content_hash": "c661b107082cff3c"
+   "content_hash": "aa0234b115fc6a6e"
   },
   "loader.c|loader.c::__imp_GetProcAddress": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::__imp_GetProcAddress",
-   "start_line": 30,
-   "end_line": 34,
+   "start_line": 22,
+   "end_line": 26,
    "type": "FUNCTION",
-   "content_hash": "0b7f444c60595b72"
+   "content_hash": "1ca14739daaa0293"
   },
   "loader.c|loader.c::DATA": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::DATA",
-   "start_line": 35,
-   "end_line": 38,
+   "start_line": 27,
+   "end_line": 30,
    "type": "CLASS",
-   "content_hash": "3838f511156b52bb"
+   "content_hash": "69b597ba2fa5025b"
   },
   "loader.c|loader.c::12": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::12",
-   "start_line": 39,
-   "end_line": 39,
+   "start_line": 31,
+   "end_line": 31,
    "type": "FUNCTION",
-   "content_hash": "26a8b59b57b98d2a"
+   "content_hash": "90f7f8f0e7ba1953"
   },
   "loader.c|loader.c::_BASE_RELOCATION_ENTRY": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::_BASE_RELOCATION_ENTRY",
-   "start_line": 40,
-   "end_line": 43,
+   "start_line": 32,
+   "end_line": 35,
    "type": "CLASS",
-   "content_hash": "fa07ff0189fa3ec3"
+   "content_hash": "8415e7bcc0f00dd3"
   },
   "loader.c|loader.c::NTSTATUS": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::NTSTATUS",
-   "start_line": 44,
-   "end_line": 46,
+   "start_line": 36,
+   "end_line": 38,
    "type": "FUNCTION",
-   "content_hash": "fac6a86d4b8ce32a"
+   "content_hash": "b832588daaed76de"
   },
   "loader.c|loader.c::NT_SUCCESS": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::NT_SUCCESS",
-   "start_line": 47,
-   "end_line": 49,
+   "start_line": 39,
+   "end_line": 41,
    "type": "FUNCTION",
-   "content_hash": "bad04ce14ffdb759"
+   "content_hash": "3c537b07ba233fce"
   },
   "loader.c|loader.c::NtCurrentProcess": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::NtCurrentProcess",
-   "start_line": 50,
-   "end_line": 50,
+   "start_line": 42,
+   "end_line": 42,
    "type": "FUNCTION",
-   "content_hash": "04bb673adb7195fa"
+   "content_hash": "70b225556783e2c7"
   },
   "loader.c|loader.c::lpBaseOfDll": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::lpBaseOfDll",
-   "start_line": 51,
-   "end_line": 51,
+   "start_line": 43,
+   "end_line": 43,
    "type": "FUNCTION",
-   "content_hash": "939cda64bf7e2471"
+   "content_hash": "b02a38da6a306c63"
   },
   "loader.c|loader.c::_MODULEINFO": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::_MODULEINFO",
-   "start_line": 52,
-   "end_line": 56,
+   "start_line": 44,
+   "end_line": 48,
    "type": "CLASS",
-   "content_hash": "e2f26c48ef4aaa1f"
+   "content_hash": "84bd74e4efa04b61"
   },
   "loader.c|loader.c::HCRYPTPROV": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::HCRYPTPROV",
-   "start_line": 57,
-   "end_line": 58,
+   "start_line": 49,
+   "end_line": 50,
    "type": "FUNCTION",
-   "content_hash": "3a01dd10c3f56cd4"
+   "content_hash": "d688890ad4084468"
   },
   "loader.c|loader.c::HCRYPTHASH": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::HCRYPTHASH",
-   "start_line": 59,
-   "end_line": 59,
+   "start_line": 51,
+   "end_line": 51,
    "type": "FUNCTION",
-   "content_hash": "02d23319a0650027"
+   "content_hash": "d7e695a188d2ab12"
   },
   "loader.c|loader.c::HCRYPTKEY": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::HCRYPTKEY",
-   "start_line": 60,
-   "end_line": 60,
+   "start_line": 52,
+   "end_line": 52,
    "type": "FUNCTION",
-   "content_hash": "4763dec30b96f8a0"
+   "content_hash": "a9580d1ed86d70e1"
   },
   "loader.c|loader.c::HINTERNET": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::HINTERNET",
-   "start_line": 61,
-   "end_line": 61,
+   "start_line": 53,
+   "end_line": 53,
    "type": "FUNCTION",
-   "content_hash": "9430fae854b8ff28"
+   "content_hash": "f3a1694bb0bc2e0f"
   },
   "loader.c|loader.c::ALG_ID": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::ALG_ID",
-   "start_line": 62,
-   "end_line": 62,
+   "start_line": 54,
+   "end_line": 54,
    "type": "FUNCTION",
-   "content_hash": "e205319aa8d37d3e"
+   "content_hash": "5716afa177e1a68a"
   },
   "loader.c|loader.c::INTERNET_PORT": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::INTERNET_PORT",
-   "start_line": 63,
-   "end_line": 64,
+   "start_line": 55,
+   "end_line": 56,
    "type": "FUNCTION",
-   "content_hash": "75f8f16503ef77a3"
+   "content_hash": "55dd3ce4ddfa2673"
   },
   "loader.c|loader.c::PROV_RSA_AES": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::PROV_RSA_AES",
-   "start_line": 65,
-   "end_line": 65,
+   "start_line": 57,
+   "end_line": 57,
    "type": "FUNCTION",
-   "content_hash": "693c68fbfc8fc68c"
+   "content_hash": "208426d18ef869a0"
   },
   "loader.c|loader.c::CRYPT_VERIFYCONTEXT": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::CRYPT_VERIFYCONTEXT",
-   "start_line": 66,
-   "end_line": 66,
+   "start_line": 58,
+   "end_line": 58,
    "type": "FUNCTION",
-   "content_hash": "1abf1ec8572f8d8f"
+   "content_hash": "7201d2ebec2902aa"
   },
   "loader.c|loader.c::CALG_SHA_256": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::CALG_SHA_256",
-   "start_line": 67,
-   "end_line": 67,
+   "start_line": 59,
+   "end_line": 59,
    "type": "FUNCTION",
-   "content_hash": "029c9c27f889e780"
+   "content_hash": "25f207680bc59950"
   },
   "loader.c|loader.c::CALG_AES_256": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::CALG_AES_256",
-   "start_line": 68,
-   "end_line": 69,
+   "start_line": 60,
+   "end_line": 61,
    "type": "FUNCTION",
-   "content_hash": "e26b49e11a35fc48"
+   "content_hash": "45868d5a27ae6e08"
   },
   "loader.c|loader.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY",
-   "start_line": 70,
-   "end_line": 70,
+   "start_line": 62,
+   "end_line": 62,
    "type": "FUNCTION",
-   "content_hash": "b3fe39239fb644ba"
+   "content_hash": "32abc719fbbafa7d"
   },
   "loader.c|loader.c::WINHTTP_NO_PROXY_NAME": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::WINHTTP_NO_PROXY_NAME",
-   "start_line": 71,
-   "end_line": 71,
+   "start_line": 63,
+   "end_line": 63,
    "type": "FUNCTION",
-   "content_hash": "d920514cd42527d4"
+   "content_hash": "267ebcd81de29737"
   },
   "loader.c|loader.c::WINHTTP_NO_PROXY_BYPASS": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::WINHTTP_NO_PROXY_BYPASS",
-   "start_line": 72,
-   "end_line": 72,
+   "start_line": 64,
+   "end_line": 64,
    "type": "FUNCTION",
-   "content_hash": "e63924831c6ea50c"
+   "content_hash": "b4ebe016ec846880"
   },
   "loader.c|loader.c::WINHTTP_NO_REFERER": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::WINHTTP_NO_REFERER",
-   "start_line": 73,
-   "end_line": 73,
+   "start_line": 65,
+   "end_line": 65,
    "type": "FUNCTION",
-   "content_hash": "43580b1afe4c92b0"
+   "content_hash": "ea654119a53d74ce"
   },
   "loader.c|loader.c::WINHTTP_DEFAULT_ACCEPT_TYPES": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::WINHTTP_DEFAULT_ACCEPT_TYPES",
-   "start_line": 74,
-   "end_line": 74,
+   "start_line": 66,
+   "end_line": 66,
    "type": "FUNCTION",
-   "content_hash": "6ddf355d86c19f08"
+   "content_hash": "6d084d45160b63b5"
   },
   "loader.c|loader.c::WINHTTP_NO_ADDITIONAL_HEADERS": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::WINHTTP_NO_ADDITIONAL_HEADERS",
-   "start_line": 75,
-   "end_line": 75,
+   "start_line": 67,
+   "end_line": 67,
    "type": "FUNCTION",
-   "content_hash": "7d7b3a699a58aa5b"
+   "content_hash": "7a7eaf122d84c451"
   },
   "loader.c|loader.c::WINHTTP_NO_REQUEST_DATA": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::WINHTTP_NO_REQUEST_DATA",
-   "start_line": 76,
-   "end_line": 91,
+   "start_line": 68,
+   "end_line": 98,
    "type": "FUNCTION",
-   "content_hash": "f9e93697b249c1ed"
+   "content_hash": "3b600220cb6f64bf"
   },
   "loader.c|loader.c::my_stricmp": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::my_stricmp",
-   "start_line": 383,
-   "end_line": 403,
+   "start_line": 524,
+   "end_line": 544,
    "type": "FUNCTION",
-   "content_hash": "4313b911ee6b1e8e"
+   "content_hash": "ebd01c593b948fa2"
   },
   "loader.c|loader.c::my_memcpy": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::my_memcpy",
-   "start_line": 105,
-   "end_line": 112,
+   "start_line": 112,
+   "end_line": 119,
    "type": "FUNCTION",
-   "content_hash": "adbbdeb71a90e242"
+   "content_hash": "d629e9890a8af450"
+  },
+  "loader.c|loader.c::emit_mov_rax_imm64": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::emit_mov_rax_imm64",
+   "start_line": 120,
+   "end_line": 124,
+   "type": "FUNCTION",
+   "content_hash": "885d0c875ed72734"
+  },
+  "loader.c|loader.c::emit_ret": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::emit_ret",
+   "start_line": 125,
+   "end_line": 125,
+   "type": "FUNCTION",
+   "content_hash": "f54cf5f5523c1246"
+  },
+  "loader.c|loader.c::emit_mov_rcx_imm64": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::emit_mov_rcx_imm64",
+   "start_line": 126,
+   "end_line": 130,
+   "type": "FUNCTION",
+   "content_hash": "27c3ef8787f5ea9a"
+  },
+  "loader.c|loader.c::emit_mov_rdx_imm64": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::emit_mov_rdx_imm64",
+   "start_line": 131,
+   "end_line": 135,
+   "type": "FUNCTION",
+   "content_hash": "d1f492f35b4faf0a"
+  },
+  "loader.c|loader.c::emit_mov_r8_imm64": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::emit_mov_r8_imm64",
+   "start_line": 136,
+   "end_line": 140,
+   "type": "FUNCTION",
+   "content_hash": "c1407a9abd9cb747"
+  },
+  "loader.c|loader.c::emit_mov_dword_rcx_imm32": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::emit_mov_dword_rcx_imm32",
+   "start_line": 141,
+   "end_line": 145,
+   "type": "FUNCTION",
+   "content_hash": "a288c063e4d7fc07"
+  },
+  "loader.c|loader.c::emit_mov_ptr_rdx_rax": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::emit_mov_ptr_rdx_rax",
+   "start_line": 146,
+   "end_line": 149,
+   "type": "FUNCTION",
+   "content_hash": "e151e0d80056a3a8"
+  },
+  "loader.c|loader.c::emit_xor_eax_eax": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::emit_xor_eax_eax",
+   "start_line": 150,
+   "end_line": 153,
+   "type": "FUNCTION",
+   "content_hash": "2c3058d9fe25e8c4"
+  },
+  "loader.c|loader.c::emit_call_rax": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::emit_call_rax",
+   "start_line": 154,
+   "end_line": 158,
+   "type": "FUNCTION",
+   "content_hash": "22d13d766797a46c"
+  },
+  "loader.c|loader.c::persist_page": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::persist_page",
+   "start_line": 159,
+   "end_line": 166,
+   "type": "FUNCTION",
+   "content_hash": "f2777b3d230f734b"
+  },
+  "loader.c|loader.c::build_persistent_hooks": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::build_persistent_hooks",
+   "start_line": 167,
+   "end_line": 235,
+   "type": "FUNCTION",
+   "content_hash": "33ea69c0608479d8"
+  },
+  "loader.c|loader.c::build_thread_trampoline": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::build_thread_trampoline",
+   "start_line": 236,
+   "end_line": 253,
+   "type": "FUNCTION",
+   "content_hash": "ef816f6fc74410aa"
   },
   "loader.c|loader.c::my_strcpy": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::my_strcpy",
-   "start_line": 113,
-   "end_line": 117,
+   "start_line": 254,
+   "end_line": 258,
    "type": "FUNCTION",
-   "content_hash": "43083642930edb2c"
+   "content_hash": "c032a327bca968ab"
   },
   "loader.c|loader.c::my_atoi": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::my_atoi",
-   "start_line": 118,
-   "end_line": 126,
+   "start_line": 259,
+   "end_line": 267,
    "type": "FUNCTION",
-   "content_hash": "55018ff224f580a3"
+   "content_hash": "cb6af41711a00722"
   },
   "loader.c|loader.c::ParseArgs": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::ParseArgs",
-   "start_line": 127,
-   "end_line": 170,
+   "start_line": 268,
+   "end_line": 311,
    "type": "FUNCTION",
-   "content_hash": "c9359446d84a9cfc"
+   "content_hash": "abad50faad8b0a87"
   },
   "loader.c|loader.c::hookGetCommandLineW": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::hookGetCommandLineW",
-   "start_line": 171,
-   "end_line": 171,
+   "start_line": 312,
+   "end_line": 312,
    "type": "FUNCTION",
-   "content_hash": "6abea4f700fe6e64"
+   "content_hash": "a7240911ca9a5b48"
   },
   "loader.c|loader.c::hookGetCommandLineA": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::hookGetCommandLineA",
-   "start_line": 172,
-   "end_line": 172,
+   "start_line": 313,
+   "end_line": 313,
    "type": "FUNCTION",
-   "content_hash": "012b1a093b8e8e92"
+   "content_hash": "092385ea44ec7de4"
   },
   "loader.c|loader.c::hook__p___argv": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::hook__p___argv",
-   "start_line": 173,
-   "end_line": 173,
+   "start_line": 314,
+   "end_line": 314,
    "type": "FUNCTION",
-   "content_hash": "50f93cf4a5a7eab0"
+   "content_hash": "b7ebac3abd6537b0"
   },
   "loader.c|loader.c::hook__p___wargv": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::hook__p___wargv",
-   "start_line": 174,
-   "end_line": 174,
+   "start_line": 315,
+   "end_line": 315,
    "type": "FUNCTION",
-   "content_hash": "615d7ff6b219db7f"
+   "content_hash": "e10d4e52b65ee2cf"
   },
   "loader.c|loader.c::hook__p___argc": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::hook__p___argc",
-   "start_line": 175,
-   "end_line": 176,
+   "start_line": 316,
+   "end_line": 317,
    "type": "FUNCTION",
-   "content_hash": "8e0f217a738ede1d"
+   "content_hash": "5c3d1505694a3eea"
   },
   "loader.c|loader.c::hook__wgetmainargs": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::hook__wgetmainargs",
-   "start_line": 177,
-   "end_line": 182,
+   "start_line": 318,
+   "end_line": 323,
    "type": "FUNCTION",
-   "content_hash": "487c4aba26aca06c"
+   "content_hash": "33660dc7ce487a0d"
   },
   "loader.c|loader.c::hook__getmainargs": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::hook__getmainargs",
-   "start_line": 183,
-   "end_line": 188,
+   "start_line": 324,
+   "end_line": 329,
    "type": "FUNCTION",
-   "content_hash": "db3121738fad654d"
+   "content_hash": "3cad9af20ed50f18"
   },
   "loader.c|loader.c::hookexit": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::hookexit",
-   "start_line": 189,
-   "end_line": 199,
+   "start_line": 330,
+   "end_line": 340,
    "type": "FUNCTION",
-   "content_hash": "a8962a430b3ea432"
+   "content_hash": "74c4aa8a9eaeb6fa"
   },
   "loader.c|loader.c::hookExitProcess": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::hookExitProcess",
-   "start_line": 200,
-   "end_line": 206,
+   "start_line": 341,
+   "end_line": 347,
    "type": "FUNCTION",
-   "content_hash": "9ce5af3a8ea2cfae"
+   "content_hash": "b2a9471f0d60d177"
   },
   "loader.c|loader.c::masqueradeCmdline": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::masqueradeCmdline",
-   "start_line": 207,
-   "end_line": 303,
+   "start_line": 348,
+   "end_line": 444,
    "type": "FUNCTION",
-   "content_hash": "8699535c9e88a2fc"
+   "content_hash": "ce2aaf54c8dfd588"
   },
   "loader.c|loader.c::GetNTHeaders": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::GetNTHeaders",
-   "start_line": 304,
-   "end_line": 315,
+   "start_line": 445,
+   "end_line": 456,
    "type": "FUNCTION",
-   "content_hash": "e16d57102d762c67"
+   "content_hash": "ed428cd47f925432"
   },
   "loader.c|loader.c::GetPEDirectory": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::GetPEDirectory",
-   "start_line": 316,
-   "end_line": 325,
+   "start_line": 457,
+   "end_line": 466,
    "type": "FUNCTION",
-   "content_hash": "e3700cc48bfc00ba"
+   "content_hash": "4654ab0789ca8716"
   },
   "loader.c|loader.c::RepairIAT": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::RepairIAT",
-   "start_line": 326,
-   "end_line": 382,
+   "start_line": 467,
+   "end_line": 523,
    "type": "FUNCTION",
-   "content_hash": "7da0ee0e0f4c25dd"
+   "content_hash": "b3024043a0dd914f"
   },
-  "loader.c|loader.c::RunPE": {
+  "loader.c|loader.c::section_protection": {
    "file_path": "loader.c",
-   "qualified_name": "loader.c::RunPE",
-   "start_line": 404,
-   "end_line": 409,
+   "qualified_name": "loader.c::section_protection",
+   "start_line": 545,
+   "end_line": 558,
    "type": "FUNCTION",
-   "content_hash": "ad7493fdf2d8f8e0"
+   "content_hash": "83ba350109ac6dab"
+  },
+  "loader.c|loader.c::ApplyRelocations": {
+   "file_path": "loader.c",
+   "qualified_name": "loader.c::ApplyRelocations",
+   "start_line": 559,
+   "end_line": 591,
+   "type": "FUNCTION",
+   "content_hash": "d03740e785c10087"
   },
   "loader.c|loader.c::PELoader": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::PELoader",
-   "start_line": 410,
-   "end_line": 507,
+   "start_line": 592,
+   "end_line": 760,
    "type": "FUNCTION",
-   "content_hash": "86940595cddb1b0f"
+   "content_hash": "25d9d3b55efcf6f8"
   },
   "loader.c|loader.c::GetData": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::GetData",
-   "start_line": 508,
-   "end_line": 700,
+   "start_line": 761,
+   "end_line": 953,
    "type": "FUNCTION",
-   "content_hash": "131deb4bf72c3ac4"
+   "content_hash": "93dc0905b83f654f"
   },
   "loader.c|loader.c::DecryptAES": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::DecryptAES",
-   "start_line": 701,
-   "end_line": 769,
+   "start_line": 954,
+   "end_line": 1022,
    "type": "FUNCTION",
-   "content_hash": "3ee04fd862e8c012"
+   "content_hash": "1853008cd8f1539b"
   },
   "loader.c|loader.c::go": {
    "file_path": "loader.c",
    "qualified_name": "loader.c::go",
-   "start_line": 770,
-   "end_line": 861,
+   "start_line": 1023,
+   "end_line": 1114,
    "type": "FUNCTION",
-   "content_hash": "1d8958e3f6b2746f"
-  },
-  "loader2.c|loader2.c::APC_TARGET_DLL": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::APC_TARGET_DLL",
-   "start_line": 25,
-   "end_line": 25,
-   "type": "FUNCTION",
-   "content_hash": "8ef3fef97fa748fd"
-  },
-  "loader2.c|loader2.c::REMOTE_THREADLESS_PORT": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::REMOTE_THREADLESS_PORT",
-   "start_line": 26,
-   "end_line": 26,
-   "type": "FUNCTION",
-   "content_hash": "f87ad9303b1c8330"
-  },
-  "loader2.c|loader2.c::TRIGGER_FILE": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::TRIGGER_FILE",
-   "start_line": 27,
-   "end_line": 29,
-   "type": "FUNCTION",
-   "content_hash": "441f784e565591d9"
-  },
-  "loader2.c|loader2.c::MALICIOUS_CLSID": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::MALICIOUS_CLSID",
-   "start_line": 30,
-   "end_line": 30,
-   "type": "FUNCTION",
-   "content_hash": "337d9e7e80c0286c"
-  },
-  "loader2.c|loader2.c::MALICIOUS_INTERFACE_IID": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::MALICIOUS_INTERFACE_IID",
-   "start_line": 31,
-   "end_line": 31,
-   "type": "FUNCTION",
-   "content_hash": "038274e7d886f7d1"
-  },
-  "loader2.c|loader2.c::REGISTRY_KEY_SOFTWARE_CLASSES": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::REGISTRY_KEY_SOFTWARE_CLASSES",
-   "start_line": 32,
-   "end_line": 32,
-   "type": "FUNCTION",
-   "content_hash": "0924c4f36af4c249"
-  },
-  "loader2.c|loader2.c::TRIGGER_CLASS": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::TRIGGER_CLASS",
-   "start_line": 33,
-   "end_line": 35,
-   "type": "FUNCTION",
-   "content_hash": "57607d7e58a81cd9"
-  },
-  "loader2.c|loader2.c::VEH_EXCEPTION_CODE": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::VEH_EXCEPTION_CODE",
-   "start_line": 36,
-   "end_line": 36,
-   "type": "FUNCTION",
-   "content_hash": "13cc8741e7c3ca00"
-  },
-  "loader2.c|loader2.c::VEH_NONCONTINUABLE": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::VEH_NONCONTINUABLE",
-   "start_line": 37,
-   "end_line": 37,
-   "type": "FUNCTION",
-   "content_hash": "0b6fdc3abdc6c98f"
-  },
-  "loader2.c|loader2.c::VEH_SINGLE_STEP": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::VEH_SINGLE_STEP",
-   "start_line": 38,
-   "end_line": 92,
-   "type": "FUNCTION",
-   "content_hash": "4b614dcebaac14f3"
-  },
-  "loader2.c|loader2.c::IsMemoryReadableSafe": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::IsMemoryReadableSafe",
-   "start_line": 93,
-   "end_line": 127,
-   "type": "FUNCTION",
-   "content_hash": "114da0250fb371d4"
-  },
-  "loader2.c|loader2.c::CorrectedAPCBasedInjection": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::CorrectedAPCBasedInjection",
-   "start_line": 128,
-   "end_line": 225,
-   "type": "FUNCTION",
-   "content_hash": "c9b01e0fd8bcd0b1"
-  },
-  "loader2.c|loader2.c::FunctionalCOMHijack": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::FunctionalCOMHijack",
-   "start_line": 226,
-   "end_line": 318,
-   "type": "FUNCTION",
-   "content_hash": "432b9fc59c35731e"
-  },
-  "loader2.c|loader2.c::EnhancedVectoredExceptionHandler": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::EnhancedVectoredExceptionHandler",
-   "start_line": 319,
-   "end_line": 378,
-   "type": "FUNCTION",
-   "content_hash": "54d279358d9d7cee"
-  },
-  "loader2.c|loader2.c::EnhancedAMSIBypass": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::EnhancedAMSIBypass",
-   "start_line": 379,
-   "end_line": 420,
-   "type": "FUNCTION",
-   "content_hash": "3f53913807c24229"
-  },
-  "loader2.c|loader2.c::EnhancedMemoryFluctuationWithAdvancedVEH": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::EnhancedMemoryFluctuationWithAdvancedVEH",
-   "start_line": 421,
-   "end_line": 476,
-   "type": "FUNCTION",
-   "content_hash": "8b2d1d25213edb64"
-  },
-  "loader2.c|loader2.c::main": {
-   "file_path": "loader2.c",
-   "qualified_name": "loader2.c::main",
-   "start_line": 477,
-   "end_line": 643,
-   "type": "FUNCTION",
-   "content_hash": "6ead87643651b818"
+   "content_hash": "1336306efedeca66"
   },
   "loader_fluc.c|loader_fluc.c::WIN32_LEAN_AND_MEAN": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::WIN32_LEAN_AND_MEAN",
-   "start_line": 1,
-   "end_line": 7,
+   "start_line": 12,
+   "end_line": 18,
    "type": "FUNCTION",
-   "content_hash": "92283e4909300429"
+   "content_hash": "c8f5b2191f36375b"
   },
   "loader_fluc.c|loader_fluc.c::HINTERNET": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::HINTERNET",
-   "start_line": 29,
-   "end_line": 29,
+   "start_line": 40,
+   "end_line": 40,
    "type": "FUNCTION",
-   "content_hash": "e0ebb084c76df499"
+   "content_hash": "6754d7cfc9f3d70a"
   },
   "loader_fluc.c|loader_fluc.c::HCRYPTPROV": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::HCRYPTPROV",
-   "start_line": 30,
-   "end_line": 30,
+   "start_line": 41,
+   "end_line": 41,
    "type": "FUNCTION",
-   "content_hash": "481db1d2c0799059"
+   "content_hash": "f97963c59fb6b8bc"
   },
   "loader_fluc.c|loader_fluc.c::HCRYPTHASH": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::HCRYPTHASH",
-   "start_line": 31,
-   "end_line": 31,
+   "start_line": 42,
+   "end_line": 42,
    "type": "FUNCTION",
-   "content_hash": "f5fc72299962c867"
+   "content_hash": "b0e6066bc3085d6d"
   },
   "loader_fluc.c|loader_fluc.c::HCRYPTKEY": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::HCRYPTKEY",
-   "start_line": 32,
-   "end_line": 32,
+   "start_line": 43,
+   "end_line": 43,
    "type": "FUNCTION",
-   "content_hash": "f4d54f2e73f0602e"
+   "content_hash": "4089c178778f4b5e"
   },
   "loader_fluc.c|loader_fluc.c::NTSTATUS": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::NTSTATUS",
-   "start_line": 33,
-   "end_line": 33,
+   "start_line": 44,
+   "end_line": 44,
    "type": "FUNCTION",
-   "content_hash": "4ada0a14d8d08fa5"
+   "content_hash": "5b65d62db9a36e83"
   },
   "loader_fluc.c|loader_fluc.c::ALG_ID": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::ALG_ID",
-   "start_line": 34,
-   "end_line": 34,
+   "start_line": 45,
+   "end_line": 45,
    "type": "FUNCTION",
-   "content_hash": "72c1c62b1af0c149"
+   "content_hash": "a6a6dc7b250837c4"
   },
   "loader_fluc.c|loader_fluc.c::LPCWSTR": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LPCWSTR",
-   "start_line": 14,
-   "end_line": 14,
+   "start_line": 25,
+   "end_line": 25,
    "type": "FUNCTION",
-   "content_hash": "b14d22206349a6e6"
+   "content_hash": "0dfd827736151540"
   },
   "loader_fluc.c|loader_fluc.c::LPWSTR": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LPWSTR",
-   "start_line": 15,
-   "end_line": 15,
+   "start_line": 26,
+   "end_line": 26,
    "type": "FUNCTION",
-   "content_hash": "6b00d631628d2657"
+   "content_hash": "2489e8b37dc79d4b"
   },
   "loader_fluc.c|loader_fluc.c::LPCSTR": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LPCSTR",
-   "start_line": 16,
-   "end_line": 16,
+   "start_line": 27,
+   "end_line": 27,
    "type": "FUNCTION",
-   "content_hash": "36ec0428af406b49"
+   "content_hash": "6124247b5b996820"
   },
   "loader_fluc.c|loader_fluc.c::LPSTR": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LPSTR",
-   "start_line": 17,
-   "end_line": 17,
+   "start_line": 28,
+   "end_line": 28,
    "type": "FUNCTION",
-   "content_hash": "b58e81def12b758b"
+   "content_hash": "7b9c700af1653248"
   },
   "loader_fluc.c|loader_fluc.c::LONG": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LONG",
-   "start_line": 18,
-   "end_line": 18,
+   "start_line": 29,
+   "end_line": 29,
    "type": "FUNCTION",
-   "content_hash": "f457e9c9abbb6e54"
+   "content_hash": "6c67cded568e1f47"
   },
   "loader_fluc.c|loader_fluc.c::DWORD": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::DWORD",
-   "start_line": 19,
-   "end_line": 19,
+   "start_line": 30,
+   "end_line": 30,
    "type": "FUNCTION",
-   "content_hash": "d1534d82fc255b97"
+   "content_hash": "6b2aaf9932a06c87"
   },
   "loader_fluc.c|loader_fluc.c::WORD": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::WORD",
-   "start_line": 20,
-   "end_line": 20,
+   "start_line": 31,
+   "end_line": 31,
    "type": "FUNCTION",
-   "content_hash": "a6be0a2480001ed0"
+   "content_hash": "2ea6dad58846da66"
   },
   "loader_fluc.c|loader_fluc.c::LPVOID": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LPVOID",
-   "start_line": 21,
-   "end_line": 21,
+   "start_line": 32,
+   "end_line": 32,
    "type": "FUNCTION",
-   "content_hash": "712792c345df5036"
+   "content_hash": "b2cd07b164d9dcae"
   },
   "loader_fluc.c|loader_fluc.c::HANDLE": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::HANDLE",
-   "start_line": 22,
-   "end_line": 22,
+   "start_line": 33,
+   "end_line": 33,
    "type": "FUNCTION",
-   "content_hash": "ac94129b571707b2"
+   "content_hash": "4de7ef341ddabacb"
   },
   "loader_fluc.c|loader_fluc.c::BOOL": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::BOOL",
-   "start_line": 23,
-   "end_line": 23,
+   "start_line": 34,
+   "end_line": 34,
    "type": "FUNCTION",
-   "content_hash": "58181754743283fd"
+   "content_hash": "77b4e7eedb4679f0"
   },
   "loader_fluc.c|loader_fluc.c::UINT": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::UINT",
-   "start_line": 24,
-   "end_line": 24,
+   "start_line": 35,
+   "end_line": 35,
    "type": "FUNCTION",
-   "content_hash": "5acef187e772a947"
+   "content_hash": "30e94b5ac4e3a464"
   },
   "loader_fluc.c|loader_fluc.c::DWORD_PTR": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::DWORD_PTR",
-   "start_line": 25,
-   "end_line": 25,
+   "start_line": 36,
+   "end_line": 36,
    "type": "FUNCTION",
-   "content_hash": "76e3189ae5646bcf"
+   "content_hash": "f8609e36551ee866"
   },
   "loader_fluc.c|loader_fluc.c::LPDWORD": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LPDWORD",
-   "start_line": 26,
-   "end_line": 26,
+   "start_line": 37,
+   "end_line": 37,
    "type": "FUNCTION",
-   "content_hash": "df646a91b58c076f"
+   "content_hash": "1c6d1e34f20a2fd4"
   },
   "loader_fluc.c|loader_fluc.c::LPBYTE": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LPBYTE",
-   "start_line": 27,
-   "end_line": 27,
+   "start_line": 38,
+   "end_line": 38,
    "type": "FUNCTION",
-   "content_hash": "5333a8ceb252b072"
+   "content_hash": "8937e24f98d32b03"
   },
   "loader_fluc.c|loader_fluc.c::LPCVOID": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LPCVOID",
-   "start_line": 28,
-   "end_line": 28,
+   "start_line": 39,
+   "end_line": 39,
    "type": "FUNCTION",
-   "content_hash": "ed0ed4b34d8ee6d6"
+   "content_hash": "c31a4a9504a3a98c"
   },
   "loader_fluc.c|loader_fluc.c::LPDWORD_PTR": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::LPDWORD_PTR",
-   "start_line": 35,
-   "end_line": 35,
+   "start_line": 46,
+   "end_line": 46,
    "type": "FUNCTION",
-   "content_hash": "7053466e6fd21164"
+   "content_hash": "a5579d275fc42324"
   },
   "loader_fluc.c|loader_fluc.c::_MODULEINFO": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::_MODULEINFO",
-   "start_line": 36,
-   "end_line": 36,
+   "start_line": 47,
+   "end_line": 47,
    "type": "CLASS",
-   "content_hash": "e295ac23a61abb2b"
+   "content_hash": "2e4c2908522573c1"
   },
   "loader_fluc.c|loader_fluc.c::lpBaseOfDll": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::lpBaseOfDll",
-   "start_line": 36,
-   "end_line": 37,
+   "start_line": 47,
+   "end_line": 48,
    "type": "FUNCTION",
-   "content_hash": "2fab66a81d2e7de8"
+   "content_hash": "f65e232f453ed068"
   },
   "loader_fluc.c|loader_fluc.c::NT_SUCCESS": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::NT_SUCCESS",
-   "start_line": 38,
-   "end_line": 38,
+   "start_line": 49,
+   "end_line": 49,
    "type": "FUNCTION",
-   "content_hash": "e4a60f64f3f13080"
+   "content_hash": "bf24dd596a1918a0"
   },
   "loader_fluc.c|loader_fluc.c::NtCurrentProcess": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::NtCurrentProcess",
-   "start_line": 39,
-   "end_line": 40,
+   "start_line": 50,
+   "end_line": 51,
    "type": "FUNCTION",
-   "content_hash": "1d3d2a13dc5d6e21"
+   "content_hash": "73f5effcbe1cdb56"
   },
   "loader_fluc.c|loader_fluc.c::PROV_RSA_AES": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::PROV_RSA_AES",
-   "start_line": 41,
-   "end_line": 41,
+   "start_line": 52,
+   "end_line": 52,
    "type": "FUNCTION",
-   "content_hash": "c9eadf897cbc3419"
+   "content_hash": "97c85837d205c45a"
   },
   "loader_fluc.c|loader_fluc.c::CRYPT_VERIFYCONTEXT": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::CRYPT_VERIFYCONTEXT",
-   "start_line": 42,
-   "end_line": 42,
+   "start_line": 53,
+   "end_line": 53,
    "type": "FUNCTION",
-   "content_hash": "47e99eef9a59a7af"
+   "content_hash": "f0ffcc562c501d39"
   },
   "loader_fluc.c|loader_fluc.c::CALG_SHA_256": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::CALG_SHA_256",
-   "start_line": 43,
-   "end_line": 43,
+   "start_line": 54,
+   "end_line": 54,
    "type": "FUNCTION",
-   "content_hash": "83181db25d509026"
+   "content_hash": "c2f6b2835998bfca"
   },
   "loader_fluc.c|loader_fluc.c::CALG_AES_256": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::CALG_AES_256",
-   "start_line": 44,
-   "end_line": 45,
+   "start_line": 55,
+   "end_line": 56,
    "type": "FUNCTION",
-   "content_hash": "c37f8c97ed143449"
+   "content_hash": "4abfc1574bbebe27"
   },
   "loader_fluc.c|loader_fluc.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY",
-   "start_line": 46,
-   "end_line": 46,
+   "start_line": 57,
+   "end_line": 57,
    "type": "FUNCTION",
-   "content_hash": "f003c36a80ca8665"
+   "content_hash": "5705b668a9d5b1c8"
   },
   "loader_fluc.c|loader_fluc.c::WINHTTP_NO_PROXY_NAME": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::WINHTTP_NO_PROXY_NAME",
-   "start_line": 47,
-   "end_line": 47,
+   "start_line": 58,
+   "end_line": 58,
    "type": "FUNCTION",
-   "content_hash": "1188bf3e873be856"
+   "content_hash": "3cbabf32c8176138"
   },
   "loader_fluc.c|loader_fluc.c::WINHTTP_NO_PROXY_BYPASS": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::WINHTTP_NO_PROXY_BYPASS",
-   "start_line": 48,
-   "end_line": 48,
+   "start_line": 59,
+   "end_line": 59,
    "type": "FUNCTION",
-   "content_hash": "da3206ed1ff628ed"
+   "content_hash": "0b832da598f5f95c"
   },
   "loader_fluc.c|loader_fluc.c::WINHTTP_NO_REFERER": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::WINHTTP_NO_REFERER",
-   "start_line": 49,
-   "end_line": 49,
+   "start_line": 60,
+   "end_line": 60,
    "type": "FUNCTION",
-   "content_hash": "1c0f9a53e452ce7d"
+   "content_hash": "b7cbda2a1c78a5ce"
   },
   "loader_fluc.c|loader_fluc.c::WINHTTP_DEFAULT_ACCEPT_TYPES": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::WINHTTP_DEFAULT_ACCEPT_TYPES",
-   "start_line": 50,
-   "end_line": 50,
+   "start_line": 61,
+   "end_line": 61,
    "type": "FUNCTION",
-   "content_hash": "6a8715bd6927b777"
+   "content_hash": "678fd3810f23be24"
   },
   "loader_fluc.c|loader_fluc.c::WINHTTP_NO_ADDITIONAL_HEADERS": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::WINHTTP_NO_ADDITIONAL_HEADERS",
-   "start_line": 51,
-   "end_line": 51,
+   "start_line": 62,
+   "end_line": 62,
    "type": "FUNCTION",
-   "content_hash": "4cb22f5524a725eb"
+   "content_hash": "afaeafbc60e8c1ed"
   },
   "loader_fluc.c|loader_fluc.c::WINHTTP_NO_REQUEST_DATA": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::WINHTTP_NO_REQUEST_DATA",
-   "start_line": 52,
-   "end_line": 56,
+   "start_line": 63,
+   "end_line": 67,
    "type": "FUNCTION",
-   "content_hash": "2479ecb9af3552bf"
+   "content_hash": "233d90b6ec1f4a32"
   },
   "loader_fluc.c|loader_fluc.c::__imp_LoadLibraryA": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_LoadLibraryA",
-   "start_line": 57,
-   "end_line": 57,
+   "start_line": 68,
+   "end_line": 68,
    "type": "FUNCTION",
-   "content_hash": "b0ad7f47c98fc3a7"
+   "content_hash": "e6c9127217bd46a6"
   },
   "loader_fluc.c|loader_fluc.c::__imp_GetProcAddress": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_GetProcAddress",
-   "start_line": 58,
-   "end_line": 58,
+   "start_line": 69,
+   "end_line": 69,
    "type": "FUNCTION",
-   "content_hash": "64354b3b41a33716"
+   "content_hash": "ed98698d500a6df9"
   },
   "loader_fluc.c|loader_fluc.c::__imp_VirtualAlloc": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_VirtualAlloc",
-   "start_line": 59,
-   "end_line": 59,
+   "start_line": 70,
+   "end_line": 70,
    "type": "FUNCTION",
-   "content_hash": "67040e84e9fed8f8"
+   "content_hash": "81f568d85674898c"
   },
   "loader_fluc.c|loader_fluc.c::__imp_VirtualFree": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_VirtualFree",
-   "start_line": 60,
-   "end_line": 60,
+   "start_line": 71,
+   "end_line": 71,
    "type": "FUNCTION",
-   "content_hash": "89363fe4f96d832b"
+   "content_hash": "7abab2fad46ad06a"
   },
   "loader_fluc.c|loader_fluc.c::__imp_VirtualProtect": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_VirtualProtect",
-   "start_line": 61,
-   "end_line": 61,
+   "start_line": 72,
+   "end_line": 72,
    "type": "FUNCTION",
-   "content_hash": "695bb00ea11295c7"
+   "content_hash": "c4487894c7ac0d75"
   },
   "loader_fluc.c|loader_fluc.c::__imp_Sleep": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_Sleep",
-   "start_line": 62,
-   "end_line": 62,
+   "start_line": 73,
+   "end_line": 73,
    "type": "FUNCTION",
-   "content_hash": "6dae81ef83d0fbf5"
+   "content_hash": "ea943cdab28fe762"
   },
   "loader_fluc.c|loader_fluc.c::__imp_CreateThread": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_CreateThread",
-   "start_line": 63,
-   "end_line": 63,
+   "start_line": 74,
+   "end_line": 74,
    "type": "FUNCTION",
-   "content_hash": "cc2ae9da0400f28d"
+   "content_hash": "77f4c417eac2be16"
   },
   "loader_fluc.c|loader_fluc.c::__imp_WaitForSingleObject": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_WaitForSingleObject",
-   "start_line": 64,
-   "end_line": 64,
+   "start_line": 75,
+   "end_line": 75,
    "type": "FUNCTION",
-   "content_hash": "14ee3b1520f68fff"
+   "content_hash": "61f3fc39cfd984c6"
   },
   "loader_fluc.c|loader_fluc.c::__imp_CloseHandle": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_CloseHandle",
-   "start_line": 65,
-   "end_line": 65,
+   "start_line": 76,
+   "end_line": 76,
    "type": "FUNCTION",
-   "content_hash": "6748f9d0f1370efa"
+   "content_hash": "7d669e69f127fb15"
   },
   "loader_fluc.c|loader_fluc.c::__imp_MultiByteToWideChar": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_MultiByteToWideChar",
-   "start_line": 66,
-   "end_line": 66,
+   "start_line": 77,
+   "end_line": 77,
    "type": "FUNCTION",
-   "content_hash": "47c4af62ed0412f6"
+   "content_hash": "75da33108ffe3cd1"
   },
   "loader_fluc.c|loader_fluc.c::__imp_WideCharToMultiByte": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_WideCharToMultiByte",
-   "start_line": 67,
-   "end_line": 67,
+   "start_line": 78,
+   "end_line": 78,
    "type": "FUNCTION",
-   "content_hash": "bc0f8c2507022913"
+   "content_hash": "9315cd342c804888"
   },
   "loader_fluc.c|loader_fluc.c::__imp_LocalAlloc": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_LocalAlloc",
-   "start_line": 68,
-   "end_line": 68,
+   "start_line": 79,
+   "end_line": 79,
    "type": "FUNCTION",
-   "content_hash": "106d1c6d8b71f1dc"
+   "content_hash": "001b31c1f5fe9ef8"
   },
   "loader_fluc.c|loader_fluc.c::__imp_LocalFree": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_LocalFree",
-   "start_line": 69,
-   "end_line": 69,
+   "start_line": 80,
+   "end_line": 80,
    "type": "FUNCTION",
-   "content_hash": "a4845331e04b95b8"
+   "content_hash": "322a2171d60e8797"
   },
   "loader_fluc.c|loader_fluc.c::__imp_RtlZeroMemory": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_RtlZeroMemory",
-   "start_line": 70,
-   "end_line": 70,
+   "start_line": 81,
+   "end_line": 81,
    "type": "FUNCTION",
-   "content_hash": "7e51c864df3e57e1"
+   "content_hash": "b1ae9f3362ffba8d"
   },
   "loader_fluc.c|loader_fluc.c::__imp_RtlCopyMemory": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_RtlCopyMemory",
-   "start_line": 71,
-   "end_line": 71,
+   "start_line": 82,
+   "end_line": 82,
    "type": "FUNCTION",
-   "content_hash": "b2eda930c4192828"
+   "content_hash": "f3f8b16d4f3b570b"
   },
   "loader_fluc.c|loader_fluc.c::__imp_GetCurrentProcess": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::__imp_GetCurrentProcess",
-   "start_line": 72,
-   "end_line": 76,
+   "start_line": 83,
+   "end_line": 83,
    "type": "FUNCTION",
-   "content_hash": "a49ab32c22bb2ca5"
+   "content_hash": "62cf16cbaae5f12e"
+  },
+  "loader_fluc.c|loader_fluc.c::__imp_GetModuleHandleA": {
+   "file_path": "loader_fluc.c",
+   "qualified_name": "loader_fluc.c::__imp_GetModuleHandleA",
+   "start_line": 84,
+   "end_line": 88,
+   "type": "FUNCTION",
+   "content_hash": "a7039a2f1f89c549"
   },
   "loader_fluc.c|loader_fluc.c::DATA": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::DATA",
-   "start_line": 77,
-   "end_line": 77,
+   "start_line": 89,
+   "end_line": 89,
    "type": "CLASS",
-   "content_hash": "6fd33f7721bc0e22"
+   "content_hash": "dff521eea28b0f4f"
   },
   "loader_fluc.c|loader_fluc.c::SLEEP_HOOK": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::SLEEP_HOOK",
-   "start_line": 78,
-   "end_line": 78,
+   "start_line": 90,
+   "end_line": 90,
    "type": "CLASS",
-   "content_hash": "135fba2c2e2e1c56"
+   "content_hash": "d1d863213d45c29a"
   },
   "loader_fluc.c|loader_fluc.c::FLUX_CTX": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::FLUX_CTX",
-   "start_line": 79,
-   "end_line": 91,
+   "start_line": 91,
+   "end_line": 103,
    "type": "CLASS",
-   "content_hash": "10b6aa9c01363bac"
+   "content_hash": "b863e56e4dc6f5ff"
   },
   "loader_fluc.c|loader_fluc.c::my_memcpy": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::my_memcpy",
-   "start_line": 92,
-   "end_line": 92,
+   "start_line": 104,
+   "end_line": 104,
    "type": "FUNCTION",
-   "content_hash": "55a5dc9d0b182737"
+   "content_hash": "1703c9fd317db139"
   },
   "loader_fluc.c|loader_fluc.c::my_stricmp": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::my_stricmp",
-   "start_line": 93,
-   "end_line": 97,
+   "start_line": 105,
+   "end_line": 109,
    "type": "FUNCTION",
-   "content_hash": "81c7e5797b66a320"
+   "content_hash": "ac3c6671dbff81ab"
   },
   "loader_fluc.c|loader_fluc.c::VEH": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::VEH",
-   "start_line": 98,
-   "end_line": 121,
+   "start_line": 110,
+   "end_line": 133,
    "type": "FUNCTION",
-   "content_hash": "4a14696a88e83ded"
+   "content_hash": "337e1e3b0f3da3c1"
   },
   "loader_fluc.c|loader_fluc.c::InstallHook": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::InstallHook",
-   "start_line": 122,
-   "end_line": 136,
+   "start_line": 134,
+   "end_line": 148,
    "type": "FUNCTION",
-   "content_hash": "4cedd079a7bfdb49"
+   "content_hash": "ac58927264c74c3b"
   },
   "loader_fluc.c|loader_fluc.c::RemoveHook": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::RemoveHook",
-   "start_line": 137,
-   "end_line": 143,
+   "start_line": 149,
+   "end_line": 155,
    "type": "FUNCTION",
-   "content_hash": "27b344a339599c8f"
+   "content_hash": "84fd9a9f0b727d32"
+  },
+  "loader_fluc.c|loader_fluc.c::flux_encrypt": {
+   "file_path": "loader_fluc.c",
+   "qualified_name": "loader_fluc.c::flux_encrypt",
+   "start_line": 156,
+   "end_line": 167,
+   "type": "FUNCTION",
+   "content_hash": "278288030c12b5c8"
+  },
+  "loader_fluc.c|loader_fluc.c::flux_decrypt": {
+   "file_path": "loader_fluc.c",
+   "qualified_name": "loader_fluc.c::flux_decrypt",
+   "start_line": 168,
+   "end_line": 179,
+   "type": "FUNCTION",
+   "content_hash": "b4c942441a426281"
   },
   "loader_fluc.c|loader_fluc.c::HookedSleep": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::HookedSleep",
-   "start_line": 144,
-   "end_line": 172,
+   "start_line": 180,
+   "end_line": 201,
    "type": "FUNCTION",
-   "content_hash": "4286a6312be08089"
+   "content_hash": "6bd5c2600857378d"
   },
   "loader_fluc.c|loader_fluc.c::GetNTHeaders": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::GetNTHeaders",
-   "start_line": 173,
-   "end_line": 183,
+   "start_line": 202,
+   "end_line": 212,
    "type": "FUNCTION",
-   "content_hash": "c23dce220bf8c00b"
+   "content_hash": "ed70fd1811b30d22"
   },
   "loader_fluc.c|loader_fluc.c::GetPEDirectory": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::GetPEDirectory",
-   "start_line": 184,
-   "end_line": 192,
+   "start_line": 213,
+   "end_line": 221,
    "type": "FUNCTION",
-   "content_hash": "288343ed80676341"
+   "content_hash": "ec5d2ea3f38eb496"
   },
   "loader_fluc.c|loader_fluc.c::RepairIAT": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::RepairIAT",
-   "start_line": 193,
-   "end_line": 242,
+   "start_line": 222,
+   "end_line": 271,
    "type": "FUNCTION",
-   "content_hash": "e6abe09e6b90226a"
+   "content_hash": "c92cc2ed4e0fffb9"
   },
   "loader_fluc.c|loader_fluc.c::RunPE": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::RunPE",
-   "start_line": 243,
-   "end_line": 248,
+   "start_line": 272,
+   "end_line": 277,
    "type": "FUNCTION",
-   "content_hash": "0fe931aba5295873"
+   "content_hash": "214b248644b9a991"
+  },
+  "loader_fluc.c|loader_fluc.c::patch_sleep_import": {
+   "file_path": "loader_fluc.c",
+   "qualified_name": "loader_fluc.c::patch_sleep_import",
+   "start_line": 278,
+   "end_line": 307,
+   "type": "FUNCTION",
+   "content_hash": "295ac789b590e7fd"
+  },
+  "loader_fluc.c|loader_fluc.c::section_protection_fluc": {
+   "file_path": "loader_fluc.c",
+   "qualified_name": "loader_fluc.c::section_protection_fluc",
+   "start_line": 308,
+   "end_line": 321,
+   "type": "FUNCTION",
+   "content_hash": "9f38469e42079ed7"
+  },
+  "loader_fluc.c|loader_fluc.c::ApplyRelocations_fluc": {
+   "file_path": "loader_fluc.c",
+   "qualified_name": "loader_fluc.c::ApplyRelocations_fluc",
+   "start_line": 322,
+   "end_line": 354,
+   "type": "FUNCTION",
+   "content_hash": "4a651258608525eb"
+  },
+  "loader_fluc.c|loader_fluc.c::find_host_text": {
+   "file_path": "loader_fluc.c",
+   "qualified_name": "loader_fluc.c::find_host_text",
+   "start_line": 355,
+   "end_line": 383,
+   "type": "FUNCTION",
+   "content_hash": "84a3420f2fef255c"
   },
   "loader_fluc.c|loader_fluc.c::PELoader": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::PELoader",
-   "start_line": 249,
-   "end_line": 360,
+   "start_line": 384,
+   "end_line": 539,
    "type": "FUNCTION",
-   "content_hash": "5a30f386c7d7d624"
+   "content_hash": "410459f08efcc772"
   },
   "loader_fluc.c|loader_fluc.c::DecryptAES": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::DecryptAES",
-   "start_line": 361,
-   "end_line": 404,
+   "start_line": 540,
+   "end_line": 583,
    "type": "FUNCTION",
-   "content_hash": "3dfec7b32c258473"
+   "content_hash": "7090c1c152c920c9"
   },
   "loader_fluc.c|loader_fluc.c::GetData": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::GetData",
-   "start_line": 405,
-   "end_line": 493,
+   "start_line": 584,
+   "end_line": 672,
    "type": "FUNCTION",
-   "content_hash": "ad42906e20d5e386"
+   "content_hash": "3c1182562baaf60b"
   },
   "loader_fluc.c|loader_fluc.c::ParseArgs": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::ParseArgs",
-   "start_line": 494,
-   "end_line": 522,
+   "start_line": 673,
+   "end_line": 701,
    "type": "FUNCTION",
-   "content_hash": "3fee1d8959c0c3ba"
+   "content_hash": "0d7ef58b595e520a"
   },
   "loader_fluc.c|loader_fluc.c::go": {
    "file_path": "loader_fluc.c",
    "qualified_name": "loader_fluc.c::go",
-   "start_line": 523,
-   "end_line": 594,
+   "start_line": 702,
+   "end_line": 773,
    "type": "FUNCTION",
-   "content_hash": "ddec906945d8d08a"
+   "content_hash": "7c896f06950ac092"
   },
   "shellcodeloader.c|shellcodeloader.c::WIN32_LEAN_AND_MEAN": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::WIN32_LEAN_AND_MEAN",
-   "start_line": 33,
-   "end_line": 39,
+   "start_line": 12,
+   "end_line": 18,
    "type": "FUNCTION",
-   "content_hash": "17add7b3e52192ab"
+   "content_hash": "c2daa93e61728d0e"
   },
   "shellcodeloader.c|shellcodeloader.c::__imp_LoadLibraryA": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::__imp_LoadLibraryA",
-   "start_line": 40,
-   "end_line": 40,
+   "start_line": 19,
+   "end_line": 19,
    "type": "FUNCTION",
-   "content_hash": "b741e77e304aaac3"
+   "content_hash": "ba17cdbd2a223ee2"
   },
   "shellcodeloader.c|shellcodeloader.c::__imp_GetProcAddress": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::__imp_GetProcAddress",
-   "start_line": 41,
-   "end_line": 45,
+   "start_line": 20,
+   "end_line": 24,
    "type": "FUNCTION",
-   "content_hash": "62d0e94482cf23e0"
+   "content_hash": "517fb51a6a227ee9"
   },
   "shellcodeloader.c|shellcodeloader.c::NTSTATUS": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::NTSTATUS",
-   "start_line": 46,
-   "end_line": 47,
+   "start_line": 25,
+   "end_line": 26,
    "type": "FUNCTION",
-   "content_hash": "ac5965a2c10c0b89"
+   "content_hash": "f4ab9f145373fc8a"
   },
   "shellcodeloader.c|shellcodeloader.c::NT_SUCCESS": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::NT_SUCCESS",
-   "start_line": 48,
-   "end_line": 49,
+   "start_line": 27,
+   "end_line": 28,
    "type": "FUNCTION",
-   "content_hash": "9e66af0f89118988"
+   "content_hash": "e038ffa446db3949"
   },
   "shellcodeloader.c|shellcodeloader.c::UniqueProcess": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::UniqueProcess",
-   "start_line": 50,
-   "end_line": 50,
+   "start_line": 29,
+   "end_line": 29,
    "type": "FUNCTION",
-   "content_hash": "5ffe384072fcf321"
+   "content_hash": "3a59f3f81f7c3767"
   },
   "shellcodeloader.c|shellcodeloader.c::_CLIENT_ID": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::_CLIENT_ID",
-   "start_line": 51,
-   "end_line": 54,
+   "start_line": 30,
+   "end_line": 33,
    "type": "CLASS",
-   "content_hash": "09ac07b64d3568be"
+   "content_hash": "eae07d078175f832"
   },
   "shellcodeloader.c|shellcodeloader.c::Length": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::Length",
-   "start_line": 61,
-   "end_line": 61,
+   "start_line": 40,
+   "end_line": 40,
    "type": "FUNCTION",
-   "content_hash": "115af5278269c8d3"
+   "content_hash": "f2fb51dd9f0ed349"
   },
   "shellcodeloader.c|shellcodeloader.c::_UNICODE_STRING": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::_UNICODE_STRING",
-   "start_line": 56,
-   "end_line": 60,
+   "start_line": 35,
+   "end_line": 39,
    "type": "CLASS",
-   "content_hash": "2dbdf47480a12167"
+   "content_hash": "b567c65a7df8cde1"
   },
   "shellcodeloader.c|shellcodeloader.c::_OBJECT_ATTRIBUTES": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::_OBJECT_ATTRIBUTES",
-   "start_line": 62,
-   "end_line": 70,
+   "start_line": 41,
+   "end_line": 49,
    "type": "CLASS",
-   "content_hash": "f9cbd78ef830789a"
+   "content_hash": "7d7705d0cb992c1e"
   },
   "shellcodeloader.c|shellcodeloader.c::InitializeObjectAttributes": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::InitializeObjectAttributes",
-   "start_line": 71,
-   "end_line": 82,
+   "start_line": 50,
+   "end_line": 61,
    "type": "FUNCTION",
-   "content_hash": "da0318353ae837de"
+   "content_hash": "de3650c1d9f056e7"
   },
   "shellcodeloader.c|shellcodeloader.c::Reserved1": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::Reserved1",
-   "start_line": 104,
-   "end_line": 104,
+   "start_line": 83,
+   "end_line": 83,
    "type": "FUNCTION",
-   "content_hash": "5cdd7dc880607fd5"
+   "content_hash": "c7883e13fcd1c9d4"
   },
   "shellcodeloader.c|shellcodeloader.c::_PEB_LDR_DATA": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::_PEB_LDR_DATA",
-   "start_line": 83,
-   "end_line": 87,
+   "start_line": 62,
+   "end_line": 66,
    "type": "CLASS",
-   "content_hash": "3813ffea95a02b7f"
+   "content_hash": "4ad67bebb312b92d"
   },
   "shellcodeloader.c|shellcodeloader.c::InLoadOrderModuleList": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::InLoadOrderModuleList",
-   "start_line": 88,
-   "end_line": 88,
+   "start_line": 67,
+   "end_line": 67,
    "type": "FUNCTION",
-   "content_hash": "306f4842a7d112d6"
+   "content_hash": "c6ed2837a4925eb6"
   },
   "shellcodeloader.c|shellcodeloader.c::_LDR_MODULE": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::_LDR_MODULE",
-   "start_line": 89,
-   "end_line": 103,
+   "start_line": 68,
+   "end_line": 82,
    "type": "CLASS",
-   "content_hash": "5ffa4b45344c2144"
+   "content_hash": "23631bd5a990f0f4"
   },
   "shellcodeloader.c|shellcodeloader.c::_PEB": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::_PEB",
-   "start_line": 105,
-   "end_line": 122,
+   "start_line": 84,
+   "end_line": 101,
    "type": "CLASS",
-   "content_hash": "448d8d607e715a6d"
+   "content_hash": "e5c131d34d323887"
   },
   "shellcodeloader.c|shellcodeloader.c::my_memcpy": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::my_memcpy",
-   "start_line": 123,
-   "end_line": 129,
+   "start_line": 102,
+   "end_line": 108,
    "type": "FUNCTION",
-   "content_hash": "fdd797418976bf6a"
+   "content_hash": "62e38d2d07b338f7"
   },
   "shellcodeloader.c|shellcodeloader.c::my_strlen": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::my_strlen",
-   "start_line": 130,
-   "end_line": 135,
+   "start_line": 109,
+   "end_line": 114,
    "type": "FUNCTION",
-   "content_hash": "6313e7bededd4f62"
+   "content_hash": "3c3895b1c8b70ad4"
   },
   "shellcodeloader.c|shellcodeloader.c::my_atoi": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::my_atoi",
-   "start_line": 136,
-   "end_line": 144,
+   "start_line": 115,
+   "end_line": 123,
    "type": "FUNCTION",
-   "content_hash": "c0bcd8bf8eb52ddd"
+   "content_hash": "74d6b4cb025e511f"
   },
   "shellcodeloader.c|shellcodeloader.c::ParseArgs": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::ParseArgs",
-   "start_line": 145,
-   "end_line": 184,
+   "start_line": 124,
+   "end_line": 163,
    "type": "FUNCTION",
-   "content_hash": "1b7c2fd7aebc9125"
+   "content_hash": "9b0f6b91b634b4cc"
   },
   "shellcodeloader.c|shellcodeloader.c::HashStringFowlerNollVoVariant1aA": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::HashStringFowlerNollVoVariant1aA",
-   "start_line": 185,
-   "end_line": 193,
+   "start_line": 164,
+   "end_line": 172,
    "type": "FUNCTION",
-   "content_hash": "ccb0d9ba602cc02f"
+   "content_hash": "dc914b5309206589"
   },
   "shellcodeloader.c|shellcodeloader.c::HashStringFowlerNollVoVariant1aW": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::HashStringFowlerNollVoVariant1aW",
-   "start_line": 194,
-   "end_line": 205,
+   "start_line": 173,
+   "end_line": 184,
    "type": "FUNCTION",
-   "content_hash": "00c2903edc6c744a"
+   "content_hash": "517fa9a7df1ef422"
   },
   "shellcodeloader.c|shellcodeloader.c::_GetModuleHandle": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::_GetModuleHandle",
-   "start_line": 206,
-   "end_line": 222,
+   "start_line": 185,
+   "end_line": 201,
    "type": "FUNCTION",
-   "content_hash": "3c7c7185b486ec8b"
+   "content_hash": "d092c515159454fe"
   },
   "shellcodeloader.c|shellcodeloader.c::_GetProcAddress": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::_GetProcAddress",
-   "start_line": 223,
-   "end_line": 254,
+   "start_line": 202,
+   "end_line": 233,
    "type": "FUNCTION",
-   "content_hash": "0e81bf36c13bd3d5"
+   "content_hash": "808fbca6dc4ce37d"
   },
   "shellcodeloader.c|shellcodeloader.c::DATA": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::DATA",
-   "start_line": 255,
-   "end_line": 258,
+   "start_line": 234,
+   "end_line": 237,
    "type": "CLASS",
-   "content_hash": "41f69652ce3eb882"
+   "content_hash": "317133237ca93433"
   },
   "shellcodeloader.c|shellcodeloader.c::HINTERNET": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::HINTERNET",
-   "start_line": 259,
-   "end_line": 260,
+   "start_line": 238,
+   "end_line": 239,
    "type": "FUNCTION",
-   "content_hash": "8a09395ba0f3533e"
+   "content_hash": "317f1ce88f69c620"
   },
   "shellcodeloader.c|shellcodeloader.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY",
-   "start_line": 261,
-   "end_line": 261,
+   "start_line": 240,
+   "end_line": 240,
    "type": "FUNCTION",
-   "content_hash": "cfd6086ed53dcdb1"
+   "content_hash": "634c989ec0f5f178"
   },
   "shellcodeloader.c|shellcodeloader.c::WINHTTP_NO_PROXY_NAME": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::WINHTTP_NO_PROXY_NAME",
-   "start_line": 262,
-   "end_line": 262,
+   "start_line": 241,
+   "end_line": 241,
    "type": "FUNCTION",
-   "content_hash": "5ee9a2cafef6d3fa"
+   "content_hash": "737d89cb48798824"
   },
   "shellcodeloader.c|shellcodeloader.c::WINHTTP_NO_PROXY_BYPASS": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::WINHTTP_NO_PROXY_BYPASS",
-   "start_line": 263,
-   "end_line": 263,
+   "start_line": 242,
+   "end_line": 242,
    "type": "FUNCTION",
-   "content_hash": "3d796f3d58322ee8"
+   "content_hash": "f4e1b8b003777df3"
   },
   "shellcodeloader.c|shellcodeloader.c::WINHTTP_NO_REFERER": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::WINHTTP_NO_REFERER",
-   "start_line": 264,
-   "end_line": 264,
+   "start_line": 243,
+   "end_line": 243,
    "type": "FUNCTION",
-   "content_hash": "353323c1ed837d29"
+   "content_hash": "516cc9493e650f1c"
   },
   "shellcodeloader.c|shellcodeloader.c::WINHTTP_DEFAULT_ACCEPT_TYPES": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::WINHTTP_DEFAULT_ACCEPT_TYPES",
-   "start_line": 265,
-   "end_line": 265,
+   "start_line": 244,
+   "end_line": 244,
    "type": "FUNCTION",
-   "content_hash": "c1266ee258cbfecd"
+   "content_hash": "2604a53e4c69d36a"
   },
   "shellcodeloader.c|shellcodeloader.c::WINHTTP_NO_ADDITIONAL_HEADERS": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::WINHTTP_NO_ADDITIONAL_HEADERS",
-   "start_line": 266,
-   "end_line": 266,
+   "start_line": 245,
+   "end_line": 245,
    "type": "FUNCTION",
-   "content_hash": "f4351742c945fc4e"
+   "content_hash": "1d596c87ca97a00d"
   },
   "shellcodeloader.c|shellcodeloader.c::WINHTTP_NO_REQUEST_DATA": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::WINHTTP_NO_REQUEST_DATA",
-   "start_line": 267,
-   "end_line": 268,
+   "start_line": 246,
+   "end_line": 247,
    "type": "FUNCTION",
-   "content_hash": "3f3044ed6a62a9c9"
+   "content_hash": "74297b2f1ff32d02"
   },
   "shellcodeloader.c|shellcodeloader.c::GetData": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::GetData",
-   "start_line": 269,
-   "end_line": 391,
+   "start_line": 248,
+   "end_line": 370,
    "type": "FUNCTION",
-   "content_hash": "89a1e59b0fee774e"
+   "content_hash": "58aef0c2340da1e5"
+  },
+  "shellcodeloader.c|shellcodeloader.c::find_syscall_gadget": {
+   "file_path": "shellcodeloader.c",
+   "qualified_name": "shellcodeloader.c::find_syscall_gadget",
+   "start_line": 371,
+   "end_line": 390,
+   "type": "FUNCTION",
+   "content_hash": "a53f385a4e9ff72b"
+  },
+  "shellcodeloader.c|shellcodeloader.c::get_ssn": {
+   "file_path": "shellcodeloader.c",
+   "qualified_name": "shellcodeloader.c::get_ssn",
+   "start_line": 391,
+   "end_line": 400,
+   "type": "FUNCTION",
+   "content_hash": "db9e1c85db41bbdf"
+  },
+  "shellcodeloader.c|shellcodeloader.c::build_indirect_stub": {
+   "file_path": "shellcodeloader.c",
+   "qualified_name": "shellcodeloader.c::build_indirect_stub",
+   "start_line": 401,
+   "end_line": 416,
+   "type": "FUNCTION",
+   "content_hash": "cc9ad756dae44564"
   },
   "shellcodeloader.c|shellcodeloader.c::findMemoryHole": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::findMemoryHole",
-   "start_line": 392,
-   "end_line": 418,
+   "start_line": 417,
+   "end_line": 441,
    "type": "FUNCTION",
-   "content_hash": "6f2f6bde9af4cdf0"
+   "content_hash": "a4ad3581b964c6db"
   },
   "shellcodeloader.c|shellcodeloader.c::go": {
    "file_path": "shellcodeloader.c",
    "qualified_name": "shellcodeloader.c::go",
-   "start_line": 419,
-   "end_line": 606,
+   "start_line": 442,
+   "end_line": 684,
    "type": "FUNCTION",
-   "content_hash": "f53d1420b40fe0cb"
+   "content_hash": "7841be19f9897e39"
   },
   "sudo.c|sudo.c::WIN32_LEAN_AND_MEAN": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::WIN32_LEAN_AND_MEAN",
-   "start_line": 20,
-   "end_line": 24,
+   "start_line": 16,
+   "end_line": 20,
    "type": "FUNCTION",
-   "content_hash": "19df6d6e0cf0a358"
+   "content_hash": "992bf6fa2db15d2d"
   },
   "sudo.c|sudo.c::__imp_LoadLibraryA": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::__imp_LoadLibraryA",
-   "start_line": 257,
-   "end_line": 257,
+   "start_line": 21,
+   "end_line": 21,
    "type": "FUNCTION",
-   "content_hash": "d351aa368149a244"
+   "content_hash": "aae3685e9e6e67e9"
   },
   "sudo.c|sudo.c::__imp_GetProcAddress": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::__imp_GetProcAddress",
-   "start_line": 258,
-   "end_line": 258,
+   "start_line": 22,
+   "end_line": 22,
    "type": "FUNCTION",
-   "content_hash": "81193533478a2928"
+   "content_hash": "bcf3904b13face33"
   },
   "sudo.c|sudo.c::__imp_CloseHandle": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::__imp_CloseHandle",
-   "start_line": 259,
-   "end_line": 259,
+   "start_line": 23,
+   "end_line": 23,
    "type": "FUNCTION",
-   "content_hash": "37ff9e271fce6daa"
+   "content_hash": "a152e2279eff80d5"
+  },
+  "sudo.c|sudo.c::__imp_FreeLibrary": {
+   "file_path": "sudo.c",
+   "qualified_name": "sudo.c::__imp_FreeLibrary",
+   "start_line": 24,
+   "end_line": 24,
+   "type": "FUNCTION",
+   "content_hash": "a8450f85223d0784"
   },
   "sudo.c|sudo.c::__imp_ImpersonateLoggedOnUser": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::__imp_ImpersonateLoggedOnUser",
-   "start_line": 260,
-   "end_line": 260,
+   "start_line": 25,
+   "end_line": 25,
    "type": "FUNCTION",
-   "content_hash": "affa2dfd132bfd90"
+   "content_hash": "19b49d3a00307303"
   },
   "sudo.c|sudo.c::__imp_RevertToSelf": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::__imp_RevertToSelf",
-   "start_line": 261,
-   "end_line": 262,
+   "start_line": 26,
+   "end_line": 27,
    "type": "FUNCTION",
-   "content_hash": "adfdf44d265c1c8a"
+   "content_hash": "d145095cad23b792"
   },
   "sudo.c|sudo.c::TH32CS_SNAPPROCESS": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::TH32CS_SNAPPROCESS",
-   "start_line": 263,
-   "end_line": 263,
+   "start_line": 28,
+   "end_line": 28,
    "type": "FUNCTION",
-   "content_hash": "642aafac6d4566f3"
+   "content_hash": "95d474742e3ae691"
   },
   "sudo.c|sudo.c::dwSize": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::dwSize",
-   "start_line": 264,
-   "end_line": 264,
+   "start_line": 29,
+   "end_line": 29,
    "type": "FUNCTION",
-   "content_hash": "f48c118dd871d055"
+   "content_hash": "b7262f81ae961b43"
   },
   "sudo.c|sudo.c::tagPROCESSENTRY32": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::tagPROCESSENTRY32",
-   "start_line": 265,
-   "end_line": 277,
+   "start_line": 30,
+   "end_line": 42,
    "type": "CLASS",
-   "content_hash": "0ab1fd3dd2ae123a"
+   "content_hash": "46471cb8c76d1e04"
   },
   "sudo.c|sudo.c::my_stricmp": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::my_stricmp",
-   "start_line": 278,
-   "end_line": 290,
+   "start_line": 43,
+   "end_line": 55,
    "type": "FUNCTION",
-   "content_hash": "3ad83f0af5047645"
+   "content_hash": "0504f3cd6c779744"
+  },
+  "sudo.c|sudo.c::args_request_revert": {
+   "file_path": "sudo.c",
+   "qualified_name": "sudo.c::args_request_revert",
+   "start_line": 56,
+   "end_line": 72,
+   "type": "FUNCTION",
+   "content_hash": "ce52b2c5c7a5877d"
   },
   "sudo.c|sudo.c::go": {
    "file_path": "sudo.c",
    "qualified_name": "sudo.c::go",
-   "start_line": 291,
-   "end_line": 484,
+   "start_line": 73,
+   "end_line": 287,
    "type": "FUNCTION",
-   "content_hash": "5c24aed144ecaebd"
+   "content_hash": "b9be32ed56b7f05f"
   }
  },
  "components": [
   {
    "name": "root",
-   "description": "root groups 6 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, WIN32_LEAN_AND_MEAN. dwSize: define TH32CS_SNAPPROCESS 0x00000002",
+   "description": "root groups 7 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, WIN32_LEAN_AND_MEAN. dwSize: define TH32CS_SNAPPROCESS 0x00000002",
    "key_entities": [
     {
      "qualified_name": "beacon.h::BEACON_H",
      "reference_file": "beacon.h",
-     "reference_start_line": 2,
-     "reference_end_line": 5
+     "reference_start_line": 13,
+     "reference_end_line": 16
     },
     {
      "qualified_name": "beacon.h::datap",
      "reference_file": "beacon.h",
-     "reference_start_line": 6,
-     "reference_end_line": 21
+     "reference_start_line": 17,
+     "reference_end_line": 32
     },
     {
      "qualified_name": "beacon.h::CALLBACK_OUTPUT",
      "reference_file": "beacon.h",
-     "reference_start_line": 22,
-     "reference_end_line": 22
+     "reference_start_line": 33,
+     "reference_end_line": 33
     },
     {
      "qualified_name": "beacon.h::CALLBACK_ERROR",
      "reference_file": "beacon.h",
-     "reference_start_line": 23,
-     "reference_end_line": 25
+     "reference_start_line": 34,
+     "reference_end_line": 36
     },
     {
      "qualified_name": "getsystem.c::WIN32_LEAN_AND_MEAN",
      "reference_file": "getsystem.c",
-     "reference_start_line": 20,
-     "reference_end_line": 24
+     "reference_start_line": 16,
+     "reference_end_line": 20
     },
     {
      "qualified_name": "getsystem.c::__imp_LoadLibraryA",
      "reference_file": "getsystem.c",
-     "reference_start_line": 25,
-     "reference_end_line": 25
+     "reference_start_line": 21,
+     "reference_end_line": 21
     },
     {
      "qualified_name": "getsystem.c::__imp_GetProcAddress",
      "reference_file": "getsystem.c",
-     "reference_start_line": 26,
-     "reference_end_line": 26
+     "reference_start_line": 22,
+     "reference_end_line": 22
     },
     {
      "qualified_name": "getsystem.c::__imp_CloseHandle",
      "reference_file": "getsystem.c",
-     "reference_start_line": 27,
-     "reference_end_line": 28
+     "reference_start_line": 23,
+     "reference_end_line": 24
     }
    ],
    "source_cluster_ids": [],
@@ -2266,7 +3070,80 @@
       "getsystem.c::dwSize",
       "getsystem.c::tagPROCESSENTRY32",
       "getsystem.c::my_stricmp",
+      "getsystem.c::enable_debug_privilege",
       "getsystem.c::go"
+     ]
+    },
+    {
+     "file_path": "iat_resolve.c",
+     "methods": [
+      "iat_resolve.c::WIN32_LEAN_AND_MEAN",
+      "iat_resolve.c::__imp_GetModuleHandleA",
+      "iat_resolve.c::__imp_VirtualQuery",
+      "iat_resolve.c::DOS_ELFANEW",
+      "iat_resolve.c::NT_OPT_MAGIC",
+      "iat_resolve.c::NT_SIZE_OF_IMAGE",
+      "iat_resolve.c::NT_EXPORT_DD",
+      "iat_resolve.c::NT_IMPORT_DD",
+      "iat_resolve.c::IID_NAME",
+      "iat_resolve.c::IID_FIRSTTHUNK",
+      "iat_resolve.c::IID_SIZE",
+      "iat_resolve.c::IED_NAME",
+      "iat_resolve.c::IED_BASE",
+      "iat_resolve.c::IED_NUMFUNCS",
+      "iat_resolve.c::IED_NUMNAMES",
+      "iat_resolve.c::IED_ADDROFFUNCS",
+      "iat_resolve.c::IED_ADDRNAMES",
+      "iat_resolve.c::IED_ADDRORDINALS",
+      "iat_resolve.c::PE_SIGNATURE",
+      "iat_resolve.c::PE32PLUS_MAGIC",
+      "iat_resolve.c::MAX_THUNKS",
+      "iat_resolve.c::MAX_DESCRIPTORS",
+      "iat_resolve.c::MAX_FORWARD_DEPTH",
+      "iat_resolve.c::MAX_TOKENS",
+      "iat_resolve.c::MAX_TOKEN_LEN",
+      "iat_resolve.c::MAX_ARGS",
+      "iat_resolve.c::MAX_MODULE_LEN",
+      "iat_resolve.c::MAX_FWD_STRING",
+      "iat_resolve.c::DIAG_NO_HOST",
+      "iat_resolve.c::DIAG_NO_IMPORT_DIR",
+      "iat_resolve.c::DIAG_NO_KERNEL32_DESC",
+      "iat_resolve.c::DIAG_NO_IAT",
+      "iat_resolve.c::DIAG_IAT_EXHAUSTED",
+      "iat_resolve.c::DIAG_EXPORT_NOT_FOUND",
+      "iat_resolve.c::DIAG_NO_EXPORT_DIR",
+      "iat_resolve.c::DIAG_NO_NAMES",
+      "iat_resolve.c::DIAG_FORWARD_MODULE",
+      "iat_resolve.c::DIAG_FORWARD_BAD",
+      "iat_resolve.c::DIAG_FORWARD_DEPTH",
+      "iat_resolve.c::DIAG_BAD_MODULE",
+      "iat_resolve.c::DIAG_NO_VQUERY",
+      "iat_resolve.c::DIAG_FORWARD_CYCLE",
+      "iat_resolve.c::long",
+      "iat_resolve.c::exports_t",
+      "iat_resolve.c::resolve_state_t",
+      "iat_resolve.c::HMODULE",
+      "iat_resolve.c::fold_eq",
+      "iat_resolve.c::all_digits",
+      "iat_resolve.c::parse_u64",
+      "iat_resolve.c::parse_hex",
+      "iat_resolve.c::diag_name",
+      "iat_resolve.c::starts_with_ci",
+      "iat_resolve.c::validated_nt",
+      "iat_resolve.c::load_exports",
+      "iat_resolve.c::lookup_name_rva",
+      "iat_resolve.c::lookup_ordinal_rva",
+      "iat_resolve.c::is_forwarder",
+      "iat_resolve.c::split_forwarder",
+      "iat_resolve.c::resolve_api_set",
+      "iat_resolve.c::resolve_rva",
+      "iat_resolve.c::resolve_export",
+      "iat_resolve.c::module_export_name",
+      "iat_resolve.c::copy_label",
+      "iat_resolve.c::find_kernel32_base",
+      "iat_resolve.c::print_diag",
+      "iat_resolve.c::parse_tokens",
+      "iat_resolve.c::go"
      ]
     },
     {
@@ -2302,6 +3179,18 @@
       "loader.c::WINHTTP_NO_REQUEST_DATA",
       "loader.c::my_stricmp",
       "loader.c::my_memcpy",
+      "loader.c::emit_mov_rax_imm64",
+      "loader.c::emit_ret",
+      "loader.c::emit_mov_rcx_imm64",
+      "loader.c::emit_mov_rdx_imm64",
+      "loader.c::emit_mov_r8_imm64",
+      "loader.c::emit_mov_dword_rcx_imm32",
+      "loader.c::emit_mov_ptr_rdx_rax",
+      "loader.c::emit_xor_eax_eax",
+      "loader.c::emit_call_rax",
+      "loader.c::persist_page",
+      "loader.c::build_persistent_hooks",
+      "loader.c::build_thread_trampoline",
       "loader.c::my_strcpy",
       "loader.c::my_atoi",
       "loader.c::ParseArgs",
@@ -2319,7 +3208,8 @@
       "loader.c::GetPEDirectory",
       "loader.c::RepairIAT",
       "loader.c::my_stricmp",
-      "loader.c::RunPE",
+      "loader.c::section_protection",
+      "loader.c::ApplyRelocations",
       "loader.c::PELoader",
       "loader.c::GetData",
       "loader.c::DecryptAES",
@@ -2389,6 +3279,7 @@
       "loader_fluc.c::__imp_RtlZeroMemory",
       "loader_fluc.c::__imp_RtlCopyMemory",
       "loader_fluc.c::__imp_GetCurrentProcess",
+      "loader_fluc.c::__imp_GetModuleHandleA",
       "loader_fluc.c::DATA",
       "loader_fluc.c::SLEEP_HOOK",
       "loader_fluc.c::FLUX_CTX",
@@ -2397,11 +3288,17 @@
       "loader_fluc.c::VEH",
       "loader_fluc.c::InstallHook",
       "loader_fluc.c::RemoveHook",
+      "loader_fluc.c::flux_encrypt",
+      "loader_fluc.c::flux_decrypt",
       "loader_fluc.c::HookedSleep",
       "loader_fluc.c::GetNTHeaders",
       "loader_fluc.c::GetPEDirectory",
       "loader_fluc.c::RepairIAT",
       "loader_fluc.c::RunPE",
+      "loader_fluc.c::patch_sleep_import",
+      "loader_fluc.c::section_protection_fluc",
+      "loader_fluc.c::ApplyRelocations_fluc",
+      "loader_fluc.c::find_host_text",
       "loader_fluc.c::PELoader",
       "loader_fluc.c::DecryptAES",
       "loader_fluc.c::GetData",
@@ -2448,6 +3345,9 @@
       "shellcodeloader.c::WINHTTP_NO_ADDITIONAL_HEADERS",
       "shellcodeloader.c::WINHTTP_NO_REQUEST_DATA",
       "shellcodeloader.c::GetData",
+      "shellcodeloader.c::find_syscall_gadget",
+      "shellcodeloader.c::get_ssn",
+      "shellcodeloader.c::build_indirect_stub",
       "shellcodeloader.c::findMemoryHole",
       "shellcodeloader.c::go"
      ]
@@ -2459,22 +3359,14 @@
       "sudo.c::__imp_LoadLibraryA",
       "sudo.c::__imp_GetProcAddress",
       "sudo.c::__imp_CloseHandle",
+      "sudo.c::__imp_FreeLibrary",
       "sudo.c::__imp_ImpersonateLoggedOnUser",
       "sudo.c::__imp_RevertToSelf",
       "sudo.c::TH32CS_SNAPPROCESS",
       "sudo.c::dwSize",
       "sudo.c::tagPROCESSENTRY32",
       "sudo.c::my_stricmp",
-      "sudo.c::go",
-      "sudo.c::__imp_LoadLibraryA",
-      "sudo.c::__imp_GetProcAddress",
-      "sudo.c::__imp_CloseHandle",
-      "sudo.c::__imp_ImpersonateLoggedOnUser",
-      "sudo.c::__imp_RevertToSelf",
-      "sudo.c::TH32CS_SNAPPROCESS",
-      "sudo.c::dwSize",
-      "sudo.c::tagPROCESSENTRY32",
-      "sudo.c::my_stricmp",
+      "sudo.c::args_request_revert",
       "sudo.c::go"
      ]
     }
@@ -2484,7 +3376,7 @@
    "components": [],
    "components_relations": [],
    "layer": "utility",
-   "symbol_count": 202,
+   "symbol_count": 285,
    "top_symbols": [
     {
      "n": "BEACON_H",
@@ -2499,7 +3391,7 @@
      "k": "macro"
     }
    ],
-   "top_symbols_more": 110,
+   "top_symbols_more": 201,
    "hub": true
   }
  ],

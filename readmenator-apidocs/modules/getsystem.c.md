@@ -29,12 +29,12 @@ Solid arrows stay in this module, dashed arrows leave it.
 flowchart LR
     n_getsystem_c__go(["go"])
     n_desktop_vnc_c__BeaconPrintf["desktop_vnc.BeaconPrintf"]
-    n_loader_c__my_stricmp_383["loader.my_stricmp"]
+    n_loader_c__my_stricmp_524["loader.my_stricmp"]
     n_loader_fluc_c__BOOL["loader_fluc.BOOL"]
     n_loader_fluc_c__HANDLE["loader_fluc.HANDLE"]
     n_loader_fluc_c__LPVOID["loader_fluc.LPVOID"]
     n_getsystem_c__go -.-> n_desktop_vnc_c__BeaconPrintf
-    n_getsystem_c__go -.-> n_loader_c__my_stricmp_383
+    n_getsystem_c__go -.-> n_loader_c__my_stricmp_524
     n_getsystem_c__go -.-> n_loader_fluc_c__BOOL
     n_getsystem_c__go -.-> n_loader_fluc_c__HANDLE
     n_getsystem_c__go -.-> n_loader_fluc_c__LPVOID
@@ -46,7 +46,7 @@ flowchart LR
 
 ### `tagPROCESSENTRY32`
 
-`struct` | [getsystem.c:31](../../getsystem.c#L31)
+`struct` | [getsystem.c:27](../../getsystem.c#L27)
 
 ```c
 typedef struct tagPROCESSENTRY32
@@ -60,7 +60,7 @@ typedef struct tagPROCESSENTRY32
 
 ### `dwSize`
 
-`type_alias` | [getsystem.c:30](../../getsystem.c#L30)
+`type_alias` | [getsystem.c:26](../../getsystem.c#L26)
 
 ```c
 typedef struct tagPROCESSENTRY32 { DWORD dwSize;
@@ -76,7 +76,7 @@ define TH32CS_SNAPPROCESS 0x00000002
 
 ### `go`
 
-`function` | [getsystem.c:57](../../getsystem.c#L57)
+`function` | [getsystem.c:88](../../getsystem.c#L88)
 
 ```c
 void go(char *args, int alen)
@@ -99,29 +99,26 @@ void go(char *args, int alen)
 
 ### `WIN32_LEAN_AND_MEAN`
 
-`macro` | [getsystem.c:20](../../getsystem.c#L20)
+`macro` | [getsystem.c:16](../../getsystem.c#L16)
 
 ```c
 #define WIN32_LEAN_AND_MEAN
 ```
 
-This file is part of Black Basalt Beacon.
+This file is part of Black Basalt Beacon / LazyOwn.
 
-Black Basalt Beacon Object file prot is not free software:
-you can't redistribute it and/or modify
-it under the terms of our private License as published by
-the LazyOwn RedTeam, either version 1 of the License, or
-(at your option) any later version.
-
-Black Basalt Beacon BOF LazyLoader is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-License for more details.
-
-You should have received a copy of the icense
-along with Black Basalt Beacon BOF LazyLoader.  If not, see <https://lazyown.ct.ws/>.
+SPDX-License-Identifier: LicenseRef-AGPL-NOAI-1.0
 
 Copyright (c) LazyOwn RedTeam 2025. All rights reserved.
+
+Licensed under the AGPLv3 plus the NOAI terms of the
+AGPLv3 + NO ANTHROPIC + NO OPENAI + NO GOOGLE + NO XAI
+License (AGPL-NOAI-1.0). See the LICENSE file in this
+repository for the complete terms.
+
+getsystem.c - enable SeDebugPrivilege, duplicate winlogon.exe's SYSTEM
+token, validate it, impersonate it, inject the shellcode into winlogon
+and revert.
 
 ---
 
@@ -129,7 +126,7 @@ Copyright (c) LazyOwn RedTeam 2025. All rights reserved.
 
 ### `TH32CS_SNAPPROCESS`
 
-`macro` | [getsystem.c:29](../../getsystem.c#L29)
+`macro` | [getsystem.c:25](../../getsystem.c#L25)
 
 ```c
 #define TH32CS_SNAPPROCESS
@@ -143,7 +140,7 @@ Copyright (c) LazyOwn RedTeam 2025. All rights reserved.
 
 ### `__imp_LoadLibraryA`
 
-`variable` `extern` | [getsystem.c:25](../../getsystem.c#L25)
+`variable` `extern` | [getsystem.c:21](../../getsystem.c#L21)
 
 ```c
 extern PVOID __imp_LoadLibraryA;
@@ -157,7 +154,7 @@ Solo símbolos que SÍ están en g_symbol_table estándar
 
 ### `__imp_GetProcAddress`
 
-`variable` `extern` | [getsystem.c:26](../../getsystem.c#L26)
+`variable` `extern` | [getsystem.c:22](../../getsystem.c#L22)
 
 ```c
 extern PVOID __imp_GetProcAddress;
@@ -169,7 +166,7 @@ extern PVOID __imp_GetProcAddress;
 
 ### `__imp_CloseHandle`
 
-`variable` `extern` | [getsystem.c:27](../../getsystem.c#L27)
+`variable` `extern` | [getsystem.c:23](../../getsystem.c#L23)
 
 ```c
 extern PVOID __imp_CloseHandle;

@@ -65,39 +65,40 @@ footer{color:var(--cb-muted);font-size:12px;margin:24px 0}
 <button type="button" id="cb-theme" title="Toggle light and dark theme">Theme</button></div>
 <main>
 <h1>Component Diagrams</h1>
-<div class="chips"><span>1 components</span><span>0 relations</span><span>9 files</span></div>
+<div class="chips"><span>1 components</span><span>0 relations</span><span>10 files</span></div>
 <div class="legend"><span class="legend-title">Layer</span><span><i style="background:#94a3b8"></i>utility</span></div>
 <div class="diagram-controls"><button type="button" id="cb-reset" title="Reset pan and zoom">Reset Layout</button><button type="button" id="cb-fit" title="Fit the diagram to the view">Fit to View</button><button type="button" id="cb-png" title="Export the diagram as PNG">Export PNG</button></div>
-<div class="cb-wrap"><svg id="cb-diagram" class="cb-diagram" viewBox="0 0 350 214" role="img" aria-label="Component diagram"><defs><marker id="cb-diagram-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="cb-arrow"/></marker></defs><g class="cb-node hub" data-desc="root groups 6 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, WIN32_LEAN_AND_MEAN. dwSize: define TH32CS_SNAPPROCESS 0x00000002"><a href="#comp-1"><rect x="40.0" y="40.0" width="270" height="134" rx="10" stroke="#94a3b8" stroke-width="2.5"/><text x="54.0" y="64.0" class="cb-node-label">root</text><text x="54.0" y="80.0" class="cb-node-sub">6 files · 202 symbols</text><circle cx="60.0" cy="92.0" r="4" fill="#94a3b8"/><text x="70.0" y="96.0" class="cb-node-layer">utility</text><text x="54.0" y="112.0" class="cb-node-sym">BEACON_H</text><text x="54.0" y="126.0" class="cb-node-sym">datap</text><text x="54.0" y="140.0" class="cb-node-sym">CALLBACK_OUTPUT</text><text x="54.0" y="154.0" class="cb-node-sub">+110 more</text><text x="296.0" y="60.0" class="cb-node-hub">HUB</text></a></g></svg></div>
+<div class="cb-wrap"><svg id="cb-diagram" class="cb-diagram" viewBox="0 0 350 214" role="img" aria-label="Component diagram"><defs><marker id="cb-diagram-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="cb-arrow"/></marker></defs><g class="cb-node hub" data-desc="root groups 7 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, WIN32_LEAN_AND_MEAN. dwSize: define TH32CS_SNAPPROCESS 0x00000002"><a href="#comp-1"><rect x="40.0" y="40.0" width="270" height="134" rx="10" stroke="#94a3b8" stroke-width="2.5"/><text x="54.0" y="64.0" class="cb-node-label">root</text><text x="54.0" y="80.0" class="cb-node-sub">7 files · 285 symbols</text><circle cx="60.0" cy="92.0" r="4" fill="#94a3b8"/><text x="70.0" y="96.0" class="cb-node-layer">utility</text><text x="54.0" y="112.0" class="cb-node-sym">BEACON_H</text><text x="54.0" y="126.0" class="cb-node-sym">datap</text><text x="54.0" y="140.0" class="cb-node-sym">CALLBACK_OUTPUT</text><text x="54.0" y="154.0" class="cb-node-sub">+201 more</text><text x="296.0" y="60.0" class="cb-node-hub">HUB</text></a></g></svg></div>
 <h2>Details</h2>
-<p>Static architecture map of 9 files (c, h, sh) in 1 components: root. Structure is extracted statically without LLM calls; component prose may be enriched locally.</p>
+<p>Static architecture map of 10 files (c, h, sh) in 1 components: root. Structure is extracted statically without LLM calls; component prose may be enriched locally.</p>
 
 <section class="component" id="comp-1">
 <h3>root (1)
 </h3>
-<p>root groups 6 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, WIN32_LEAN_AND_MEAN. dwSize: define TH32CS_SNAPPROCESS 0x00000002</p>
+<p>root groups 7 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, WIN32_LEAN_AND_MEAN. dwSize: define TH32CS_SNAPPROCESS 0x00000002</p>
 <h4>Related Classes/Methods:</h4>
 <ul class="references">
-<li><code>beacon.h::BEACON_H#L2-L5</code></li>
-<li><code>beacon.h::datap#L6-L21</code></li>
+<li><code>beacon.h::BEACON_H#L13-L16</code></li>
+<li><code>beacon.h::datap#L17-L32</code></li>
 <li><code>beacon.h::CALLBACK_OUTPUT</code></li>
-<li><code>beacon.h::CALLBACK_ERROR#L23-L25</code></li>
-<li><code>getsystem.c::WIN32_LEAN_AND_MEAN#L20-L24</code></li>
+<li><code>beacon.h::CALLBACK_ERROR#L34-L36</code></li>
+<li><code>getsystem.c::WIN32_LEAN_AND_MEAN#L16-L20</code></li>
 <li><code>getsystem.c::__imp_LoadLibraryA</code></li>
 <li><code>getsystem.c::__imp_GetProcAddress</code></li>
-<li><code>getsystem.c::__imp_CloseHandle#L27-L28</code></li>
+<li><code>getsystem.c::__imp_CloseHandle#L23-L24</code></li>
 </ul>
 <h4>Files</h4>
 <ul class="references">
 <li><code>beacon.h</code></li>
 <li><code>getsystem.c</code></li>
+<li><code>iat_resolve.c</code></li>
 <li><code>loader.c</code></li>
 <li><code>loader_fluc.c</code></li>
 <li><code>shellcodeloader.c</code></li>
 <li><code>sudo.c</code></li>
 </ul>
 </section>
-<footer>Generated offline from static analysis &middot; 205bcf0b861a</footer>
+<footer>Generated offline from static analysis &middot; 86fb09ac6be8</footer>
 </main>
 <div id="cb-tip" role="tooltip"></div>
 <script>

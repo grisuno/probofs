@@ -13,7 +13,7 @@
 
 ### `datap`
 
-`struct` | [beacon.h:6](../../beacon.h#L6)
+`struct` | [beacon.h:17](../../beacon.h#L17)
 
 ```c
 typedef struct
@@ -27,7 +27,7 @@ typedef struct
 
 ### `CALLBACK_OUTPUT`
 
-`macro` | [beacon.h:22](../../beacon.h#L22)
+`macro` | [beacon.h:33](../../beacon.h#L33)
 
 ```c
 #define CALLBACK_OUTPUT
@@ -39,7 +39,7 @@ typedef struct
 
 ### `CALLBACK_ERROR`
 
-`macro` | [beacon.h:23](../../beacon.h#L23)
+`macro` | [beacon.h:34](../../beacon.h#L34)
 
 ```c
 #define CALLBACK_ERROR

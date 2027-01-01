@@ -70,8 +70,6 @@ flowchart LR
     n_shellcodeloader_c___GetProcAddress --> n_shellcodeloader_c__HashStringFowlerNollVoVariant1aA
     n_shellcodeloader_c__GetData --> n_shellcodeloader_c__HINTERNET
     n_shellcodeloader_c__findMemoryHole --> n_shellcodeloader_c__NT_SUCCESS
-    n_shellcodeloader_c__findMemoryHole --> n_shellcodeloader_c___GetModuleHandle
-    n_shellcodeloader_c__findMemoryHole --> n_shellcodeloader_c___GetProcAddress
     n_shellcodeloader_c__go --> n_shellcodeloader_c__GetData
     n_shellcodeloader_c__go --> n_shellcodeloader_c__HashStringFowlerNollVoVariant1aA
     n_shellcodeloader_c__go --> n_shellcodeloader_c__InitializeObjectAttributes
@@ -93,7 +91,7 @@ flowchart LR
 
 ### `_CLIENT_ID`
 
-`struct` | [shellcodeloader.c:51](../../shellcodeloader.c#L51)
+`struct` | [shellcodeloader.c:30](../../shellcodeloader.c#L30)
 
 ```c
 typedef struct _CLIENT_ID
@@ -105,7 +103,7 @@ typedef struct _CLIENT_ID
 
 ### `_UNICODE_STRING`
 
-`struct` | [shellcodeloader.c:56](../../shellcodeloader.c#L56)
+`struct` | [shellcodeloader.c:35](../../shellcodeloader.c#L35)
 
 ```c
 typedef struct _UNICODE_STRING
@@ -117,7 +115,7 @@ typedef struct _UNICODE_STRING
 
 ### `_OBJECT_ATTRIBUTES`
 
-`struct` | [shellcodeloader.c:62](../../shellcodeloader.c#L62)
+`struct` | [shellcodeloader.c:41](../../shellcodeloader.c#L41)
 
 ```c
 typedef struct _OBJECT_ATTRIBUTES
@@ -129,7 +127,7 @@ typedef struct _OBJECT_ATTRIBUTES
 
 ### `_PEB_LDR_DATA`
 
-`struct` | [shellcodeloader.c:83](../../shellcodeloader.c#L83)
+`struct` | [shellcodeloader.c:62](../../shellcodeloader.c#L62)
 
 ```c
 typedef struct _PEB_LDR_DATA
@@ -143,7 +141,7 @@ ESTRUCTURAS DE PEB (para _GetModuleHandle)
 
 ### `_LDR_MODULE`
 
-`struct` | [shellcodeloader.c:89](../../shellcodeloader.c#L89)
+`struct` | [shellcodeloader.c:68](../../shellcodeloader.c#L68)
 
 ```c
 typedef struct _LDR_MODULE
@@ -155,7 +153,7 @@ typedef struct _LDR_MODULE
 
 ### `_PEB`
 
-`struct` | [shellcodeloader.c:105](../../shellcodeloader.c#L105)
+`struct` | [shellcodeloader.c:84](../../shellcodeloader.c#L84)
 
 ```c
 typedef struct _PEB
@@ -167,7 +165,7 @@ typedef struct _PEB
 
 ### `DATA`
 
-`struct` | [shellcodeloader.c:255](../../shellcodeloader.c#L255)
+`struct` | [shellcodeloader.c:234](../../shellcodeloader.c#L234)
 
 ```c
 typedef struct
@@ -183,7 +181,7 @@ DESCARGA (reutilizada de tu loader)
 
 ### `NTSTATUS`
 
-`type_alias` | [shellcodeloader.c:46](../../shellcodeloader.c#L46)
+`type_alias` | [shellcodeloader.c:25](../../shellcodeloader.c#L25)
 
 ```c
 typedef LONG NTSTATUS;
@@ -197,7 +195,7 @@ TIPOS NECESARIOS
 
 ### `UniqueProcess`
 
-`type_alias` | [shellcodeloader.c:50](../../shellcodeloader.c#L50)
+`type_alias` | [shellcodeloader.c:29](../../shellcodeloader.c#L29)
 
 ```c
 typedef struct _CLIENT_ID { PVOID UniqueProcess;
@@ -211,7 +209,7 @@ ifndef NT_SUCCESS define NT_SUCCESS(Status) ((NTSTATUS)(Status) >= 0) endif
 
 ### `Length`
 
-`type_alias` | [shellcodeloader.c:55](../../shellcodeloader.c#L55)
+`type_alias` | [shellcodeloader.c:34](../../shellcodeloader.c#L34)
 
 ```c
 typedef struct _UNICODE_STRING { USHORT Length;
@@ -223,7 +221,7 @@ typedef struct _UNICODE_STRING { USHORT Length;
 
 ### `Length`
 
-`type_alias` | [shellcodeloader.c:61](../../shellcodeloader.c#L61)
+`type_alias` | [shellcodeloader.c:40](../../shellcodeloader.c#L40)
 
 ```c
 typedef struct _OBJECT_ATTRIBUTES { ULONG Length;
@@ -235,7 +233,7 @@ typedef struct _OBJECT_ATTRIBUTES { ULONG Length;
 
 ### `Reserved1`
 
-`type_alias` | [shellcodeloader.c:83](../../shellcodeloader.c#L83)
+`type_alias` | [shellcodeloader.c:62](../../shellcodeloader.c#L62)
 
 ```c
 typedef struct _PEB_LDR_DATA { BYTE Reserved1[8];
@@ -249,7 +247,7 @@ ESTRUCTURAS DE PEB (para _GetModuleHandle)
 
 ### `InLoadOrderModuleList`
 
-`type_alias` | [shellcodeloader.c:88](../../shellcodeloader.c#L88)
+`type_alias` | [shellcodeloader.c:67](../../shellcodeloader.c#L67)
 
 ```c
 typedef struct _LDR_MODULE { LIST_ENTRY InLoadOrderModuleList;
@@ -261,7 +259,7 @@ typedef struct _LDR_MODULE { LIST_ENTRY InLoadOrderModuleList;
 
 ### `Reserved1`
 
-`type_alias` | [shellcodeloader.c:104](../../shellcodeloader.c#L104)
+`type_alias` | [shellcodeloader.c:83](../../shellcodeloader.c#L83)
 
 ```c
 typedef struct _PEB { BYTE Reserved1[2];
@@ -273,7 +271,7 @@ typedef struct _PEB { BYTE Reserved1[2];
 
 ### `HINTERNET`
 
-`type_alias` | [shellcodeloader.c:259](../../shellcodeloader.c#L259)
+`type_alias` | [shellcodeloader.c:238](../../shellcodeloader.c#L238)
 
 ```c
 typedef void* HINTERNET;
@@ -287,7 +285,7 @@ typedef void* HINTERNET;
 
 ### `HashStringFowlerNollVoVariant1aA`
 
-`function` | [shellcodeloader.c:185](../../shellcodeloader.c#L185)
+`function` | [shellcodeloader.c:164](../../shellcodeloader.c#L164)
 
 ```c
 ULONG HashStringFowlerNollVoVariant1aA(LPCSTR String)
@@ -311,7 +309,7 @@ HASHING FNV-1a
 
 ### `HashStringFowlerNollVoVariant1aW`
 
-`function` | [shellcodeloader.c:194](../../shellcodeloader.c#L194)
+`function` | [shellcodeloader.c:173](../../shellcodeloader.c#L173)
 
 ```c
 ULONG HashStringFowlerNollVoVariant1aW(LPCWSTR String)
@@ -333,7 +331,7 @@ ULONG HashStringFowlerNollVoVariant1aW(LPCWSTR String)
 
 ### `_GetModuleHandle`
 
-`function` | [shellcodeloader.c:206](../../shellcodeloader.c#L206)
+`function` | [shellcodeloader.c:185](../../shellcodeloader.c#L185)
 
 ```c
 HMODULE _GetModuleHandle(ULONG dllHash)
@@ -351,7 +349,7 @@ RESOLUCIÓN MANUAL DE MÓDULOS Y FUNCIONES
 
 *Calls:* [`HashStringFowlerNollVoVariant1aW`](#hashstringfowlernollvovariant1aw)
 
-*Called by:* [`findMemoryHole`](#findmemoryhole), [`go`](#go)
+*Called by:* [`go`](#go)
 
 ---
 
@@ -359,7 +357,7 @@ RESOLUCIÓN MANUAL DE MÓDULOS Y FUNCIONES
 
 ### `_GetProcAddress`
 
-`function` | [shellcodeloader.c:223](../../shellcodeloader.c#L223)
+`function` | [shellcodeloader.c:202](../../shellcodeloader.c#L202)
 
 ```c
 FARPROC _GetProcAddress(HMODULE dllBase, ULONG funcHash)
@@ -376,7 +374,7 @@ FARPROC _GetProcAddress(HMODULE dllBase, ULONG funcHash)
 
 *Calls:* [`HashStringFowlerNollVoVariant1aA`](#hashstringfowlernollvovariant1aa)
 
-*Called by:* [`findMemoryHole`](#findmemoryhole), [`go`](#go)
+*Called by:* [`go`](#go)
 
 ---
 
@@ -384,7 +382,7 @@ FARPROC _GetProcAddress(HMODULE dllBase, ULONG funcHash)
 
 ### `GetData`
 
-`function` | [shellcodeloader.c:269](../../shellcodeloader.c#L269)
+`function` | [shellcodeloader.c:248](../../shellcodeloader.c#L248)
 
 ```c
 DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource, LPVOID (WINAPI *pVirtualAlloc_fn)(LPVOID, SIZE_T, DWORD, DWORD), BOOL (WINAPI *pVirtualFree_fn)(LPVOID, SIZE_T, DWORD))
@@ -412,10 +410,10 @@ DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource, LPVOID (WINAPI *pVi
 
 ### `findMemoryHole`
 
-`function` | [shellcodeloader.c:392](../../shellcodeloader.c#L392)
+`function` | [shellcodeloader.c:417](../../shellcodeloader.c#L417)
 
 ```c
-UINT_PTR findMemoryHole(HANDLE proc, UINT_PTR exportAddr, SIZE_T size)
+UINT_PTR findMemoryHole(HANDLE proc, UINT_PTR exportAddr, SIZE_T size, void* ntAlloc)
 ```
 
 BÚSQUEDA DE MEMORY HOLE
@@ -427,10 +425,11 @@ BÚSQUEDA DE MEMORY HOLE
 | `proc` | `HANDLE` |  |  |
 | `exportAddr` | `UINT_PTR` |  |  |
 | `size` | `SIZE_T` |  |  |
+| `ntAlloc` | `void*` |  |  |
 
 **Returns:** `UINT_PTR`
 
-*Calls:* [`NT_SUCCESS`](#nt_success), [`_GetModuleHandle`](#_getmodulehandle), [`_GetProcAddress`](#_getprocaddress)
+*Calls:* [`NT_SUCCESS`](#nt_success)
 
 *Called by:* [`go`](#go)
 
@@ -440,7 +439,7 @@ BÚSQUEDA DE MEMORY HOLE
 
 ### `go`
 
-`function` | [shellcodeloader.c:419](../../shellcodeloader.c#L419)
+`function` | [shellcodeloader.c:442](../../shellcodeloader.c#L442)
 
 ```c
 void go(char *args, int alen)
@@ -465,40 +464,22 @@ FUNCIÓN PRINCIPAL
 
 ### `WIN32_LEAN_AND_MEAN`
 
-`macro` | [shellcodeloader.c:33](../../shellcodeloader.c#L33)
+`macro` | [shellcodeloader.c:12](../../shellcodeloader.c#L12)
 
 ```c
 #define WIN32_LEAN_AND_MEAN
 ```
 
-This file is part of Black Basalt Beacon.
+This file is part of Black Basalt Beacon / LazyOwn.
 
-Black Basalt Beacon Object file prot is not free software:
-you can't redistribute it and/or modify
-it under the terms of our private License as published by
-the LazyOwn RedTeam, either version 1 of the License, or
-(at your option) any later version.
-
-Black Basalt Beacon BOF LazyLoader is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-License for more details.
-
-You should have received a copy of the icense
-along with Black Basalt Beacon BOF LazyLoader.  If not, see <https://lazyown.ct.ws/>.
+SPDX-License-Identifier: LicenseRef-AGPL-NOAI-1.0
 
 Copyright (c) LazyOwn RedTeam 2025. All rights reserved.
-x86_64-w64-mingw32-gcc -c \
-  -fno-stack-protector \
-  -fno-asynchronous-unwind-tables \
-  -s \
-  -O2 \
-  -masm=intel \
-  -nostdlib \
-  -fno-ident \
-  -fno-exceptions \
-  -fno-unwind-tables \
-  shellcodeloader.c -o shellcodeloader.x64.o && cp shellcodeloader.x64.o /home/grisun0/LazyOwn/sessions
+
+Licensed under the AGPLv3 plus the NOAI terms of the
+AGPLv3 + NO ANTHROPIC + NO OPENAI + NO GOOGLE + NO XAI
+License (AGPL-NOAI-1.0). See the LICENSE file in this
+repository for the complete terms.
 
 ---
 
@@ -506,7 +487,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `NT_SUCCESS`
 
-`macro` | [shellcodeloader.c:48](../../shellcodeloader.c#L48)
+`macro` | [shellcodeloader.c:27](../../shellcodeloader.c#L27)
 
 ```c
 #define NT_SUCCESS(Status)
@@ -520,7 +501,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `InitializeObjectAttributes`
 
-`macro` | [shellcodeloader.c:71](../../shellcodeloader.c#L71)
+`macro` | [shellcodeloader.c:50](../../shellcodeloader.c#L50)
 
 ```c
 #define InitializeObjectAttributes(p, n, a, r, s)
@@ -534,7 +515,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `WINHTTP_ACCESS_TYPE_DEFAULT_PROXY`
 
-`macro` | [shellcodeloader.c:261](../../shellcodeloader.c#L261)
+`macro` | [shellcodeloader.c:240](../../shellcodeloader.c#L240)
 
 ```c
 #define WINHTTP_ACCESS_TYPE_DEFAULT_PROXY
@@ -546,7 +527,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `WINHTTP_NO_PROXY_NAME`
 
-`macro` | [shellcodeloader.c:262](../../shellcodeloader.c#L262)
+`macro` | [shellcodeloader.c:241](../../shellcodeloader.c#L241)
 
 ```c
 #define WINHTTP_NO_PROXY_NAME
@@ -558,7 +539,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `WINHTTP_NO_PROXY_BYPASS`
 
-`macro` | [shellcodeloader.c:263](../../shellcodeloader.c#L263)
+`macro` | [shellcodeloader.c:242](../../shellcodeloader.c#L242)
 
 ```c
 #define WINHTTP_NO_PROXY_BYPASS
@@ -570,7 +551,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `WINHTTP_NO_REFERER`
 
-`macro` | [shellcodeloader.c:264](../../shellcodeloader.c#L264)
+`macro` | [shellcodeloader.c:243](../../shellcodeloader.c#L243)
 
 ```c
 #define WINHTTP_NO_REFERER
@@ -582,7 +563,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `WINHTTP_DEFAULT_ACCEPT_TYPES`
 
-`macro` | [shellcodeloader.c:265](../../shellcodeloader.c#L265)
+`macro` | [shellcodeloader.c:244](../../shellcodeloader.c#L244)
 
 ```c
 #define WINHTTP_DEFAULT_ACCEPT_TYPES
@@ -594,7 +575,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `WINHTTP_NO_ADDITIONAL_HEADERS`
 
-`macro` | [shellcodeloader.c:266](../../shellcodeloader.c#L266)
+`macro` | [shellcodeloader.c:245](../../shellcodeloader.c#L245)
 
 ```c
 #define WINHTTP_NO_ADDITIONAL_HEADERS
@@ -606,7 +587,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `WINHTTP_NO_REQUEST_DATA`
 
-`macro` | [shellcodeloader.c:267](../../shellcodeloader.c#L267)
+`macro` | [shellcodeloader.c:246](../../shellcodeloader.c#L246)
 
 ```c
 #define WINHTTP_NO_REQUEST_DATA
@@ -620,7 +601,7 @@ x86_64-w64-mingw32-gcc -c \
 
 ### `__imp_LoadLibraryA`
 
-`variable` `extern` | [shellcodeloader.c:40](../../shellcodeloader.c#L40)
+`variable` `extern` | [shellcodeloader.c:19](../../shellcodeloader.c#L19)
 
 ```c
 extern PVOID __imp_LoadLibraryA;
@@ -634,7 +615,7 @@ IMPORTS DIRECTOS
 
 ### `__imp_GetProcAddress`
 
-`variable` `extern` | [shellcodeloader.c:41](../../shellcodeloader.c#L41)
+`variable` `extern` | [shellcodeloader.c:20](../../shellcodeloader.c#L20)
 
 ```c
 extern PVOID __imp_GetProcAddress;

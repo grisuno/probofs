@@ -18,22 +18,26 @@
 {"confidence": "INFERRED", "description": "concept address appears in loader_fluc.c", "relation": "documents", "source": "concept:address", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept address appears in shellcodeloader.c", "relation": "documents", "source": "concept:address", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept address appears in sudo.c", "relation": "documents", "source": "concept:address", "target": "file:sudo.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "aes consumes beacon", "relation": "depends_on", "source": "concept:aes", "target": "concept:beacon", "weight": 0.6}
-{"confidence": "INFERRED", "description": "concept aes appears in loader.c", "relation": "documents", "source": "concept:aes", "target": "file:loader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept aes appears in loader_fluc.c", "relation": "documents", "source": "concept:aes", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "args consumes beacon", "relation": "depends_on", "source": "concept:args", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept args appears in iat_resolve.c", "relation": "documents", "source": "concept:args", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept args appears in loader.c", "relation": "documents", "source": "concept:args", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept args appears in loader_fluc.c", "relation": "documents", "source": "concept:args", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept args appears in shellcodeloader.c", "relation": "documents", "source": "concept:args", "target": "file:shellcodeloader.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept args appears in sudo.c", "relation": "documents", "source": "concept:args", "target": "file:sudo.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept beacon appears in beacon.h", "relation": "documents", "source": "concept:beacon", "target": "file:beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept beacon appears in desktop_vnc.c", "relation": "documents", "source": "concept:beacon", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept beacon appears in loader.c", "relation": "documents", "source": "concept:beacon", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "bof consumes beacon", "relation": "depends_on", "source": "concept:bof", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept bof appears in desktop_vnc.c", "relation": "documents", "source": "concept:bof", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept bof appears in loader.c", "relation": "documents", "source": "concept:bof", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept bof appears in loader_fluc.c", "relation": "documents", "source": "concept:bof", "target": "file:loader_fluc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "build consumes beacon", "relation": "depends_on", "source": "concept:build", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept build appears in build.sh", "relation": "documents", "source": "concept:build", "target": "file:build.sh", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept build appears in loader.c", "relation": "documents", "source": "concept:build", "target": "file:loader.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept build appears in shellcodeloader.c", "relation": "documents", "source": "concept:build", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "bypass consumes beacon", "relation": "depends_on", "source": "concept:bypass", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept bypass appears in loader2.c", "relation": "documents", "source": "concept:bypass", "target": "file:experiments/loader2.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept bypass appears in loader.c", "relation": "documents", "source": "concept:bypass", "target": "file:loader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept bypass appears in loader2.c", "relation": "documents", "source": "concept:bypass", "target": "file:loader2.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept bypass appears in loader_fluc.c", "relation": "documents", "source": "concept:bypass", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept bypass appears in shellcodeloader.c", "relation": "documents", "source": "concept:bypass", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "close consumes beacon", "relation": "depends_on", "source": "concept:close", "target": "concept:beacon", "weight": 0.6}
@@ -41,6 +45,10 @@
 {"confidence": "INFERRED", "description": "concept close appears in getsystem.c", "relation": "documents", "source": "concept:close", "target": "file:getsystem.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept close appears in loader_fluc.c", "relation": "documents", "source": "concept:close", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept close appears in sudo.c", "relation": "documents", "source": "concept:close", "target": "file:sudo.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "current consumes beacon", "relation": "depends_on", "source": "concept:current", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept current appears in desktop_vnc.c", "relation": "documents", "source": "concept:current", "target": "file:desktop_vnc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept current appears in loader.c", "relation": "documents", "source": "concept:current", "target": "file:loader.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept current appears in loader_fluc.c", "relation": "documents", "source": "concept:current", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "data consumes beacon", "relation": "depends_on", "source": "concept:data", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept data appears in loader.c", "relation": "documents", "source": "concept:data", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept data appears in loader_fluc.c", "relation": "documents", "source": "concept:data", "target": "file:loader_fluc.c", "weight": 0.45}
@@ -60,12 +68,21 @@
 {"confidence": "INFERRED", "description": "concept directos appears in loader_fluc.c", "relation": "documents", "source": "concept:directos", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept directos appears in shellcodeloader.c", "relation": "documents", "source": "concept:directos", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "dll consumes beacon", "relation": "depends_on", "source": "concept:dll", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept dll appears in loader2.c", "relation": "documents", "source": "concept:dll", "target": "file:experiments/loader2.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept dll appears in loader.c", "relation": "documents", "source": "concept:dll", "target": "file:loader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept dll appears in loader2.c", "relation": "documents", "source": "concept:dll", "target": "file:loader2.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept dll appears in loader_fluc.c", "relation": "documents", "source": "concept:dll", "target": "file:loader_fluc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "find consumes beacon", "relation": "depends_on", "source": "concept:find", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept find appears in iat_resolve.c", "relation": "documents", "source": "concept:find", "target": "file:iat_resolve.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept find appears in loader_fluc.c", "relation": "documents", "source": "concept:find", "target": "file:loader_fluc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept find appears in shellcodeloader.c", "relation": "documents", "source": "concept:find", "target": "file:shellcodeloader.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "free consumes beacon", "relation": "depends_on", "source": "concept:free", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept free appears in desktop_vnc.c", "relation": "documents", "source": "concept:free", "target": "file:desktop_vnc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept free appears in loader_fluc.c", "relation": "documents", "source": "concept:free", "target": "file:loader_fluc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept free appears in sudo.c", "relation": "documents", "source": "concept:free", "target": "file:sudo.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "get consumes beacon", "relation": "depends_on", "source": "concept:get", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept get appears in desktop_vnc.c", "relation": "documents", "source": "concept:get", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept get appears in getsystem.c", "relation": "documents", "source": "concept:get", "target": "file:getsystem.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept get appears in iat_resolve.c", "relation": "documents", "source": "concept:get", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept get appears in loader.c", "relation": "documents", "source": "concept:get", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept get appears in loader_fluc.c", "relation": "documents", "source": "concept:get", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept get appears in shellcodeloader.c", "relation": "documents", "source": "concept:get", "target": "file:shellcodeloader.c", "weight": 0.45}
@@ -73,6 +90,7 @@
 {"confidence": "INFERRED", "description": "handle consumes beacon", "relation": "depends_on", "source": "concept:handle", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept handle appears in desktop_vnc.c", "relation": "documents", "source": "concept:handle", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept handle appears in getsystem.c", "relation": "documents", "source": "concept:handle", "target": "file:getsystem.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept handle appears in iat_resolve.c", "relation": "documents", "source": "concept:handle", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept handle appears in loader.c", "relation": "documents", "source": "concept:handle", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept handle appears in loader_fluc.c", "relation": "documents", "source": "concept:handle", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept handle appears in shellcodeloader.c", "relation": "documents", "source": "concept:handle", "target": "file:shellcodeloader.c", "weight": 0.45}
@@ -85,12 +103,14 @@
 {"confidence": "INFERRED", "description": "concept hinternet appears in loader.c", "relation": "documents", "source": "concept:hinternet", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept hinternet appears in loader_fluc.c", "relation": "documents", "source": "concept:hinternet", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept hinternet appears in shellcodeloader.c", "relation": "documents", "source": "concept:hinternet", "target": "file:shellcodeloader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "hook consumes beacon", "relation": "depends_on", "source": "concept:hook", "target": "concept:beacon", "weight": 0.6}
-{"confidence": "INFERRED", "description": "concept hook appears in loader.c", "relation": "documents", "source": "concept:hook", "target": "file:loader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept hook appears in loader_fluc.c", "relation": "documents", "source": "concept:hook", "target": "file:loader_fluc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "iat consumes beacon", "relation": "depends_on", "source": "concept:iat", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept iat appears in iat_resolve.c", "relation": "documents", "source": "concept:iat", "target": "file:iat_resolve.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept iat appears in loader.c", "relation": "documents", "source": "concept:iat", "target": "file:loader.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept iat appears in loader_fluc.c", "relation": "documents", "source": "concept:iat", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "imp consumes beacon", "relation": "depends_on", "source": "concept:imp", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept imp appears in desktop_vnc.c", "relation": "documents", "source": "concept:imp", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept imp appears in getsystem.c", "relation": "documents", "source": "concept:imp", "target": "file:getsystem.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept imp appears in iat_resolve.c", "relation": "documents", "source": "concept:imp", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept imp appears in loader.c", "relation": "documents", "source": "concept:imp", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept imp appears in loader_fluc.c", "relation": "documents", "source": "concept:imp", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept imp appears in shellcodeloader.c", "relation": "documents", "source": "concept:imp", "target": "file:shellcodeloader.c", "weight": 0.45}
@@ -101,11 +121,12 @@
 {"confidence": "INFERRED", "description": "concept imports appears in shellcodeloader.c", "relation": "documents", "source": "concept:imports", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "key consumes beacon", "relation": "depends_on", "source": "concept:key", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept key appears in desktop_vnc.c", "relation": "documents", "source": "concept:key", "target": "file:desktop_vnc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept key appears in loader2.c", "relation": "documents", "source": "concept:key", "target": "file:experiments/loader2.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept key appears in loader.c", "relation": "documents", "source": "concept:key", "target": "file:loader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept key appears in loader2.c", "relation": "documents", "source": "concept:key", "target": "file:loader2.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "lean consumes beacon", "relation": "depends_on", "source": "concept:lean", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept lean appears in desktop_vnc.c", "relation": "documents", "source": "concept:lean", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept lean appears in getsystem.c", "relation": "documents", "source": "concept:lean", "target": "file:getsystem.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept lean appears in iat_resolve.c", "relation": "documents", "source": "concept:lean", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept lean appears in loader.c", "relation": "documents", "source": "concept:lean", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept lean appears in loader_fluc.c", "relation": "documents", "source": "concept:lean", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept lean appears in shellcodeloader.c", "relation": "documents", "source": "concept:lean", "target": "file:shellcodeloader.c", "weight": 0.45}
@@ -120,6 +141,7 @@
 {"confidence": "INFERRED", "description": "load consumes beacon", "relation": "depends_on", "source": "concept:load", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept load appears in desktop_vnc.c", "relation": "documents", "source": "concept:load", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept load appears in getsystem.c", "relation": "documents", "source": "concept:load", "target": "file:getsystem.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept load appears in iat_resolve.c", "relation": "documents", "source": "concept:load", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept load appears in loader.c", "relation": "documents", "source": "concept:load", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept load appears in loader_fluc.c", "relation": "documents", "source": "concept:load", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept load appears in shellcodeloader.c", "relation": "documents", "source": "concept:load", "target": "file:shellcodeloader.c", "weight": 0.45}
@@ -130,11 +152,13 @@
 {"confidence": "INFERRED", "description": "concept loader appears in shellcodeloader.c", "relation": "documents", "source": "concept:loader", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "long consumes beacon", "relation": "depends_on", "source": "concept:long", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept long appears in desktop_vnc.c", "relation": "documents", "source": "concept:long", "target": "file:desktop_vnc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept long appears in iat_resolve.c", "relation": "documents", "source": "concept:long", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept long appears in loader.c", "relation": "documents", "source": "concept:long", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept long appears in loader_fluc.c", "relation": "documents", "source": "concept:long", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "mean consumes beacon", "relation": "depends_on", "source": "concept:mean", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept mean appears in desktop_vnc.c", "relation": "documents", "source": "concept:mean", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept mean appears in getsystem.c", "relation": "documents", "source": "concept:mean", "target": "file:getsystem.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept mean appears in iat_resolve.c", "relation": "documents", "source": "concept:mean", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept mean appears in loader.c", "relation": "documents", "source": "concept:mean", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept mean appears in loader_fluc.c", "relation": "documents", "source": "concept:mean", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept mean appears in shellcodeloader.c", "relation": "documents", "source": "concept:mean", "target": "file:shellcodeloader.c", "weight": 0.45}
@@ -144,14 +168,17 @@
 {"confidence": "INFERRED", "description": "concept memcpy appears in loader_fluc.c", "relation": "documents", "source": "concept:memcpy", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept memcpy appears in shellcodeloader.c", "relation": "documents", "source": "concept:memcpy", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "memory consumes beacon", "relation": "depends_on", "source": "concept:memory", "target": "concept:beacon", "weight": 0.6}
-{"confidence": "INFERRED", "description": "concept memory appears in loader2.c", "relation": "documents", "source": "concept:memory", "target": "file:loader2.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept memory appears in loader2.c", "relation": "documents", "source": "concept:memory", "target": "file:experiments/loader2.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept memory appears in loader_fluc.c", "relation": "documents", "source": "concept:memory", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept memory appears in shellcodeloader.c", "relation": "documents", "source": "concept:memory", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "module consumes beacon", "relation": "depends_on", "source": "concept:module", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept module appears in desktop_vnc.c", "relation": "documents", "source": "concept:module", "target": "file:desktop_vnc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept module appears in iat_resolve.c", "relation": "documents", "source": "concept:module", "target": "file:iat_resolve.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept module appears in loader_fluc.c", "relation": "documents", "source": "concept:module", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept module appears in shellcodeloader.c", "relation": "documents", "source": "concept:module", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "name consumes beacon", "relation": "depends_on", "source": "concept:name", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept name appears in desktop_vnc.c", "relation": "documents", "source": "concept:name", "target": "file:desktop_vnc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept name appears in iat_resolve.c", "relation": "documents", "source": "concept:name", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept name appears in loader.c", "relation": "documents", "source": "concept:name", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept name appears in loader_fluc.c", "relation": "documents", "source": "concept:name", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept name appears in shellcodeloader.c", "relation": "documents", "source": "concept:name", "target": "file:shellcodeloader.c", "weight": 0.45}
@@ -161,13 +188,10 @@
 {"confidence": "INFERRED", "description": "concept ntstatus appears in shellcodeloader.c", "relation": "documents", "source": "concept:ntstatus", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "parse consumes beacon", "relation": "depends_on", "source": "concept:parse", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept parse appears in desktop_vnc.c", "relation": "documents", "source": "concept:parse", "target": "file:desktop_vnc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept parse appears in iat_resolve.c", "relation": "documents", "source": "concept:parse", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept parse appears in loader.c", "relation": "documents", "source": "concept:parse", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept parse appears in loader_fluc.c", "relation": "documents", "source": "concept:parse", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept parse appears in shellcodeloader.c", "relation": "documents", "source": "concept:parse", "target": "file:shellcodeloader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "port consumes beacon", "relation": "depends_on", "source": "concept:port", "target": "concept:beacon", "weight": 0.6}
-{"confidence": "INFERRED", "description": "concept port appears in desktop_vnc.c", "relation": "documents", "source": "concept:port", "target": "file:desktop_vnc.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept port appears in loader.c", "relation": "documents", "source": "concept:port", "target": "file:loader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept port appears in loader2.c", "relation": "documents", "source": "concept:port", "target": "file:loader2.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "proc consumes beacon", "relation": "depends_on", "source": "concept:proc", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept proc appears in desktop_vnc.c", "relation": "documents", "source": "concept:proc", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept proc appears in getsystem.c", "relation": "documents", "source": "concept:proc", "target": "file:getsystem.c", "weight": 0.45}
@@ -176,6 +200,7 @@
 {"confidence": "INFERRED", "description": "concept proc appears in shellcodeloader.c", "relation": "documents", "source": "concept:proc", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept proc appears in sudo.c", "relation": "documents", "source": "concept:proc", "target": "file:sudo.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "process consumes beacon", "relation": "depends_on", "source": "concept:process", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept process appears in desktop_vnc.c", "relation": "documents", "source": "concept:process", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept process appears in loader.c", "relation": "documents", "source": "concept:process", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept process appears in loader_fluc.c", "relation": "documents", "source": "concept:process", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept process appears in shellcodeloader.c", "relation": "documents", "source": "concept:process", "target": "file:shellcodeloader.c", "weight": 0.45}
@@ -183,17 +208,15 @@
 {"confidence": "INFERRED", "description": "concept proxy appears in loader.c", "relation": "documents", "source": "concept:proxy", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept proxy appears in loader_fluc.c", "relation": "documents", "source": "concept:proxy", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept proxy appears in shellcodeloader.c", "relation": "documents", "source": "concept:proxy", "target": "file:shellcodeloader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "referer consumes beacon", "relation": "depends_on", "source": "concept:referer", "target": "concept:beacon", "weight": 0.6}
-{"confidence": "INFERRED", "description": "concept referer appears in loader.c", "relation": "documents", "source": "concept:referer", "target": "file:loader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept referer appears in loader_fluc.c", "relation": "documents", "source": "concept:referer", "target": "file:loader_fluc.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept referer appears in shellcodeloader.c", "relation": "documents", "source": "concept:referer", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "request consumes beacon", "relation": "depends_on", "source": "concept:request", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept request appears in loader.c", "relation": "documents", "source": "concept:request", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept request appears in loader_fluc.c", "relation": "documents", "source": "concept:request", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept request appears in shellcodeloader.c", "relation": "documents", "source": "concept:request", "target": "file:shellcodeloader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "snapprocess consumes beacon", "relation": "depends_on", "source": "concept:snapprocess", "target": "concept:beacon", "weight": 0.6}
-{"confidence": "INFERRED", "description": "concept snapprocess appears in getsystem.c", "relation": "documents", "source": "concept:snapprocess", "target": "file:getsystem.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept snapprocess appears in sudo.c", "relation": "documents", "source": "concept:snapprocess", "target": "file:sudo.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept request appears in sudo.c", "relation": "documents", "source": "concept:request", "target": "file:sudo.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "size consumes beacon", "relation": "depends_on", "source": "concept:size", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept size appears in getsystem.c", "relation": "documents", "source": "concept:size", "target": "file:getsystem.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept size appears in iat_resolve.c", "relation": "documents", "source": "concept:size", "target": "file:iat_resolve.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept size appears in sudo.c", "relation": "documents", "source": "concept:size", "target": "file:sudo.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "stricmp consumes beacon", "relation": "depends_on", "source": "concept:stricmp", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept stricmp appears in getsystem.c", "relation": "documents", "source": "concept:stricmp", "target": "file:getsystem.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept stricmp appears in loader.c", "relation": "documents", "source": "concept:stricmp", "target": "file:loader.c", "weight": 0.45}
@@ -203,24 +226,22 @@
 {"confidence": "INFERRED", "description": "concept success appears in loader.c", "relation": "documents", "source": "concept:success", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept success appears in loader_fluc.c", "relation": "documents", "source": "concept:success", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept success appears in shellcodeloader.c", "relation": "documents", "source": "concept:success", "target": "file:shellcodeloader.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "thread consumes beacon", "relation": "depends_on", "source": "concept:thread", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept thread appears in desktop_vnc.c", "relation": "documents", "source": "concept:thread", "target": "file:desktop_vnc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept thread appears in loader.c", "relation": "documents", "source": "concept:thread", "target": "file:loader.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept thread appears in loader_fluc.c", "relation": "documents", "source": "concept:thread", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "tipos consumes beacon", "relation": "depends_on", "source": "concept:tipos", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept tipos appears in loader.c", "relation": "documents", "source": "concept:tipos", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept tipos appears in loader_fluc.c", "relation": "documents", "source": "concept:tipos", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept tipos appears in shellcodeloader.c", "relation": "documents", "source": "concept:tipos", "target": "file:shellcodeloader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "type consumes beacon", "relation": "depends_on", "source": "concept:type", "target": "concept:beacon", "weight": 0.6}
-{"confidence": "INFERRED", "description": "concept type appears in loader.c", "relation": "documents", "source": "concept:type", "target": "file:loader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept type appears in loader_fluc.c", "relation": "documents", "source": "concept:type", "target": "file:loader_fluc.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept type appears in shellcodeloader.c", "relation": "documents", "source": "concept:type", "target": "file:shellcodeloader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "types consumes beacon", "relation": "depends_on", "source": "concept:types", "target": "concept:beacon", "weight": 0.6}
-{"confidence": "INFERRED", "description": "concept types appears in loader.c", "relation": "documents", "source": "concept:types", "target": "file:loader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept types appears in loader_fluc.c", "relation": "documents", "source": "concept:types", "target": "file:loader_fluc.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept types appears in shellcodeloader.c", "relation": "documents", "source": "concept:types", "target": "file:shellcodeloader.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "veh consumes beacon", "relation": "depends_on", "source": "concept:veh", "target": "concept:beacon", "weight": 0.6}
-{"confidence": "INFERRED", "description": "concept veh appears in loader2.c", "relation": "documents", "source": "concept:veh", "target": "file:loader2.c", "weight": 0.45}
-{"confidence": "INFERRED", "description": "concept veh appears in loader_fluc.c", "relation": "documents", "source": "concept:veh", "target": "file:loader_fluc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "virtual consumes beacon", "relation": "depends_on", "source": "concept:virtual", "target": "concept:beacon", "weight": 0.6}
+{"confidence": "INFERRED", "description": "concept virtual appears in desktop_vnc.c", "relation": "documents", "source": "concept:virtual", "target": "file:desktop_vnc.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept virtual appears in iat_resolve.c", "relation": "documents", "source": "concept:virtual", "target": "file:iat_resolve.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept virtual appears in loader_fluc.c", "relation": "documents", "source": "concept:virtual", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "win32 consumes beacon", "relation": "depends_on", "source": "concept:win32", "target": "concept:beacon", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept win32 appears in desktop_vnc.c", "relation": "documents", "source": "concept:win32", "target": "file:desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept win32 appears in getsystem.c", "relation": "documents", "source": "concept:win32", "target": "file:getsystem.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept win32 appears in iat_resolve.c", "relation": "documents", "source": "concept:win32", "target": "file:iat_resolve.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept win32 appears in loader.c", "relation": "documents", "source": "concept:win32", "target": "file:loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept win32 appears in loader_fluc.c", "relation": "documents", "source": "concept:win32", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept win32 appears in shellcodeloader.c", "relation": "documents", "source": "concept:win32", "target": "file:shellcodeloader.c", "weight": 0.45}
@@ -230,308 +251,400 @@
 {"confidence": "INFERRED", "description": "concept winhttp appears in loader_fluc.c", "relation": "documents", "source": "concept:winhttp", "target": "file:loader_fluc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept winhttp appears in shellcodeloader.c", "relation": "documents", "source": "concept:winhttp", "target": "file:shellcodeloader.c", "weight": 0.45}
 {"confidence": "EXTRACTED", "description": "beacon.h imports external windows.h", "relation": "imports", "source": "file:beacon.h", "target": "ext:windows.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "beacon.h defines macro BEACON_H", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::BEACON_H@2", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.h defines macro CALLBACK_ERROR", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::CALLBACK_ERROR@23", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.h defines macro CALLBACK_OUTPUT", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::CALLBACK_OUTPUT@22", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.h defines struct datap", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::datap@6", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.h defines macro BEACON_H", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::BEACON_H@13", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.h defines macro CALLBACK_ERROR", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::CALLBACK_ERROR@34", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.h defines macro CALLBACK_OUTPUT", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::CALLBACK_OUTPUT@33", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.h defines struct datap", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::datap@17", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "desktop_vnc.c imports external windows.h", "relation": "imports", "source": "file:desktop_vnc.c", "target": "ext:windows.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "desktop_vnc.c imports external winsock2.h", "relation": "imports", "source": "file:desktop_vnc.c", "target": "ext:winsock2.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function BeaconPrintf", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::BeaconPrintf@45", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro CALLBACK_ERROR", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::CALLBACK_ERROR@34", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro CALLBACK_OUTPUT", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::CALLBACK_OUTPUT@33", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro DVNC_CHUNK", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::DVNC_CHUNK@37", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function BofPinSections", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::BofPinSections@46", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro CALLBACK_ERROR", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::CALLBACK_ERROR@35", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro CALLBACK_OUTPUT", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::CALLBACK_OUTPUT@34", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro DVNC_CHUNK", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::DVNC_CHUNK@38", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro DVNC_DEFAULT_PORT", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::DVNC_DEFAULT_PORT@39", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro DVNC_DEFAULT_SCALE", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::DVNC_DEFAULT_SCALE@40", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro DVNC_EVENT_NAME", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::DVNC_EVENT_NAME@38", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro DVNC_MAX_B64", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::DVNC_MAX_B64@36", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro DVNC_MAX_B64", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::DVNC_MAX_B64@37", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro DVNC_POLL_MS", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::DVNC_POLL_MS@41", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro FIONBIO_IOCTL", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::FIONBIO_IOCTL@42", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::WIN32_LEAN_AND_MEAN@29", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_CloseHandle", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_CloseHandle@66", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_CreateThread", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_CreateThread@64", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_GetModuleHandleA", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_GetModuleHandleA@60", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_GetProcAddress@61", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_GetTickCount64", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_GetTickCount64@67", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_LoadLibraryA@59", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_Sleep", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_Sleep@65", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_VirtualAlloc", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_VirtualAlloc@62", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_VirtualFree", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_VirtualFree@63", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_WSASocketA", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_WSASocketA@48", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_WSAStartup", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_WSAStartup@47", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_accept", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_accept@51", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_bind", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_bind@49", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_closesocket", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_closesocket@54", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_htonl", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_htonl@56", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_htons", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_htons@55", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_ioctlsocket", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_ioctlsocket@58", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_listen", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_listen@50", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_recv", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_recv@53", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_select", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_select@57", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_send", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_send@52", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines struct api_t", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::api_t@103", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function append_int", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::append_int@300", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function append_str", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::append_str@294", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function b64_encode", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::b64_encode@215", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function close_handle", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::close_handle@160", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::WIN32_LEAN_AND_MEAN@30", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_CloseHandle", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_CloseHandle@67", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_CreateThread", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_CreateThread@65", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_GetCurrentProcessId", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_GetCurrentProcessId@69", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_GetModuleHandleA", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_GetModuleHandleA@61", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_GetProcAddress@62", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_GetTickCount64", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_GetTickCount64@68", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_LoadLibraryA@60", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_Sleep", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_Sleep@66", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_VirtualAlloc", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_VirtualAlloc@63", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_VirtualFree", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_VirtualFree@64", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_WSASocketA", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_WSASocketA@49", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_WSAStartup", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_WSAStartup@48", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_accept", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_accept@52", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_bind", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_bind@50", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_closesocket", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_closesocket@55", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_htonl", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_htonl@57", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_htons", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_htons@56", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_ioctlsocket", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_ioctlsocket@59", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_listen", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_listen@51", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_recv", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_recv@54", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_select", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_select@58", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines variable __imp_send", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::__imp_send@53", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines struct api_t", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::api_t@105", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function append_int", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::append_int@304", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function append_str", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::append_str@298", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function b64_encode", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::b64_encode@219", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function bitrev8", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::bitrev8@603", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function char", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::char@675", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function close_handle", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::close_handle@164", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function desktop", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::desktop@13", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function emit_b64", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::emit_b64@246", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function fill_api", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::fill_api@188", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function go", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::go@1132", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function go_serve", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::go_serve@979", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function go_snap", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::go_snap@354", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function go_stop", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::go_stop@1111", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function heap_drop", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::heap_drop@147", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function heap_get", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::heap_get@141", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function load_module", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::load_module@176", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function long", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::long@78", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function memzero", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::memzero@153", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function parse_tokens", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::parse_tokens@318", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function proc_addr", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::proc_addr@181", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function put_u16", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::put_u16@585", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function put_u32", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::put_u32@591", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rfb_handshake", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rfb_handshake@599", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rfb_key_event", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rfb_key_event@740", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rfb_pointer_event", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rfb_pointer_event@710", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rgb565_capture", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rgb565_capture@502", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rle_gray", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rle_gray@277", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rows_differ", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rows_differ@166", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function send_framebuffer_update", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::send_framebuffer_update@647", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function serve_client", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::serve_client@839", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function short", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::short@77", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function sock_recv_fill", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::sock_recv_fill@572", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function sock_send_all", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::sock_send_all@559", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function token_int", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::token_int@337", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines struct vnc_ctx_t", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::vnc_ctx_t@126", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function vnc_server_thread", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::vnc_server_thread@932", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function emit_b64", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::emit_b64@250", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function fill_api", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::fill_api@192", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function gen_password", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::gen_password@687", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function go", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::go@1275", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function go_serve", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::go_serve@1107", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function go_snap", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::go_snap@358", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function go_stop", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::go_stop@1252", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function heap_drop", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::heap_drop@151", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function heap_get", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::heap_get@145", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function load_module", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::load_module@180", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function long", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::long@80", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function make_event_name", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::make_event_name@611", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function memzero", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::memzero@157", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function parse_tokens", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::parse_tokens@322", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function proc_addr", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::proc_addr@185", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function put_u16", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::put_u16@589", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function put_u32", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::put_u32@595", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function random_challenge", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::random_challenge@672", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rfb_handshake", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rfb_handshake@700", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rfb_key_event", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rfb_key_event@868", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rfb_pointer_event", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rfb_pointer_event@838", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rgb565_capture", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rgb565_capture@506", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rle_gray", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rle_gray@281", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function rows_differ", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::rows_differ@170", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function send_framebuffer_update", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::send_framebuffer_update@775", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function serve_client", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::serve_client@967", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function short", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::short@79", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function sock_recv_fill", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::sock_recv_fill@576", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function sock_send_all", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::sock_send_all@563", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function token_int", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::token_int@341", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines struct vnc_ctx_t", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::vnc_ctx_t@128", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function vnc_des_encrypt", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::vnc_des_encrypt@626", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "desktop_vnc.c defines function vnc_server_thread", "relation": "defines", "source": "file:desktop_vnc.c", "target": "sym:desktop_vnc.c::vnc_server_thread@1060", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c imports external process.h", "relation": "imports", "source": "file:experiments/loader2.c", "target": "ext:process.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "loader2.c imports external stdio.h", "relation": "imports", "source": "file:experiments/loader2.c", "target": "ext:stdio.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "loader2.c imports external stdlib.h", "relation": "imports", "source": "file:experiments/loader2.c", "target": "ext:stdlib.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "loader2.c imports external string.h", "relation": "imports", "source": "file:experiments/loader2.c", "target": "ext:string.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "loader2.c imports external tlhelp32.h", "relation": "imports", "source": "file:experiments/loader2.c", "target": "ext:tlhelp32.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "loader2.c imports external windows.h", "relation": "imports", "source": "file:experiments/loader2.c", "target": "ext:windows.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "loader2.c imports external wininet.h", "relation": "imports", "source": "file:experiments/loader2.c", "target": "ext:wininet.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro APC_TARGET_DLL", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::APC_TARGET_DLL@37", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines function CorrectedAPCBasedInjection", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::CorrectedAPCBasedInjection@140", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines function EnhancedAMSIBypass", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::EnhancedAMSIBypass@391", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines function EnhancedMemoryFluctuationWithAdvancedVEH", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::EnhancedMemoryFluctuationWithAdvancedVEH@433", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines function EnhancedVectoredExceptionHandler", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::EnhancedVectoredExceptionHandler@331", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines function FunctionalCOMHijack", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::FunctionalCOMHijack@238", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines function IsMemoryReadableSafe", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::IsMemoryReadableSafe@105", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro MALICIOUS_CLSID", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::MALICIOUS_CLSID@42", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro MALICIOUS_INTERFACE_IID", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::MALICIOUS_INTERFACE_IID@43", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro REGISTRY_KEY_SOFTWARE_CLASSES", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::REGISTRY_KEY_SOFTWARE_CLASSES@44", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro REMOTE_THREADLESS_PORT", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::REMOTE_THREADLESS_PORT@38", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro TRIGGER_CLASS", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::TRIGGER_CLASS@45", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro TRIGGER_FILE", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::TRIGGER_FILE@39", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro VEH_EXCEPTION_CODE", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::VEH_EXCEPTION_CODE@48", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro VEH_NONCONTINUABLE", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::VEH_NONCONTINUABLE@49", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines macro VEH_SINGLE_STEP", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::VEH_SINGLE_STEP@50", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader2.c defines function main", "relation": "defines", "source": "file:experiments/loader2.c", "target": "sym:experiments/loader2.c::main@489", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "getsystem.c imports external windows.h", "relation": "imports", "source": "file:getsystem.c", "target": "ext:windows.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "getsystem.c imports beacon.h", "relation": "resolved_imports", "source": "file:getsystem.c", "target": "file:beacon.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "getsystem.c defines macro TH32CS_SNAPPROCESS", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::TH32CS_SNAPPROCESS@29", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "getsystem.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::WIN32_LEAN_AND_MEAN@20", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "getsystem.c defines variable __imp_CloseHandle", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::__imp_CloseHandle@27", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "getsystem.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::__imp_GetProcAddress@26", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "getsystem.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::__imp_LoadLibraryA@25", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "getsystem.c defines type_alias dwSize", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::dwSize@30", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "getsystem.c defines function go", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::go@57", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "getsystem.c defines function my_stricmp", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::my_stricmp@44", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "getsystem.c defines struct tagPROCESSENTRY32", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::tagPROCESSENTRY32@31", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines macro TH32CS_SNAPPROCESS", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::TH32CS_SNAPPROCESS@25", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::WIN32_LEAN_AND_MEAN@16", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines variable __imp_CloseHandle", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::__imp_CloseHandle@23", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::__imp_GetProcAddress@22", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::__imp_LoadLibraryA@21", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines type_alias dwSize", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::dwSize@26", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines function enable_debug_privilege", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::enable_debug_privilege@53", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines function go", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::go@88", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines function my_stricmp", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::my_stricmp@40", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "getsystem.c defines struct tagPROCESSENTRY32", "relation": "defines", "source": "file:getsystem.c", "target": "sym:getsystem.c::tagPROCESSENTRY32@27", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c imports external windows.h", "relation": "imports", "source": "file:iat_resolve.c", "target": "ext:windows.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c imports beacon.h", "relation": "resolved_imports", "source": "file:iat_resolve.c", "target": "file:beacon.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_BAD_MODULE", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_BAD_MODULE@58", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_EXPORT_NOT_FOUND", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_EXPORT_NOT_FOUND@52", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_FORWARD_BAD", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_FORWARD_BAD@56", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_FORWARD_CYCLE", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_FORWARD_CYCLE@60", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_FORWARD_DEPTH", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_FORWARD_DEPTH@57", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_FORWARD_MODULE", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_FORWARD_MODULE@55", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_IAT_EXHAUSTED", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_IAT_EXHAUSTED@51", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_NO_EXPORT_DIR", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_NO_EXPORT_DIR@53", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_NO_HOST", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_NO_HOST@47", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_NO_IAT", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_NO_IAT@50", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_NO_IMPORT_DIR", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_NO_IMPORT_DIR@48", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_NO_KERNEL32_DESC", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_NO_KERNEL32_DESC@49", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_NO_NAMES", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_NO_NAMES@54", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DIAG_NO_VQUERY", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DIAG_NO_VQUERY@59", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro DOS_ELFANEW", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::DOS_ELFANEW@19", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function HMODULE", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::HMODULE@87", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IED_ADDRNAMES", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IED_ADDRNAMES@32", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IED_ADDROFFUNCS", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IED_ADDROFFUNCS@31", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IED_ADDRORDINALS", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IED_ADDRORDINALS@33", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IED_BASE", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IED_BASE@28", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IED_NAME", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IED_NAME@27", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IED_NUMFUNCS", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IED_NUMFUNCS@29", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IED_NUMNAMES", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IED_NUMNAMES@30", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IID_FIRSTTHUNK", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IID_FIRSTTHUNK@25", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IID_NAME", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IID_NAME@24", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro IID_SIZE", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::IID_SIZE@26", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro MAX_ARGS", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::MAX_ARGS@43", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro MAX_DESCRIPTORS", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::MAX_DESCRIPTORS@39", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro MAX_FORWARD_DEPTH", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::MAX_FORWARD_DEPTH@40", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro MAX_FWD_STRING", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::MAX_FWD_STRING@45", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro MAX_MODULE_LEN", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::MAX_MODULE_LEN@44", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro MAX_THUNKS", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::MAX_THUNKS@38", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro MAX_TOKENS", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::MAX_TOKENS@41", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro MAX_TOKEN_LEN", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::MAX_TOKEN_LEN@42", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro NT_EXPORT_DD", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::NT_EXPORT_DD@22", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro NT_IMPORT_DD", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::NT_IMPORT_DD@23", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro NT_OPT_MAGIC", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::NT_OPT_MAGIC@20", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro NT_SIZE_OF_IMAGE", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::NT_SIZE_OF_IMAGE@21", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro PE32PLUS_MAGIC", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::PE32PLUS_MAGIC@36", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro PE_SIGNATURE", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::PE_SIGNATURE@35", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::WIN32_LEAN_AND_MEAN@12", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines variable __imp_GetModuleHandleA", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::__imp_GetModuleHandleA@16", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines variable __imp_VirtualQuery", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::__imp_VirtualQuery@17", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function all_digits", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::all_digits@102", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function copy_label", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::copy_label@457", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function diag_name", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::diag_name@145", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines struct exports_t", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::exports_t@67", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function find_kernel32_base", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::find_kernel32_base@469", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function fold_eq", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::fold_eq@90", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function go", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::go@613", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function is_forwarder", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::is_forwarder@260", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function load_exports", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::load_exports@198", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function long", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::long@62", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function lookup_name_rva", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::lookup_name_rva@236", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function lookup_ordinal_rva", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::lookup_ordinal_rva@250", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function module_export_name", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::module_export_name@435", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function parse_hex", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::parse_hex@124", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function parse_tokens", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::parse_tokens@583", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function parse_u64", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::parse_u64@114", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function print_diag", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::print_diag@560", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function resolve_api_set", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::resolve_api_set@294", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function resolve_export", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::resolve_export@419", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function resolve_rva", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::resolve_rva@337", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines struct resolve_state_t", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::resolve_state_t@81", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function split_forwarder", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::split_forwarder@266", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function starts_with_ci", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::starts_with_ci@166", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "iat_resolve.c defines function validated_nt", "relation": "defines", "source": "file:iat_resolve.c", "target": "sym:iat_resolve.c::validated_nt@181", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "loader.c imports external windows.h", "relation": "imports", "source": "file:loader.c", "target": "ext:windows.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "loader.c imports beacon.h", "relation": "resolved_imports", "source": "file:loader.c", "target": "file:beacon.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "loader.c defines type_alias 12", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::12@39", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines type_alias ALG_ID", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::ALG_ID@62", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro CALG_AES_256", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::CALG_AES_256@68", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro CALG_SHA_256", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::CALG_SHA_256@67", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro CRYPT_VERIFYCONTEXT", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::CRYPT_VERIFYCONTEXT@66", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines struct DATA", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::DATA@35", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function DecryptAES", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::DecryptAES@701", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function GetData", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::GetData@508", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function GetNTHeaders", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::GetNTHeaders@304", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function GetPEDirectory", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::GetPEDirectory@316", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines type_alias HCRYPTHASH", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::HCRYPTHASH@59", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines type_alias HCRYPTKEY", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::HCRYPTKEY@60", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines type_alias HCRYPTPROV", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::HCRYPTPROV@57", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines type_alias HINTERNET", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::HINTERNET@61", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines type_alias INTERNET_PORT", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::INTERNET_PORT@63", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::NTSTATUS@44", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro NT_SUCCESS", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::NT_SUCCESS@47", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro NtCurrentProcess", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::NtCurrentProcess@50", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function PELoader", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::PELoader@410", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro PROV_RSA_AES", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::PROV_RSA_AES@65", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function ParseArgs", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::ParseArgs@127", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function RepairIAT", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::RepairIAT@326", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function RunPE", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::RunPE@404", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WIN32_LEAN_AND_MEAN@20", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_ACCESS_TYPE_DEFAULT_PROXY", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY@70", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_DEFAULT_ACCEPT_TYPES", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_DEFAULT_ACCEPT_TYPES@74", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_ADDITIONAL_HEADERS", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_ADDITIONAL_HEADERS@75", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_PROXY_BYPASS", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_PROXY_BYPASS@72", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_PROXY_NAME", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_PROXY_NAME@71", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_REFERER", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_REFERER@73", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_REQUEST_DATA", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_REQUEST_DATA@76", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines struct _BASE_RELOCATION_ENTRY", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::_BASE_RELOCATION_ENTRY@40", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines struct _MODULEINFO", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::_MODULEINFO@52", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::__imp_GetProcAddress@30", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::__imp_LoadLibraryA@29", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function go", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::go@770", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function hookExitProcess", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hookExitProcess@200", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function hookGetCommandLineA", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hookGetCommandLineA@172", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function hookGetCommandLineW", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hookGetCommandLineW@171", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function hook__getmainargs", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__getmainargs@183", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function hook__p___argc", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__p___argc@175", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function hook__p___argv", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__p___argv@173", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function hook__p___wargv", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__p___wargv@174", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function hook__wgetmainargs", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__wgetmainargs@177", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function hookexit", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hookexit@189", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines type_alias lpBaseOfDll", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::lpBaseOfDll@51", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function masqueradeCmdline", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::masqueradeCmdline@207", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function my_atoi", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_atoi@118", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function my_memcpy", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_memcpy@105", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function my_strcpy", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_strcpy@113", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function my_stricmp", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_stricmp@383", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader.c defines function my_stricmp", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_stricmp@92", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c imports external process.h", "relation": "imports", "source": "file:loader2.c", "target": "ext:process.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "loader2.c imports external stdio.h", "relation": "imports", "source": "file:loader2.c", "target": "ext:stdio.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "loader2.c imports external stdlib.h", "relation": "imports", "source": "file:loader2.c", "target": "ext:stdlib.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "loader2.c imports external string.h", "relation": "imports", "source": "file:loader2.c", "target": "ext:string.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "loader2.c imports external tlhelp32.h", "relation": "imports", "source": "file:loader2.c", "target": "ext:tlhelp32.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "loader2.c imports external windows.h", "relation": "imports", "source": "file:loader2.c", "target": "ext:windows.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "loader2.c imports external wininet.h", "relation": "imports", "source": "file:loader2.c", "target": "ext:wininet.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro APC_TARGET_DLL", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::APC_TARGET_DLL@25", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines function CorrectedAPCBasedInjection", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::CorrectedAPCBasedInjection@128", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines function EnhancedAMSIBypass", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::EnhancedAMSIBypass@379", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines function EnhancedMemoryFluctuationWithAdvancedVEH", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::EnhancedMemoryFluctuationWithAdvancedVEH@421", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines function EnhancedVectoredExceptionHandler", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::EnhancedVectoredExceptionHandler@319", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines function FunctionalCOMHijack", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::FunctionalCOMHijack@226", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines function IsMemoryReadableSafe", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::IsMemoryReadableSafe@93", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro MALICIOUS_CLSID", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::MALICIOUS_CLSID@30", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro MALICIOUS_INTERFACE_IID", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::MALICIOUS_INTERFACE_IID@31", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro REGISTRY_KEY_SOFTWARE_CLASSES", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::REGISTRY_KEY_SOFTWARE_CLASSES@32", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro REMOTE_THREADLESS_PORT", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::REMOTE_THREADLESS_PORT@26", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro TRIGGER_CLASS", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::TRIGGER_CLASS@33", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro TRIGGER_FILE", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::TRIGGER_FILE@27", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro VEH_EXCEPTION_CODE", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::VEH_EXCEPTION_CODE@36", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro VEH_NONCONTINUABLE", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::VEH_NONCONTINUABLE@37", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines macro VEH_SINGLE_STEP", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::VEH_SINGLE_STEP@38", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader2.c defines function main", "relation": "defines", "source": "file:loader2.c", "target": "sym:loader2.c::main@477", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines type_alias 12", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::12@31", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines type_alias ALG_ID", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::ALG_ID@54", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function ApplyRelocations", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::ApplyRelocations@559", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro CALG_AES_256", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::CALG_AES_256@60", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro CALG_SHA_256", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::CALG_SHA_256@59", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro CRYPT_VERIFYCONTEXT", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::CRYPT_VERIFYCONTEXT@58", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines struct DATA", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::DATA@27", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function DecryptAES", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::DecryptAES@954", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function GetData", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::GetData@761", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function GetNTHeaders", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::GetNTHeaders@445", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function GetPEDirectory", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::GetPEDirectory@457", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines type_alias HCRYPTHASH", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::HCRYPTHASH@51", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines type_alias HCRYPTKEY", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::HCRYPTKEY@52", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines type_alias HCRYPTPROV", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::HCRYPTPROV@49", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines type_alias HINTERNET", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::HINTERNET@53", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines type_alias INTERNET_PORT", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::INTERNET_PORT@55", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::NTSTATUS@36", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro NT_SUCCESS", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::NT_SUCCESS@39", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro NtCurrentProcess", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::NtCurrentProcess@42", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function PELoader", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::PELoader@592", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro PROV_RSA_AES", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::PROV_RSA_AES@57", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function ParseArgs", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::ParseArgs@268", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function RepairIAT", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::RepairIAT@467", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WIN32_LEAN_AND_MEAN@12", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_ACCESS_TYPE_DEFAULT_PROXY", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY@62", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_DEFAULT_ACCEPT_TYPES", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_DEFAULT_ACCEPT_TYPES@66", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_ADDITIONAL_HEADERS", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_ADDITIONAL_HEADERS@67", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_PROXY_BYPASS", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_PROXY_BYPASS@64", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_PROXY_NAME", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_PROXY_NAME@63", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_REFERER", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_REFERER@65", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines macro WINHTTP_NO_REQUEST_DATA", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::WINHTTP_NO_REQUEST_DATA@68", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines struct _BASE_RELOCATION_ENTRY", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::_BASE_RELOCATION_ENTRY@32", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines struct _MODULEINFO", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::_MODULEINFO@44", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::__imp_GetProcAddress@22", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::__imp_LoadLibraryA@21", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function build_persistent_hooks", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::build_persistent_hooks@167", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function build_thread_trampoline", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::build_thread_trampoline@236", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function emit_call_rax", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::emit_call_rax@154", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function emit_mov_dword_rcx_imm32", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::emit_mov_dword_rcx_imm32@141", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function emit_mov_ptr_rdx_rax", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::emit_mov_ptr_rdx_rax@146", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function emit_mov_r8_imm64", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::emit_mov_r8_imm64@136", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function emit_mov_rax_imm64", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::emit_mov_rax_imm64@120", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function emit_mov_rcx_imm64", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::emit_mov_rcx_imm64@126", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function emit_mov_rdx_imm64", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::emit_mov_rdx_imm64@131", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function emit_ret", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::emit_ret@125", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function emit_xor_eax_eax", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::emit_xor_eax_eax@150", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function go", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::go@1023", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function hookExitProcess", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hookExitProcess@341", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function hookGetCommandLineA", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hookGetCommandLineA@313", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function hookGetCommandLineW", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hookGetCommandLineW@312", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function hook__getmainargs", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__getmainargs@324", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function hook__p___argc", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__p___argc@316", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function hook__p___argv", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__p___argv@314", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function hook__p___wargv", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__p___wargv@315", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function hook__wgetmainargs", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hook__wgetmainargs@318", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function hookexit", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::hookexit@330", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines type_alias lpBaseOfDll", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::lpBaseOfDll@43", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function masqueradeCmdline", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::masqueradeCmdline@348", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function my_atoi", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_atoi@259", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function my_memcpy", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_memcpy@112", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function my_strcpy", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_strcpy@254", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function my_stricmp", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_stricmp@524", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function my_stricmp", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::my_stricmp@99", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function persist_page", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::persist_page@159", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader.c defines function section_protection", "relation": "defines", "source": "file:loader.c", "target": "sym:loader.c::section_protection@545", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "loader_fluc.c imports external windows.h", "relation": "imports", "source": "file:loader_fluc.c", "target": "ext:windows.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "loader_fluc.c imports beacon.h", "relation": "resolved_imports", "source": "file:loader_fluc.c", "target": "file:beacon.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias ALG_ID", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::ALG_ID@13", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias ALG_ID", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::ALG_ID@34", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias BOOL", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::BOOL@23", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro CALG_AES_256", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::CALG_AES_256@44", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro CALG_SHA_256", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::CALG_SHA_256@43", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro CRYPT_VERIFYCONTEXT", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::CRYPT_VERIFYCONTEXT@42", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines struct DATA", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::DATA@77", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias DWORD", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::DWORD@19", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias DWORD_PTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::DWORD_PTR@25", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function DecryptAES", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::DecryptAES@361", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines struct FLUX_CTX", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::FLUX_CTX@79", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function GetData", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::GetData@405", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function GetNTHeaders", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::GetNTHeaders@173", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function GetPEDirectory", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::GetPEDirectory@184", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HANDLE", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HANDLE@22", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTHASH", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTHASH@10", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTHASH", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTHASH@31", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTKEY", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTKEY@11", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTKEY", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTKEY@32", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTPROV", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTPROV@30", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTPROV", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTPROV@9", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HINTERNET", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HINTERNET@29", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HINTERNET", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HINTERNET@8", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function HookedSleep", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HookedSleep@144", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function InstallHook", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::InstallHook@122", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LONG", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LONG@18", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPBYTE", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPBYTE@27", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPCSTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPCSTR@16", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPCVOID", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPCVOID@28", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPCWSTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPCWSTR@14", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPDWORD", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPDWORD@26", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPDWORD_PTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPDWORD_PTR@35", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPSTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPSTR@17", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPVOID", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPVOID@21", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPWSTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPWSTR@15", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::NTSTATUS@12", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::NTSTATUS@33", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro NT_SUCCESS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::NT_SUCCESS@38", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro NtCurrentProcess", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::NtCurrentProcess@39", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function PELoader", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::PELoader@249", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro PROV_RSA_AES", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::PROV_RSA_AES@41", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function ParseArgs", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::ParseArgs@494", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function RemoveHook", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::RemoveHook@137", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function RepairIAT", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::RepairIAT@193", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function RunPE", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::RunPE@243", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines struct SLEEP_HOOK", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::SLEEP_HOOK@78", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias UINT", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::UINT@24", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function VEH", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::VEH@98", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WIN32_LEAN_AND_MEAN@1", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_ACCESS_TYPE_DEFAULT_PROXY", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY@46", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_DEFAULT_ACCEPT_TYPES", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_DEFAULT_ACCEPT_TYPES@50", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_ADDITIONAL_HEADERS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_ADDITIONAL_HEADERS@51", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_PROXY_BYPASS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_PROXY_BYPASS@48", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_PROXY_NAME", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_PROXY_NAME@47", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_REFERER", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_REFERER@49", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_REQUEST_DATA", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_REQUEST_DATA@52", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias WORD", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WORD@20", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines struct _MODULEINFO", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::_MODULEINFO@36", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_CloseHandle", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_CloseHandle@65", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_CreateThread", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_CreateThread@63", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_GetCurrentProcess", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_GetCurrentProcess@72", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_GetProcAddress@58", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_LoadLibraryA@57", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_LocalAlloc", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_LocalAlloc@68", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_LocalFree", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_LocalFree@69", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_MultiByteToWideChar", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_MultiByteToWideChar@66", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_RtlCopyMemory", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_RtlCopyMemory@71", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_RtlZeroMemory", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_RtlZeroMemory@70", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_Sleep", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_Sleep@62", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_VirtualAlloc", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_VirtualAlloc@59", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_VirtualFree", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_VirtualFree@60", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_VirtualProtect", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_VirtualProtect@61", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_WaitForSingleObject", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_WaitForSingleObject@64", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_WideCharToMultiByte", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_WideCharToMultiByte@67", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function go", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::go@523", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias lpBaseOfDll", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::lpBaseOfDll@36", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function my_memcpy", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::my_memcpy@92", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function my_stricmp", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::my_stricmp@93", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias ALG_ID", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::ALG_ID@24", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias ALG_ID", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::ALG_ID@45", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function ApplyRelocations_fluc", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::ApplyRelocations_fluc@322", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias BOOL", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::BOOL@34", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro CALG_AES_256", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::CALG_AES_256@55", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro CALG_SHA_256", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::CALG_SHA_256@54", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro CRYPT_VERIFYCONTEXT", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::CRYPT_VERIFYCONTEXT@53", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines struct DATA", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::DATA@89", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias DWORD", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::DWORD@30", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias DWORD_PTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::DWORD_PTR@36", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function DecryptAES", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::DecryptAES@540", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines struct FLUX_CTX", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::FLUX_CTX@91", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function GetData", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::GetData@584", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function GetNTHeaders", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::GetNTHeaders@202", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function GetPEDirectory", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::GetPEDirectory@213", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HANDLE", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HANDLE@33", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTHASH", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTHASH@21", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTHASH", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTHASH@42", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTKEY", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTKEY@22", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTKEY", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTKEY@43", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTPROV", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTPROV@20", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HCRYPTPROV", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HCRYPTPROV@41", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HINTERNET", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HINTERNET@19", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias HINTERNET", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HINTERNET@40", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function HookedSleep", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::HookedSleep@180", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function InstallHook", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::InstallHook@134", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LONG", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LONG@29", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPBYTE", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPBYTE@38", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPCSTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPCSTR@27", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPCVOID", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPCVOID@39", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPCWSTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPCWSTR@25", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPDWORD", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPDWORD@37", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPDWORD_PTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPDWORD_PTR@46", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPSTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPSTR@28", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPVOID", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPVOID@32", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias LPWSTR", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::LPWSTR@26", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::NTSTATUS@23", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::NTSTATUS@44", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro NT_SUCCESS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::NT_SUCCESS@49", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro NtCurrentProcess", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::NtCurrentProcess@50", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function PELoader", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::PELoader@384", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro PROV_RSA_AES", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::PROV_RSA_AES@52", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function ParseArgs", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::ParseArgs@673", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function RemoveHook", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::RemoveHook@149", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function RepairIAT", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::RepairIAT@222", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function RunPE", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::RunPE@272", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines struct SLEEP_HOOK", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::SLEEP_HOOK@90", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias UINT", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::UINT@35", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function VEH", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::VEH@110", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WIN32_LEAN_AND_MEAN@12", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_ACCESS_TYPE_DEFAULT_PROXY", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY@57", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_DEFAULT_ACCEPT_TYPES", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_DEFAULT_ACCEPT_TYPES@61", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_ADDITIONAL_HEADERS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_ADDITIONAL_HEADERS@62", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_PROXY_BYPASS", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_PROXY_BYPASS@59", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_PROXY_NAME", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_PROXY_NAME@58", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_REFERER", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_REFERER@60", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines macro WINHTTP_NO_REQUEST_DATA", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WINHTTP_NO_REQUEST_DATA@63", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias WORD", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::WORD@31", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines struct _MODULEINFO", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::_MODULEINFO@47", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_CloseHandle", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_CloseHandle@76", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_CreateThread", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_CreateThread@74", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_GetCurrentProcess", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_GetCurrentProcess@83", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_GetModuleHandleA", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_GetModuleHandleA@84", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_GetProcAddress@69", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_LoadLibraryA@68", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_LocalAlloc", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_LocalAlloc@79", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_LocalFree", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_LocalFree@80", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_MultiByteToWideChar", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_MultiByteToWideChar@77", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_RtlCopyMemory", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_RtlCopyMemory@82", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_RtlZeroMemory", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_RtlZeroMemory@81", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_Sleep", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_Sleep@73", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_VirtualAlloc", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_VirtualAlloc@70", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_VirtualFree", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_VirtualFree@71", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_VirtualProtect", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_VirtualProtect@72", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_WaitForSingleObject", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_WaitForSingleObject@75", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines variable __imp_WideCharToMultiByte", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::__imp_WideCharToMultiByte@78", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function find_host_text", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::find_host_text@355", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function flux_decrypt", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::flux_decrypt@168", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function flux_encrypt", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::flux_encrypt@156", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function go", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::go@702", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines type_alias lpBaseOfDll", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::lpBaseOfDll@47", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function my_memcpy", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::my_memcpy@104", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function my_stricmp", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::my_stricmp@105", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function patch_sleep_import", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::patch_sleep_import@278", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "loader_fluc.c defines function section_protection_fluc", "relation": "defines", "source": "file:loader_fluc.c", "target": "sym:loader_fluc.c::section_protection_fluc@308", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "shellcodeloader.c imports external windows.h", "relation": "imports", "source": "file:shellcodeloader.c", "target": "ext:windows.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "shellcodeloader.c imports beacon.h", "relation": "resolved_imports", "source": "file:shellcodeloader.c", "target": "file:beacon.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct DATA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::DATA@255", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function GetData", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::GetData@269", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias HINTERNET", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::HINTERNET@259", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function HashStringFowlerNollVoVariant1aA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::HashStringFowlerNollVoVariant1aA@185", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function HashStringFowlerNollVoVariant1aW", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::HashStringFowlerNollVoVariant1aW@194", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias InLoadOrderModuleList", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::InLoadOrderModuleList@88", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro InitializeObjectAttributes", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::InitializeObjectAttributes@71", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias Length", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::Length@55", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias Length", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::Length@61", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::NTSTATUS@46", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro NT_SUCCESS", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::NT_SUCCESS@48", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function ParseArgs", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::ParseArgs@145", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias Reserved1", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::Reserved1@104", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct DATA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::DATA@234", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function GetData", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::GetData@248", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias HINTERNET", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::HINTERNET@238", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function HashStringFowlerNollVoVariant1aA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::HashStringFowlerNollVoVariant1aA@164", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function HashStringFowlerNollVoVariant1aW", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::HashStringFowlerNollVoVariant1aW@173", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias InLoadOrderModuleList", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::InLoadOrderModuleList@67", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro InitializeObjectAttributes", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::InitializeObjectAttributes@50", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias Length", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::Length@34", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias Length", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::Length@40", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::NTSTATUS@25", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro NT_SUCCESS", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::NT_SUCCESS@27", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function ParseArgs", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::ParseArgs@124", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias Reserved1", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::Reserved1@62", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias Reserved1", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::Reserved1@83", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias UniqueProcess", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::UniqueProcess@50", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WIN32_LEAN_AND_MEAN@33", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_ACCESS_TYPE_DEFAULT_PROXY", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY@261", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_DEFAULT_ACCEPT_TYPES", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_DEFAULT_ACCEPT_TYPES@265", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_ADDITIONAL_HEADERS", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_ADDITIONAL_HEADERS@266", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_PROXY_BYPASS", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_PROXY_BYPASS@263", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_PROXY_NAME", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_PROXY_NAME@262", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_REFERER", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_REFERER@264", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_REQUEST_DATA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_REQUEST_DATA@267", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _CLIENT_ID", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_CLIENT_ID@51", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function _GetModuleHandle", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_GetModuleHandle@206", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function _GetProcAddress", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_GetProcAddress@223", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _LDR_MODULE", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_LDR_MODULE@89", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _OBJECT_ATTRIBUTES", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_OBJECT_ATTRIBUTES@62", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _PEB", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_PEB@105", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _PEB_LDR_DATA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_PEB_LDR_DATA@83", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _UNICODE_STRING", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_UNICODE_STRING@56", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::__imp_GetProcAddress@41", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::__imp_LoadLibraryA@40", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function findMemoryHole", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::findMemoryHole@392", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function go", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::go@419", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function my_atoi", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::my_atoi@136", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function my_memcpy", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::my_memcpy@123", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function my_strlen", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::my_strlen@130", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines type_alias UniqueProcess", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::UniqueProcess@29", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WIN32_LEAN_AND_MEAN@12", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_ACCESS_TYPE_DEFAULT_PROXY", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_ACCESS_TYPE_DEFAULT_PROXY@240", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_DEFAULT_ACCEPT_TYPES", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_DEFAULT_ACCEPT_TYPES@244", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_ADDITIONAL_HEADERS", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_ADDITIONAL_HEADERS@245", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_PROXY_BYPASS", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_PROXY_BYPASS@242", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_PROXY_NAME", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_PROXY_NAME@241", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_REFERER", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_REFERER@243", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines macro WINHTTP_NO_REQUEST_DATA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::WINHTTP_NO_REQUEST_DATA@246", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _CLIENT_ID", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_CLIENT_ID@30", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function _GetModuleHandle", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_GetModuleHandle@185", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function _GetProcAddress", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_GetProcAddress@202", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _LDR_MODULE", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_LDR_MODULE@68", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _OBJECT_ATTRIBUTES", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_OBJECT_ATTRIBUTES@41", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _PEB", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_PEB@84", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _PEB_LDR_DATA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_PEB_LDR_DATA@62", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines struct _UNICODE_STRING", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::_UNICODE_STRING@35", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::__imp_GetProcAddress@20", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::__imp_LoadLibraryA@19", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function build_indirect_stub", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::build_indirect_stub@401", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function findMemoryHole", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::findMemoryHole@417", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function find_syscall_gadget", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::find_syscall_gadget@371", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function get_ssn", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::get_ssn@391", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function go", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::go@442", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function my_atoi", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::my_atoi@115", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function my_memcpy", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::my_memcpy@102", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "shellcodeloader.c defines function my_strlen", "relation": "defines", "source": "file:shellcodeloader.c", "target": "sym:shellcodeloader.c::my_strlen@109", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "sudo.c imports external windows.h", "relation": "imports", "source": "file:sudo.c", "target": "ext:windows.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "sudo.c imports beacon.h", "relation": "resolved_imports", "source": "file:sudo.c", "target": "file:beacon.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "sudo.c defines macro TH32CS_SNAPPROCESS", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::TH32CS_SNAPPROCESS@263", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines macro TH32CS_SNAPPROCESS", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::TH32CS_SNAPPROCESS@31", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::WIN32_LEAN_AND_MEAN@20", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_CloseHandle", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_CloseHandle@259", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_CloseHandle", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_CloseHandle@27", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_GetProcAddress@258", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_GetProcAddress@26", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_ImpersonateLoggedOnUser", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_ImpersonateLoggedOnUser@260", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_ImpersonateLoggedOnUser", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_ImpersonateLoggedOnUser@28", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_LoadLibraryA@25", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_LoadLibraryA@257", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_RevertToSelf", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_RevertToSelf@261", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_RevertToSelf", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_RevertToSelf@29", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines type_alias dwSize", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::dwSize@264", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines type_alias dwSize", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::dwSize@32", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines function go", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::go@291", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines function go", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::go@59", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines function my_stricmp", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::my_stricmp@278", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines function my_stricmp", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::my_stricmp@46", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines struct tagPROCESSENTRY32", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::tagPROCESSENTRY32@265", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "sudo.c defines struct tagPROCESSENTRY32", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::tagPROCESSENTRY32@33", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines macro TH32CS_SNAPPROCESS", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::TH32CS_SNAPPROCESS@28", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::WIN32_LEAN_AND_MEAN@16", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_CloseHandle", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_CloseHandle@23", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_FreeLibrary", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_FreeLibrary@24", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_GetProcAddress@22", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_ImpersonateLoggedOnUser", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_ImpersonateLoggedOnUser@25", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_LoadLibraryA@21", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines variable __imp_RevertToSelf", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::__imp_RevertToSelf@26", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines function args_request_revert", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::args_request_revert@56", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines type_alias dwSize", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::dwSize@29", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines function go", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::go@73", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines function my_stricmp", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::my_stricmp@43", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "sudo.c defines struct tagPROCESSENTRY32", "relation": "defines", "source": "file:sudo.c", "target": "sym:sudo.c::tagPROCESSENTRY32@30", "weight": 0.7}

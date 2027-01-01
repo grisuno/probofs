@@ -27,7 +27,7 @@ Project types nested under the project types they derive from. External bases ar
 - [`DWORD_PTR`](modules/loader_fluc.c.md#dword_ptr) type_alias in `loader_fluc.c`
 - [`dwSize`](modules/getsystem.c.md#dwsize) type_alias in `getsystem.c`
 - [`dwSize`](modules/sudo.c.md#dwsize) type_alias in `sudo.c`
-- [`dwSize`](modules/sudo.c.md#dwsize) type_alias in `sudo.c`
+- [`exports_t`](modules/iat_resolve.c.md#exports_t) struct in `iat_resolve.c`
 - [`FLUX_CTX`](modules/loader_fluc.c.md#flux_ctx) struct in `loader_fluc.c`
 - [`HANDLE`](modules/loader_fluc.c.md#handle) type_alias in `loader_fluc.c`
 - [`HCRYPTHASH`](modules/loader.c.md#hcrypthash) type_alias in `loader.c`
@@ -65,9 +65,9 @@ Project types nested under the project types they derive from. External bases ar
 - [`NTSTATUS`](modules/shellcodeloader.c.md#ntstatus) type_alias in `shellcodeloader.c`
 - [`Reserved1`](modules/shellcodeloader.c.md#reserved1) type_alias in `shellcodeloader.c`
 - [`Reserved1`](modules/shellcodeloader.c.md#reserved1) type_alias in `shellcodeloader.c`
+- [`resolve_state_t`](modules/iat_resolve.c.md#resolve_state_t) struct in `iat_resolve.c`
 - [`SLEEP_HOOK`](modules/loader_fluc.c.md#sleep_hook) struct in `loader_fluc.c`
 - [`tagPROCESSENTRY32`](modules/getsystem.c.md#tagprocessentry32) struct in `getsystem.c`
-- [`tagPROCESSENTRY32`](modules/sudo.c.md#tagprocessentry32) struct in `sudo.c`
 - [`tagPROCESSENTRY32`](modules/sudo.c.md#tagprocessentry32) struct in `sudo.c`
 - [`UINT`](modules/loader_fluc.c.md#uint) type_alias in `loader_fluc.c`
 - [`UniqueProcess`](modules/shellcodeloader.c.md#uniqueprocess) type_alias in `shellcodeloader.c`
