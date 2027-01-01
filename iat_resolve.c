@@ -61,6 +61,7 @@ extern PVOID __imp_GetModuleHandleA;
 #define MAX_TOKEN_LEN          64
 #define MAX_ARGS               4
 
+
 #define DIAG_NO_HOST           0x11
 #define DIAG_NO_IMPORT_DIR     0x12
 #define DIAG_NO_KERNEL32_DESC  0x13
@@ -75,9 +76,9 @@ typedef unsigned long long (*gen_fn)(unsigned long long, unsigned long long,
 
 typedef struct {
 	unsigned long long base;
-	unsigned long long *names;
+	unsigned int *names;
 	unsigned short *ordinals;
-	unsigned long long *funcs;
+	unsigned int *funcs;
 	unsigned int count;
 } k32_exports_t;
 
@@ -152,9 +153,9 @@ static int load_exports(unsigned long long mod, k32_exports_t *e, int *diag)
 		return 0;
 	}
 	e->base = mod;
-	e->names = (unsigned long long *)(mod + *(unsigned int *)(exp + IED_ADDRNAMES));
+	e->names = (unsigned int *)(mod + *(unsigned int *)(exp + IED_ADDRNAMES));
 	e->ordinals = (unsigned short *)(mod + *(unsigned int *)(exp + IED_ADDRORDINALS));
-	e->funcs = (unsigned long long *)(mod + *(unsigned int *)(exp + IED_ADDROFFUNCS));
+	e->funcs = (unsigned int *)(mod + *(unsigned int *)(exp + IED_ADDROFFUNCS));
 	e->count = count;
 	return 1;
 }
@@ -162,7 +163,7 @@ static int load_exports(unsigned long long mod, k32_exports_t *e, int *diag)
 static unsigned long long resolve_in_table(const k32_exports_t *e, const char *name)
 {
 	for (unsigned int i = 0; i < e->count; i++) {
-		const char *nm = (const char *)(e->base + e->names[i]);
+		const char *nm = (const char *)(ULONG_PTR)(e->base + e->names[i]);
 		if (fold_eq(nm, name))
 			return e->base + e->funcs[e->ordinals[i]];
 	}
@@ -247,14 +248,15 @@ static unsigned long long find_kernel32_base(unsigned long long host, int *diag)
 			}
 			unsigned long long iat = host + iat_rva;
 			for (int t = 0; t < MAX_THUNKS; t++) {
-				unsigned long long thunk = *(unsigned long long *)(iat + (unsigned long long)t * 8);
+				unsigned long long thunk_addr = iat + (unsigned long long)t * 8;
+				unsigned long long thunk = *(unsigned long long *)(ULONG_PTR)thunk_addr;
 				if (thunk < 0x10000)
-					continue;
+					break;
 
-				unsigned long long cand = thunk & ~0xFFFUL;
+				unsigned long long cand = thunk & ~0xFFFULL;
 				int mz_ok = 0;
 				for (int p = 0; p < MAX_MZ_PAGES; p++) {
-					if (*(unsigned short *)cand == 0x4D5A) {
+					if (*(unsigned short *)(ULONG_PTR)cand == 0x5A4D) {
 						mz_ok = 1;
 						break;
 					}
@@ -264,18 +266,19 @@ static unsigned long long find_kernel32_base(unsigned long long host, int *diag)
 					continue;
 
 				unsigned long long c_nt = nt_of(cand);
-				unsigned long long size_of_image = *(unsigned int *)(c_nt + NT_SIZEOFCODEOFF);
+				unsigned long long size_of_image = *(unsigned int *)(ULONG_PTR)(c_nt + NT_SIZEOFCODEOFF);
 				if (thunk < cand || thunk >= cand + size_of_image)
 					continue;
 
-				unsigned int exp_rva = *(unsigned int *)(c_nt + NT_EXPORT_DD);
+				unsigned int exp_rva = *(unsigned int *)(ULONG_PTR)(c_nt + NT_EXPORT_DD);
 				if (!exp_rva)
 					continue;
 				unsigned long long exp = cand + exp_rva;
-				unsigned int exp_name_rva = *(unsigned int *)(exp + IED_NAME);
+				unsigned int exp_name_rva = *(unsigned int *)(ULONG_PTR)(exp + IED_NAME);
 				if (!exp_name_rva)
 					continue;
-				if (fold_eq((const char *)(cand + exp_name_rva), "kernel32.dll"))
+				if (fold_eq((const char *)(ULONG_PTR)(cand + exp_name_rva), "kernel32.dll") ||
+				    fold_eq((const char *)(ULONG_PTR)(cand + exp_name_rva), "kernelbase.dll"))
 					return cand;
 			}
 			*diag = DIAG_IAT_EXHAUSTED;
